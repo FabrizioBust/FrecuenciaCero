@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e4400000000000000000000000000007, type: 3}
   m_Name: CuadernoDespacho
   m_EditorClassIdentifier: Assembly-CSharp::FrecuenciaCero.DocumentDefinition
-  title: Escritorio y cajones
-  body: "Un cuaderno de trabajo descansa junto a la radio de comunicaciones. Los cajones tienen tiradores gastados. Hay anotaciones de mantenimiento y varias p\xE1ginas en blanco."
+  title: "Cuaderno del guardabosques"
+  body: "«Primera noche. El repetidor no está roto. Alguien lo usa.\n\nSegunda noche. Los símbolos aparecen en los árboles antes de cada desaparición. Los dibujo aquí para no olvidarlos.\n\nTercera noche. Lo que hicieron aquí en el 80 no terminó. Nadie en la estación lo sabe.\n\nHay alguien en la cabaña. Se sienta a mi mesa a las tres de la madrugada y pone dos tazas. Si enciendo la linterna sobre él, no se mueve. Si la aparto, avanza.\n\nCerré el almacén. Partí el número en cuatro papeles y los dejé donde nadie los buscaría: cocina, dormitorio, despacho y baño. Cada uno lleva sus rayas, de una a cuatro. Léanse en orden.\n\nBajaré por el funicular antes del amanecer.\n\n(las últimas líneas no tienen fecha y casi no se entienden)\n\n«...ya no sé si el que escribe soy yo»."
   illustration: {fileID: 0}

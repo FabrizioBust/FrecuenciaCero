@@ -85,7 +85,7 @@ namespace FrecuenciaCero
             yield return Pan(camera,new Vector3(leo.transform.position.x,leo.transform.position.y,-10),1.2f);
             follow.enabled=oldFollow;
             RetenMission.Session.UnlockNoiseHud();
-            page=1;title="NO HAGAS RUIDO";text="El Escarbador detecta los sonidos de tus movimientos. Suelta WASD para permanecer quieto. Caminar genera ruido y correr genera todavía más.";
+            page=1;title="NO HAGAS RUIDO";text="El Escarbador detecta los sonidos de tus movimientos. Suelta WASD para permanecer quieto, o mantén CTRL al moverte para caminar lento sin alertarlo. Caminar normal genera ruido y correr genera todavía más.";
             yield return ContinuePage();
             page=2;title="ESPERA A QUE SE ALEJE";text="Cuando deje de buscarte, continúa con cuidado.";
             yield return ContinuePage();

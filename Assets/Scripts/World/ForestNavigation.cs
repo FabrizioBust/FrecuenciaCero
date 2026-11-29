@@ -14,7 +14,8 @@ namespace FrecuenciaCero
             return true;
         }
         private static bool Solid(Collider2D collider, Collider2D owner) => collider != null && !collider.isTrigger && collider != owner &&
-            collider.GetComponentInParent<LeoMovement>() == null && collider.GetComponentInParent<Escarbador>() == null;
+            collider.GetComponentInParent<LeoMovement>() == null && collider.GetComponentInParent<Escarbador>() == null &&
+            collider.GetComponentInParent<Inquilino>() == null;
         public static List<Vector2> Find(Vector2 from, Vector2 goal, Rect bounds, Collider2D owner)
         {
             if (Clear(from,goal,owner)) return new List<Vector2>{goal};

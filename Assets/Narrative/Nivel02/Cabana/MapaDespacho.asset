@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e4400000000000000000000000000007, type: 3}
   m_Name: MapaDespacho
   m_EditorClassIdentifier: Assembly-CSharp::FrecuenciaCero.DocumentDefinition
-  title: Mapa forestal
-  body: Un mapa antiguo del bosque, con senderos y cursos de agua. Tiene marcas de uso y esquinas dobladas.
+  title: "Mapa forestal"
+  body: "Un mapa de la región. Los senderos están trazados en azul; la Cima del Águila, en el borde. Una línea oscura baja desde la torre de transmisión hacia un punto marcado «funicular».\n\nHay cruces rojas dibujadas con regla. Cada una lleva una fecha. No son lugares: son personas.\n\nSiete cruces.\n\nDebajo del título, tres rayas y un número:\n\n|||  7"
   illustration: {fileID: 0}

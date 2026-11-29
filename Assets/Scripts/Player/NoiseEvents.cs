@@ -3,7 +3,7 @@ using UnityEngine;
 
 namespace FrecuenciaCero
 {
-    public enum NoiseKind { Walk, Run, Bottle, Soil, Environment }
+    public enum NoiseKind { Walk, Run, Bottle, Soil, Environment, Sneak }
     public readonly struct NoiseEvent
     {
         public readonly Vector2 Position;

@@ -156,7 +156,55 @@ namespace FrecuenciaCero
         public void EnterCabin()
         {
             Chapters.EnterCabin();
-            Objectives.Set("cabin_threshold", "Explorar la cabaña del guardabosques");
+            UnlockNoiseHud();
+            if (!Chapters.StorageUnlocked && !Chapters.LevelTwoCompleted)
+                Objectives.Set("cabin_clues", $"Explorar la cabaña y buscar pistas ({Chapters.ClueCount}/4)");
+        }
+        public bool DiscoverCabinClue(string clueId)
+        {
+            if (!Chapters.RecordClue(clueId)) return false;
+            RefreshCabinObjective();
+            return true;
+        }
+        public void AwakenInquilino()
+        {
+            Chapters.AwakenInquilino();
+            RefreshCabinObjective();
+        }
+        public void RefreshCabinObjective()
+        {
+            if (Chapters.LevelTwoCompleted || Chapters.FunicularRouteFound || Chapters.StorageUnlocked) return;
+            if (Chapters.ClueCount >= 4)
+            {
+                Objectives.Set("cabin_code", Chapters.InquilinoAwakened
+                    ? "Abrir el almacén del despacho con el código (4 dígitos) evitando a El Inquilino"
+                    : "Introducir el código de 4 dígitos en el almacén del despacho");
+            }
+            else
+            {
+                Objectives.Set(Chapters.InquilinoAwakened ? "cabin_clues_stealth" : "cabin_clues",
+                    Chapters.InquilinoAwakened
+                        ? $"Reunir las pistas sin alertar a El Inquilino ({Chapters.ClueCount}/4)"
+                        : $"Explorar la cabaña y buscar pistas ({Chapters.ClueCount}/4)");
+            }
+        }
+        public void UnlockCabinStorage()
+        {
+            Chapters.SolveStorageCode();
+            Objectives.Set("cabin_storage", "Entrar al almacén y buscar la salida hacia el funicular");
+        }
+        public void DiscoverFunicularRoute()
+        {
+            Chapters.FindFunicularRoute();
+            Objectives.Set("cabin_funicular_exit", "Salir por la puerta trasera hacia la estación del funicular");
+        }
+        public void CompleteLevelTwo()
+        {
+            if (Chapters.LevelTwoCompleted) return;
+            Chapters.CompleteLevelTwo();
+            Objectives.Set("level_two_complete", "La Cabaña del Guardabosques — completado");
+            UnityEngine.PlayerPrefs.SetInt("FrecuenciaCero.Progress.Level2Completed", 1);
+            UnityEngine.PlayerPrefs.Save();
         }
     }
 }

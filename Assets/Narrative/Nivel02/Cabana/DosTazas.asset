@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e4400000000000000000000000000007, type: 3}
   m_Name: DosTazas
   m_EditorClassIdentifier: Assembly-CSharp::FrecuenciaCero.DocumentDefinition
-  title: Dos tazas
-  body: "Dos tazas usadas descansan sobre el mantel desgastado. En una queda una marca oscura de caf\xE9."
+  title: "Dos tazas"
+  body: "Dos tazas sobre el mantel. En una queda una marca oscura de café, ya seca.\n\nLa otra está tibia.\n\nPegado bajo el plato, un papel doblado en cuatro: «Una la puse yo. La otra no».\n\nLas dos sillas están ligeramente apartadas de la mesa, como si alguien acabara de levantarse."
   illustration: {fileID: 0}

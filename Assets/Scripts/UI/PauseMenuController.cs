@@ -204,7 +204,7 @@ namespace FrecuenciaCero
             displayLabel = display.GetComponent<MenuButtonHighlight>().label;
             firstButtons[1] = Button(opts, "VOLVER", -245, () => { PlayerPrefs.Save(); ShowPage(Page.Pause); });
             var controls = pages[2]; Label(controls, "CONTROLES", 245, 570, 34);
-            Label(controls, "WASD / FLECHAS     Mover a Leo\nSHIFT     Correr\nE     Interactuar\nF     Encender / apagar linterna\nRATÓN     Orientar la linterna\nQ     Apuntar botella\nCLIC IZQUIERDO     Lanzar botella\nCLIC DERECHO     Cancelar apuntado\nH     Usar botiquín\nR     Recargar batería\nTAB     Mostrar / ocultar HUD\nESC     Pausar / reanudar", 10, 560, 21, 405, TextAnchor.MiddleLeft);
+            Label(controls, "WASD / FLECHAS     Mover a Leo\nSHIFT     Correr\nCTRL     Caminar lento (sigilo)\nE     Interactuar\nF     Encender / apagar linterna\nRATÓN     Orientar la linterna\nQ     Apuntar botella\nCLIC IZQUIERDO     Lanzar botella\nCLIC DERECHO     Cancelar apuntado\nH     Usar botiquín\nR     Recargar batería\nTAB     Mostrar / ocultar HUD\nESC     Pausar / reanudar", 10, 560, 21, 405, TextAnchor.MiddleLeft);
             Label(controls, "Diálogos: E / Enter · Documentos: E / ESC\nReintentar después de morir: Enter", -185, 560, 16, 42);
             firstButtons[2] = Button(controls, "VOLVER", -245, () => ShowPage(Page.Pause));
             var confirm = pages[3]; Label(confirm, "VOLVER AL MENÚ", 180, 570, 32);

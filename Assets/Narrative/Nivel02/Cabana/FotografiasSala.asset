@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e4400000000000000000000000000007, type: 3}
   m_Name: FotografiasSala
   m_EditorClassIdentifier: Assembly-CSharp::FrecuenciaCero.DocumentDefinition
-  title: "Fotograf\xEDas antiguas"
-  body: "Fotograf\xEDas de una vivienda y de varias personas. El tiempo ha borrado parte de las im\xE1genes."
+  title: "Fotografías antiguas"
+  body: "Un hombre de uniforme forestal posa frente a la cabaña con otras personas. El tiempo ha borrado partes de las imágenes.\n\nEn una de ellas el guardabosques aparece dos veces, de pie, uno junto al otro. Los dos sonríen igual.\n\nAl dorso, con su letra:\n\n«Yo no pedí que me sacaran dos veces».\n\nOtra fotografía tiene el rostro de una persona raspado con una uña."
   illustration: {fileID: 0}

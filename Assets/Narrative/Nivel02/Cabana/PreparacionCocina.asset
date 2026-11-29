@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e4400000000000000000000000000007, type: 3}
   m_Name: PreparacionCocina
   m_EditorClassIdentifier: Assembly-CSharp::FrecuenciaCero.DocumentDefinition
-  title: "Mesa de preparaci\xF3n"
-  body: Hay verduras cortadas y un cuchillo de cocina sobre la tabla. La cocina parece haberse usado recientemente.
+  title: "Mesa de preparación"
+  body: "Verduras recién cortadas sobre la tabla. El cuchillo está limpio y la madera todavía húmeda. Quien cocinó aquí estuvo hace unos minutos.\n\nJunto a la mesa cuelga un calendario de hoja suelta, detenido en un mes sin año. Un solo día está rodeado de tinta, una y otra vez, hasta rasgar el papel: el 4.\n\nAl margen, con el mismo trazo, una raya vertical.\n\n|"
   illustration: {fileID: 0}

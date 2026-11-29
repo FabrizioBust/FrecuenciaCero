@@ -30,16 +30,16 @@ namespace FrecuenciaCero
         private void OnDisable(){NoiseEvents.Emitted-=OnNoise;source?.Stop();}
         private void OnNoise(NoiseEvent noise)
         {
-            if((noise.Kind!=NoiseKind.Walk&&noise.Kind!=NoiseKind.Run)||!movement.enabled||movement.IsBlocked||Vector2.Distance(noise.Position,feet.bounds.center)>.3f)return;
-            Play(noise.Kind==NoiseKind.Run);
+            if((noise.Kind!=NoiseKind.Walk&&noise.Kind!=NoiseKind.Run&&noise.Kind!=NoiseKind.Sneak)||!movement.enabled||movement.IsBlocked||Vector2.Distance(noise.Position,feet.bounds.center)>.3f)return;
+            Play(noise.Kind==NoiseKind.Run, noise.Kind==NoiseKind.Sneak);
         }
-        private void Play(bool running)
+        private void Play(bool running, bool sneaking=false)
         {
             if(sounds==null||surfaceMap==null)return;LastSurface=surfaceMap.At(feet.bounds.center);var clips=sounds.Steps(LastSurface);
             if(clips==null||clips.Length==0)return;
             int bank=(int)LastSurface,index=random.Next(clips.Length);if(clips.Length>1&&index==last[bank])index=(index+1+random.Next(clips.Length-1))%clips.Length;last[bank]=index;
-            if(clips[index]==null)return;source.Stop();source.clip=LastClip=clips[index];source.pitch=(float)(.985+random.NextDouble()*.03)*(running?1.025f:1);
-            activeGain=gain*(running?1.06f:1);source.volume=activeGain*MenuPreferences.EffectsVolume;source.Play();PlayedCount++;
+            if(clips[index]==null)return;source.Stop();source.clip=LastClip=clips[index];source.pitch=(float)(.985+random.NextDouble()*.03)*(running?1.025f:sneaking?.94f:1);
+            activeGain=gain*(running?1.06f:sneaking?.42f:1);source.volume=activeGain*MenuPreferences.EffectsVolume;source.Play();PlayedCount++;
         }
         private void FixedUpdate()
         {

@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e4400000000000000000000000000007, type: 3}
   m_Name: BotiquinPared
   m_EditorClassIdentifier: Assembly-CSharp::FrecuenciaCero.DocumentDefinition
-  title: "Botiqu\xEDn de pared"
-  body: "Un peque\xF1o armario de primeros auxilios. El metal presenta manchas de humedad y la pintura est\xE1 descascarada."
+  title: "Botiquín de pared"
+  body: "El metal está húmedo y la pintura se desprende. Solo quedan vendas viejas y un frasco vacío.\n\nDetrás del cristal interior, escrito con lápiz de carpintero:\n\n«IV — dos.\n\nSiempre son dos: el que mira y el que responde».\n\n||||  2"
   illustration: {fileID: 0}

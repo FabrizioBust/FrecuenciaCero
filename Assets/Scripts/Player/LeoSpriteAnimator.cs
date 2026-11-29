@@ -14,6 +14,7 @@ namespace FrecuenciaCero
         [SerializeField] private bool[] leftFlipX = { false, true, true, true };
         [SerializeField, Min(1f)] private float framesPerSecond = 6f;
         private Rigidbody2D body;
+        private LeoMovement movement;
         private SpriteRenderer spriteRenderer;
         private Sprite[] facing;
         private float elapsed;
@@ -28,6 +29,7 @@ namespace FrecuenciaCero
         private void Awake()
         {
             body = GetComponent<Rigidbody2D>();
+            movement = GetComponent<LeoMovement>();
             spriteRenderer = GetComponent<SpriteRenderer>();
             facing = down;
         }
@@ -45,7 +47,7 @@ namespace FrecuenciaCero
                 Sprite[] next = horizontalMovement ?
                     (velocity.x > 0f ? right : left) : (velocity.y > 0f ? up : down);
                 if (next != facing) { facing = next; elapsed = 0f; }
-                elapsed += Time.deltaTime;
+                elapsed += Time.deltaTime * (movement != null && movement.IsSneaking ? 0.6f : 1f);
             }
             else elapsed = 0f;
             if (facing == null || facing.Length == 0) return;

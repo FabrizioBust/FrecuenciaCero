@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e4400000000000000000000000000007, type: 3}
   m_Name: RadioSala
   m_EditorClassIdentifier: Assembly-CSharp::FrecuenciaCero.DocumentDefinition
-  title: Radio vieja
-  body: "Una radio dom\xE9stica de madera. El dial est\xE1 gastado y el cable ha sido reparado. No se oye ninguna emisi\xF3n."
+  title: "Radio vieja"
+  body: "Una radio doméstica de madera. Alguien cortó el enchufe; el cable cuelga sin conexión.\n\nEl altavoz está caliente.\n\nEn el dial, un trozo de cinta marca una sola posición: el extremo izquierdo, donde alguien escribió a lápiz «0».\n\nSi se acerca el oído, no hay emisión. Solo algo que sube y baja como una respiración."
   illustration: {fileID: 0}

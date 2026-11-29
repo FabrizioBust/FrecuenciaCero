@@ -81,6 +81,7 @@ namespace FrecuenciaCero
             if (forestCheckpoint)
             {
                 foreach (var enemy in FindObjectsByType<Escarbador>(FindObjectsSortMode.None)) enemy.ResetAtHideout();
+                foreach (var stalker in FindObjectsByType<Inquilino>(FindObjectsSortMode.None)) stalker.ResetPatrol();
                 var body = GetComponent<Rigidbody2D>(); body.position = safeCheckpoint; body.linearVelocity = Vector2.zero;
                 transform.position = new Vector3(safeCheckpoint.x, safeCheckpoint.y, transform.position.z);
                 Physics2D.SyncTransforms(); Camera.main.transform.position = new Vector3(safeCheckpoint.x, safeCheckpoint.y, -10);

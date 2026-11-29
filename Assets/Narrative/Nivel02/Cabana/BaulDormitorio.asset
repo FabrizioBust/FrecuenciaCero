@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e4400000000000000000000000000007, type: 3}
   m_Name: BaulDormitorio
   m_EditorClassIdentifier: Assembly-CSharp::FrecuenciaCero.DocumentDefinition
-  title: "Ba\xFAl antiguo"
-  body: "Un ba\xFAl de madera con herrajes gastados. Conserva marcas de muchos a\xF1os de uso."
+  title: "Baúl antiguo"
+  body: "Bajo mantas que huelen a humedad hay un diario de tapas negras. Las últimas páginas cambian de letra.\n\n«Anoche la radio habló con mi voz. Contestó a lo que yo pensaba antes de decirlo.\n\nSigo durmiendo en la misma cama, sola. Una cama, una persona. Eso era cierto antes de las tazas».\n\nEn el margen, dos rayas y una palabra subrayada tres veces:\n\n||  uno"
   illustration: {fileID: 0}
