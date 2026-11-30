@@ -1,0 +1,344 @@
+fileFormatVersion: 2
+guid: 787a2f88bffe58441807812079aeb0bc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21320000
+    second: Leo_Abajo_0
+  - first:
+      213: 21320001
+    second: Leo_Abajo_1
+  - first:
+      213: 21320002
+    second: Leo_Abajo_2
+  - first:
+      213: 21320003
+    second: Leo_Abajo_3
+  - first:
+      213: 21320004
+    second: Leo_Arriba_0
+  - first:
+      213: 21320005
+    second: Leo_Arriba_1
+  - first:
+      213: 21320006
+    second: Leo_Arriba_2
+  - first:
+      213: 21320007
+    second: Leo_Arriba_3
+  - first:
+      213: 21320008
+    second: Leo_Derecha_0
+  - first:
+      213: 21320009
+    second: Leo_Derecha_1
+  - first:
+      213: 21320010
+    second: Leo_Derecha_2
+  - first:
+      213: 21320011
+    second: Leo_Derecha_3
+  - first:
+      213: 21320012
+    second: Leo_Izquierda_0
+  - first:
+      213: 21320013
+    second: Leo_Izquierda_1
+  - first:
+      213: 21320014
+    second: Leo_Izquierda_2
+  - first:
+      213: 21320015
+    second: Leo_Izquierda_3
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 181.81818
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Libro_0
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 617
+        width: 104
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 950dc6585b50a374485350fe6c474506
+      internalID: 1744413986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Libro_Abierto_1
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 604
+        width: 154
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 7, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8981ef0950fe9644bbeb0b5c5d60eb4
+      internalID: 1612081266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escritorio_Con_Notas_2
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 366
+        width: 269
+        height: 220
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 329dd8916b93301478b68d915aa3f2e2
+      internalID: 1716737879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Puerta_Acerradero_3
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 110
+        width: 170
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 147ad197fa15213468ddf242f95ff3b0
+      internalID: 1824056787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Puerta_Acerradero_Abierta_4
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 105
+        width: 167
+        height: 188
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dbaac06782eecb489c02fb91c078a56
+      internalID: 446945330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Puerta_Almacen_0
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 110
+        width: 146
+        height: 227
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c44847a4ffd8f4489c14271e880e027
+      internalID: -543648894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Puerta_Almacen_Abierta_0
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 92
+        width: 156
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75dda798cec02fb4a8fdca84cc9a21af
+      internalID: 1977010769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e31a0000000000000000000000000007
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Escritorio_Con_Notas_2: 1716737879
+      Leo_Abajo_0: 21320000
+      Leo_Abajo_1: 21320001
+      Leo_Abajo_2: 21320002
+      Leo_Abajo_3: 21320003
+      Leo_Arriba_0: 21320004
+      Leo_Arriba_1: 21320005
+      Leo_Arriba_2: 21320006
+      Leo_Arriba_3: 21320007
+      Leo_Derecha_0: 21320008
+      Leo_Derecha_1: 21320009
+      Leo_Derecha_2: 21320010
+      Leo_Derecha_3: 21320011
+      Leo_Izquierda_0: 21320012
+      Leo_Izquierda_1: 21320013
+      Leo_Izquierda_2: 21320014
+      Leo_Izquierda_3: 21320015
+      Libro_0: 1744413986
+      Libro_Abierto_1: 1612081266
+      Puerta_Acerradero_3: 1824056787
+      Puerta_Acerradero_Abierta_4: 446945330
+      Puerta_Almacen_0: -543648894
+      Puerta_Almacen_Abierta_0: 1977010769
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

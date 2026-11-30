@@ -498,6 +498,160 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: Libro_0
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 617
+        width: 104
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 950dc6585b50a374485350fe6c474506
+      internalID: 1744413986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Libro_Abierto_1
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 604
+        width: 154
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 7, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8981ef0950fe9644bbeb0b5c5d60eb4
+      internalID: 1612081266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Escritorio_Con_Notas_2
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 366
+        width: 269
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 329dd8916b93301478b68d915aa3f2e2
+      internalID: 1716737879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Puerta_Acerradero_3
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 110
+        width: 170
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 147ad197fa15213468ddf242f95ff3b0
+      internalID: 1824056787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Puerta_Acerradero_Abierta_4
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 105
+        width: 167
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dbaac06782eecb489c02fb91c078a56
+      internalID: 446945330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Puerta_Almacen_0
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 110
+        width: 146
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c44847a4ffd8f4489c14271e880e027
+      internalID: -543648894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Puerta_Almacen_Abierta_0
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 92
+        width: 156
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75dda798cec02fb4a8fdca84cc9a21af
+      internalID: 1977010769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -509,7 +663,10 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
     nameFileIdTable:
+      Escritorio_Con_Notas_2: 1716737879
       Leo_Abajo_0: 21320000
       Leo_Abajo_1: 21320001
       Leo_Abajo_2: 21320002
@@ -526,6 +683,12 @@ TextureImporter:
       Leo_Izquierda_1: 21320013
       Leo_Izquierda_2: 21320014
       Leo_Izquierda_3: 21320015
+      Libro_0: 1744413986
+      Libro_Abierto_1: 1612081266
+      Puerta_Acerradero_3: 1824056787
+      Puerta_Acerradero_Abierta_4: 446945330
+      Puerta_Almacen_0: -543648894
+      Puerta_Almacen_Abierta_0: 1977010769
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
