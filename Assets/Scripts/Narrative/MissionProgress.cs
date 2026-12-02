@@ -158,7 +158,7 @@ namespace FrecuenciaCero
             Chapters.EnterCabin();
             UnlockNoiseHud();
             if (!Chapters.StorageUnlocked && !Chapters.LevelTwoCompleted)
-                Objectives.Set("cabin_clues", $"Explorar la cabaña y buscar pistas ({Chapters.ClueCount}/4)");
+                RefreshCabinObjective();
         }
         public bool DiscoverCabinClue(string clueId)
         {
@@ -176,16 +176,15 @@ namespace FrecuenciaCero
             if (Chapters.LevelTwoCompleted || Chapters.FunicularRouteFound || Chapters.StorageUnlocked) return;
             if (Chapters.ClueCount >= 4)
             {
-                Objectives.Set("cabin_code", Chapters.InquilinoAwakened
-                    ? "Abrir el almacén del despacho con el código (4 dígitos) evitando a El Inquilino"
-                    : "Introducir el código de 4 dígitos en el almacén del despacho");
+                Objectives.Set("cabin_code", "Pistas del almacén (4/4): " + CabinClues.Summary() +
+                    (Chapters.InquilinoAwakened ? ". Volver al candado del despacho sin alertar a El Inquilino." : ". Volver al candado del despacho."));
             }
             else
             {
                 Objectives.Set(Chapters.InquilinoAwakened ? "cabin_clues_stealth" : "cabin_clues",
                     Chapters.InquilinoAwakened
-                        ? $"Reunir las pistas sin alertar a El Inquilino ({Chapters.ClueCount}/4)"
-                        : $"Explorar la cabaña y buscar pistas ({Chapters.ClueCount}/4)");
+                        ? $"Reunir las pistas sin alertar a El Inquilino ({CabinClues.Count}/4). Buscar en " + CabinClues.RemainingLocations()
+                        : $"Pistas del almacén ({CabinClues.Count}/4). Buscar en " + CabinClues.RemainingLocations());
             }
         }
         public void UnlockCabinStorage()

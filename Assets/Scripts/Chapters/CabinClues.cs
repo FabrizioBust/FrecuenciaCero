@@ -9,33 +9,31 @@ namespace FrecuenciaCero
         public const string Code = "4172";
         private static readonly string[] Documents = { "PreparacionCocina", "BaulDormitorio", "MapaDespacho", "BotiquinPared" };
         private static readonly string[] Roman = { "I", "II", "III", "IV" };
-        private static MissionProgress owner;
-        private static bool[] found = new bool[4];
+        private static readonly string[] Places = { "cocina: mesa de preparación", "dormitorio: baúl", "despacho: mapa", "baño: botiquín de pared" };
 
-        private static void Sync()
+        public static int IndexOf(string documentName) => System.Array.IndexOf(Documents, documentName);
+        public static bool Found(int index) => RetenMission.Session.Chapters.HasClue("clue_" + (index + 1));
+        public static string RemainingLocations()
         {
-            MissionProgress session = RetenMission.Session;
-            if (owner != session) { owner = session; found = new bool[4]; }
+            string text = "";
+            for (int i = 0; i < 4; i++) if (!Found(i)) text += (text.Length > 0 ? "; " : "") + Places[i];
+            return text;
         }
         public static int Count
         {
-            get { Sync(); int n = 0; foreach (bool f in found) if (f) n++; return n; }
+            get { int n = 0; for (int i = 0; i < 4; i++) if (Found(i)) n++; return n; }
         }
         public static string Summary()
         {
-            Sync();
             string text = "";
-            for (int i = 0; i < 4; i++) text += (i > 0 ? " · " : "") + (found[i] ? Code[i].ToString() : "_");
+            for (int i = 0; i < 4; i++) text += (i > 0 ? " · " : "") + (Found(i) ? Code[i].ToString() : "_");
             return text;
         }
         public static bool TryRegister(string documentName)
         {
-            Sync();
             int index = System.Array.IndexOf(Documents, documentName);
-            if (index < 0 || found[index]) return false;
-            found[index] = true;
-            RetenMission.Session.Objectives.Set("cabin_clues",
-                "Encontrar las pistas del almacén (" + Count + "/4)  " + Summary());
+            if (index < 0 || Found(index)) return false;
+            RetenMission.Session.DiscoverCabinClue("clue_" + (index + 1));
             SurvivalPlayer.Notify("Pista " + Roman[index] + " anotada: " + Code[index] + "   (" + Count + "/4)");
             return true;
         }
@@ -47,12 +45,24 @@ namespace FrecuenciaCero
         private NarrativeDirector director;
         private float nextSearch;
 
+        private void OnEnable() => UnityEngine.SceneManagement.SceneManager.sceneLoaded += MarkScene;
+        private void OnDisable() => UnityEngine.SceneManagement.SceneManager.sceneLoaded -= MarkScene;
+        private static void MarkScene(UnityEngine.SceneManagement.Scene scene, UnityEngine.SceneManagement.LoadSceneMode mode)
+        {
+            if (!scene.name.StartsWith("N2_Cabana")) return;
+            foreach (var root in scene.GetRootGameObjects())
+            foreach (var document in root.GetComponentsInChildren<ForestDocument>())
+                if (CabinClues.IndexOf(document.DocumentName) >= 0 && document.GetComponent<CabinClueMarker>() == null)
+                    document.gameObject.AddComponent<CabinClueMarker>();
+        }
+
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
         private static void Install()
         {
             if (FindAnyObjectByType<CabinClueWatcher>() != null) return;
             GameObject o = new GameObject("Vigilante de pistas", typeof(CabinClueWatcher));
             DontDestroyOnLoad(o);
+            MarkScene(UnityEngine.SceneManagement.SceneManager.GetActiveScene(), UnityEngine.SceneManagement.LoadSceneMode.Single);
         }
         private void Update()
         {
@@ -78,14 +88,13 @@ namespace FrecuenciaCero
             open = true;
             leo.Cinematic = true;
             CodeEntryPanel panel = CodeEntryPanel.Open("CANDADO DEL ALMACÉN",
-                "Cuatro dígitos, de la marca I a la IV  ·  pistas: " + CabinClues.Count + "/4",
+                "Marcas I a IV · " + CabinClues.Count + "/4 · " + CabinClues.Summary(),
                 CabinClues.Code, OnSuccess, OnFailure, () => Release(leo));
             if (panel == null) Release(leo);
         }
         private static void OnSuccess()
         {
-            RetenMission.Session.Chapters.UnlockStorage();
-            RetenMission.Session.Objectives.Set("storage_open", "Entrar al almacén y salir hacia el funicular");
+            RetenMission.Session.UnlockCabinStorage();
             SurvivalPlayer.Notify("El candado cede. El almacén está abierto.");
         }
         private static void OnFailure() { SurvivalPlayer.Notify("Clave incorrecta."); }
