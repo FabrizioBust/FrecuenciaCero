@@ -36,6 +36,7 @@ namespace FrecuenciaCero
         public bool FunicularCompleted { get; private set; }
         public int BrakesRepaired { get; private set; }
         public bool TowerStarted { get; private set; }
+        public bool AscentStarted { get; private set; }
         public int SwitchesOn { get; private set; }
         public bool SwitchesReady { get { return SwitchesOn >= SwitchCount; } }
         public bool EndingStarted { get; private set; }
@@ -58,12 +59,17 @@ namespace FrecuenciaCero
             if (BrakesRepaired >= BrakeCount)
             {
                 FunicularCompleted = true;
-                objectives.Set("funicular_arrival", "Llegar a la torre de transmisión");
+                objectives.Set("funicular_arrival", FunicularElevator.ReturnObjective);
             }
             else objectives.Set("funicular_brakes", "Reparar los frenos del funicular (" + BrakesRepaired + "/" + BrakeCount + ")");
             return true;
         }
 
+        public void StartAscent()
+        {
+            AscentStarted=true;
+            objectives.Set("n4_signal",MountainAscent.Objective);
+        }
         public void StartTower()
         {
             if (TowerStarted) return;

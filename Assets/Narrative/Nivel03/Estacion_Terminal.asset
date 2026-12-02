@@ -20,5 +20,5 @@ MonoBehaviour:
     text: "\xDAltima revisi\xF3n de frenos: sin registro."
     soundCue: 
   - speaker: LEO
-    text: No hay otro camino hacia la torre. Arranco el circuito.
+    text: "El circuito sigue funcionando. Quiz\xE1 encuentre una salida al otro lado."
     soundCue: 

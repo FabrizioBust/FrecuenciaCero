@@ -1026,21 +1026,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.25, y: 1.0859375}
   m_EdgeRadius: 0
---- !u!115 &863296095
-MonoScript:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: 
-  serializedVersion: 7
-  m_DefaultReferences: {}
-  m_Icon: {fileID: 0}
-  m_Type: 0
-  m_ExecutionOrder: 0
-  m_ClassName: FunicularElevator
-  m_Namespace: FrecuenciaCero
-  m_AssemblyName: Assembly-CSharp
 --- !u!1 &951784319
 GameObject:
   m_ObjectHideFlags: 0
@@ -1209,14 +1194,14 @@ MonoBehaviour:
   m_GameObject: {fileID: 1454962729}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 863296095}
+  m_Script: {fileID: 11500000, guid: d19c19d0335d47d7b649b69d32083199, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FrecuenciaCero.FunicularElevator
   leo: {fileID: 1822878738}
   director: {fileID: 33456188}
-  dialogue: {fileID: 11400000, guid: 9e8a7b2f4bae9234c8ee88b681347f31, type: 2}
-  nextScene: Assets/Scenes/Nivel04/N4_TorreRecepcion.unity
-  nextSpawn: torre_entrada
+  dialogue: {fileID: 11400000, guid: 563b01afc0171c442bd415a412d5c55c, type: 2}
+  nextScene: Assets/Scenes/Nivel03/N3_Ascensor.unity
+  nextSpawn: ascensor_entrada
   range: 1.5
 --- !u!1 &1637908768
 GameObject:
@@ -2185,7 +2170,7 @@ MonoBehaviour:
   director: {fileID: 33456188}
   dialogue: {fileID: 11400000, guid: 811d7bf28daa206448631fdf8ef7566f, type: 2}
   key: llegada
-  objective: Subir en el ascensor de la torre
+  objective: Utiliza el ascensor para regresar
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

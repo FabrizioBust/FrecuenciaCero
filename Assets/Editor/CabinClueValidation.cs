@@ -27,6 +27,11 @@ public static class CabinClueValidation
     static double deadline;
     static CabinClueValidation()
     {
+        EditorApplication.delayCall += () =>
+        {
+            Directory.CreateDirectory(Folder);
+            File.WriteAllText(Path.Combine(Folder, "EstadoEditor.txt"), "Play=" + EditorApplication.isPlaying + " Dirty=" + SceneManager.GetActiveScene().isDirty + " Scene=" + SceneManager.GetActiveScene().path + " OutlineOverlay=" + (typeof(InteractionOutline).GetField("clueCanvas", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance) != null));
+        };
         EditorApplication.update += Tick;
         EditorApplication.delayCall += () => { if (EditorApplication.isPlaying && SessionState.GetBool("FC.Clues.Test", false) && tasks.Count == 0) Start(); };
         EditorApplication.playModeStateChanged += state =>
@@ -61,7 +66,14 @@ public static class CabinClueValidation
         InputSystem.settings.backgroundBehavior = InputSettings.BackgroundBehavior.IgnoreFocus;
         InputSystem.settings.editorInputBehaviorInPlayMode = InputSettings.EditorInputBehaviorInPlayMode.AllDeviceInputAlwaysGoesToGameView;
         keyboard = InputSystem.AddDevice<Keyboard>(); InputSystem.onBeforeUpdate += Inject;
+        Application.logMessageReceived += ConsoleMessage;
         tasks.Push(Run());
+    }
+    static void ConsoleMessage(string text, string stack, LogType type)
+    {
+        if (type != LogType.Error && type != LogType.Exception) return;
+        if (stack.Contains("UnityEditor.Search") || stack.Contains("Unity.AI.Toolkit") || stack.Contains("TutorialModalWindow")) return;
+        Check(false, "Console: " + text + " " + stack);
     }
     static void Inject()
     {
@@ -127,11 +139,12 @@ public static class CabinClueValidation
             yield return Load("N2_Cabana" + rooms[i]);
             var target = UnityEngine.Object.FindObjectsByType<ForestDocument>().First(d => d.DocumentName == names[i]);
             var original = (Vector2)Leo.transform.position; var probe = new InteractionProbe(Leo.transform);
-            Vector2? reachable = null; int routeLength = 0;
-            for (float y = -.9f; y <= .3f && !reachable.HasValue; y += .15f)
+            Vector2? reachable = null; int routeLength = 0; float bestDistance = float.PositiveInfinity;
+            for (float y = -.9f; y <= .3f; y += .15f)
             for (float x = -.9f; x <= .9f; x += .15f)
             {
                 Vector2 p = target.InteractionPoint + new Vector2(x,y);
+                if ((p-target.InteractionPoint).sqrMagnitude >= bestDistance) continue;
                 if (!Free(p)) continue;
                 Warp(p);
                 if (!target.IsAvailable(probe)) continue;
@@ -139,7 +152,7 @@ public static class CabinClueValidation
                 if (nearest != target) continue;
                 var route = ForestNavigation.Find(original,p,new Rect(-7,-5,14,10),Leo.GetComponent<Collider2D>());
                 if (route.Count == 0) continue;
-                reachable = p; routeLength = route.Count; break;
+                reachable = p; routeLength = route.Count; bestDistance = (p-target.InteractionPoint).sqrMagnitude;
             }
             Check(reachable.HasValue, "Ruta física desde entrada hasta pista " + (i+1) + " " + rooms[i]);
             report.Add("LOCATION " + names[i] + " target=" + target.InteractionPoint + " approach=" + reachable + " routeNodes=" + routeLength);
@@ -147,6 +160,7 @@ public static class CabinClueValidation
             Warp(reachable.Value); yield return Wait(.3f);
             var marker = target.GetComponent<CabinClueMarker>();
             Check(marker != null && marker.IsVisible, "Indicador visible antes de leer " + rooms[i]);
+            Check(target.GetComponentsInChildren<UnityEngine.UI.Text>().Length == 0, "Sin etiquetas flotantes " + rooms[i]);
             Check(UnityEngine.Object.FindAnyObjectByType<PlayerInteraction>().FocusTarget == target, "Foco y prompt E " + rooms[i]);
             ScreenCapture.CaptureScreenshot(Path.Combine(Folder, rooms[i] + ".png")); yield return Wait(.15f);
             yield return Press(Key.E);
@@ -170,10 +184,30 @@ public static class CabinClueValidation
         door.Interact(Director); yield return Wait(1.6f);
         Check(SceneManager.GetActiveScene().name == "N2_CabanaAlmacen", "Transición real al almacén");
         RetenMission.ResetSession(); Check(CabinClues.Count == 0 && RetenMission.Session.Chapters.ClueCount == 0, "Nueva sesión vuelve a 0/4");
+        yield return Load("N2_CabanaAlmacen");
+        yield return Wait(1.3f); // Allow the room's delayed entry dialogue before testing its ending card.
+        for (int i=0;i<30 && Director.IsOpen;i++) yield return Press(Key.Enter);
+        yield return Wait(.3f);
+        string next = "Assets/Scenes/Nivel03/N3_Funicular.unity";
+        Check(Application.CanStreamedLevelBeLoaded(next), "Capítulo III habilitado en Build");
+        foreach (string name in new[] { "N3_Funicular", "N3_VagonA", "N3_VagonB", "N3_Llegada" })
+            Check(Application.CanStreamedLevelBeLoaded(name), "Escena III disponible " + name);
+        CabinChapterEnding.Begin(Leo.GetComponent<SurvivalPlayer>(), Director, null, null, null, next, "funicular_entrada");
+        yield return Wait(9f);
+        var ending = UnityEngine.Object.FindAnyObjectByType<CabinChapterEnding>();
+        Check(ending != null && ending.GetComponentsInChildren<UnityEngine.UI.Button>().Any(b => b.name == "CONTINUAR"), "Tarjeta II conserva CONTINUAR");
+        if (!Application.isBatchMode) ScreenCapture.CaptureScreenshot(Path.Combine(Folder, "CierreII.png"));
+        yield return Press(Key.Enter);
+        double timeout = EditorApplication.timeSinceStartup + 15;
+        while (SceneManager.GetActiveScene().name != "N3_Funicular" && EditorApplication.timeSinceStartup < timeout) yield return null;
+        Check(SceneManager.GetActiveScene().name == "N3_Funicular", "CONTINUAR de II carga III realmente");
+        yield return Wait(1);
+        if (!Application.isBatchMode) ScreenCapture.CaptureScreenshot(Path.Combine(Folder, "EntradaIII.png"));
     }
     static void Cleanup()
     {
         InputSystem.onBeforeUpdate -= Inject;
+        Application.logMessageReceived -= ConsoleMessage;
         if (keyboard != null && keyboard.added) InputSystem.RemoveDevice(keyboard); keyboard = null;
         InputSystem.settings.backgroundBehavior = oldBackground; InputSystem.settings.editorInputBehaviorInPlayMode = oldInput;
         Application.runInBackground = oldRunInBackground;

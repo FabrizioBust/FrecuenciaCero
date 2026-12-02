@@ -12,7 +12,7 @@ namespace FrecuenciaCero
         [SerializeField, Min(1f)] private float holdSeconds = 5f;
         [SerializeField] private float range = 1.3f, decayPerSecond = .12f;
         private InteractionProbe probe;
-        private Color pending = new Color(1f, .62f, .25f), repairedColor = new Color(.45f, 1f, .55f);
+        private Color pending = Color.white, repairedColor = new Color(.85f, .93f, .87f);
         public float Progress { get; private set; }
         public bool Repairing { get; private set; }
         public bool Repaired { get { return LateChapters.Progress.IsBrakeRepaired(index); } }

@@ -1,0 +1,14 @@
+{
+  "herramienta": "image_gen integrado",
+  "recursos": {
+    "Ascensor.png": "Interior de ascensor industrial antiguo en pozo de montana, pixel art 2D oscuro, suelo libre, sin personajes ni texto.",
+    "Cuevas.png": "Panorama de cueva abandonada: ascensor accidentado a la izquierda, camino continuo, soportes y cables antiguos, tunel de salida a la derecha; pixel art sin personajes ni UI.",
+    "SalidaMontana.png": "Salida de cueva a sendero exterior nocturno, valle de pinos, montanas y torre distante con baliza roja; pixel art sin personajes ni UI."
+  },
+  "audio": "Tres WAV sintetizados localmente con resonancias amortiguadas y ruido filtrado. Interferencia reutilizada de Procesados/Radio. Sin modificaciones de originales.",
+  "escenas_previstas": [
+    "N3_Ascensor",
+    "N3_Cuevas",
+    "N3_SalidaMontana"
+  ]
+}

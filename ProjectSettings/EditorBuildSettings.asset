@@ -50,6 +50,30 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Nivel02/N2_CabanaAlmacen.unity
     guid: 0bac3f7e582a5e94ca5af4fa7a195c57
+  - enabled: 1
+    path: Assets/Scenes/Nivel03/N3_Funicular.unity
+    guid: fe81f6a699b6cce4480b7218d879955d
+  - enabled: 1
+    path: Assets/Scenes/Nivel03/N3_VagonA.unity
+    guid: ca4cc3122f7cd4f4a8009c88b3f097c6
+  - enabled: 1
+    path: Assets/Scenes/Nivel03/N3_VagonB.unity
+    guid: ab5ab6a2210caf445881428b6fbaf1c3
+  - enabled: 1
+    path: Assets/Scenes/Nivel03/N3_Llegada.unity
+    guid: 86e8df8b624a0ce448b6b79c2e690646
+  - enabled: 1
+    path: Assets/Scenes/Nivel03/N3_Ascensor.unity
+    guid: 8e2732f817a485043b9e3fddd6f1a607
+  - enabled: 1
+    path: Assets/Scenes/Nivel03/N3_Cuevas.unity
+    guid: 3a9b334215daecb45863e3214bfa1f22
+  - enabled: 1
+    path: Assets/Scenes/Nivel03/N3_SalidaMontana.unity
+    guid: b9a8903ece03fbb458ab35b0a7e34aa8
+  - enabled: 1
+    path: Assets/Scenes/Nivel04/N4_Ascenso.unity
+    guid: 120ab92a8dc74ca40bcea2abcaeaa76a
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
