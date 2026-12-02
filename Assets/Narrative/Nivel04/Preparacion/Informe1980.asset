@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4400000000000000000000000000007, type: 3}
+  m_Name: Informe1980
+  m_EditorClassIdentifier: Assembly-CSharp::FrecuenciaCero.DocumentDefinition
+  title: "Informe de ensayo \u2014 1980"
+  body: "ESTACI\xD3N DE RETRANSMISI\xD3N \xB7 ENSAYO DE 1980\n\nPortador principal: 93,7 MHz.\n\nEl experimento busca conservar patrones de conciencia dentro de una se\xF1al de radio sostenida. Se han registrado respuestas coherentes y recuerdos que persisten sin presencia de los participantes en la sala.\n\nLos operadores describen voces atrapadas en el portador. La interrupci\xF3n de energ\xEDa no ha eliminado los patrones. La revisi\xF3n debe realizarla un t\xE9cnico desde el transmisor superior.\n\nPara identificar el portador: alimentaci\xF3n auxiliar, ajuste fino y se\xF1al estable."
+  illustration: {fileID: 0}

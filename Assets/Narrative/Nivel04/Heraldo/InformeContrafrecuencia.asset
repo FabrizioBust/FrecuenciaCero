@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4400000000000000000000000000007, type: 3}
+  m_Name: InformeContrafrecuencia
+  m_EditorClassIdentifier: Assembly-CSharp::FrecuenciaCero.DocumentDefinition
+  title: "Informe de investigadores \u2014 m\xF3dulo M-80"
+  body: "ENSAYO DE 1980 \xB7 CONTRAFASE\n\nLos patrones de conciencia retenidos en el portador pueden manifestarse fuera del receptor. Una emisi\xF3n de fase opuesta desestabiliza temporalmente esas manifestaciones; no las elimina de forma definitiva.\n\nEl m\xF3dulo M-80 permite emitir ese pulso desde un Walkman adaptado. El alcance \xFAtil es inferior a cinco metros. El condensador necesita seis segundos de recuperaci\xF3n entre pulsos.\n\nLa luz ordinaria no altera el patr\xF3n. Una emisi\xF3n debe dar tiempo al t\xE9cnico para retirarse o atender una aver\xEDa.\n\nLas zonas de mantenimiento protegidas y los rellanos aislados permiten observar el entorno sin exposici\xF3n directa."
+  illustration: {fileID: 0}

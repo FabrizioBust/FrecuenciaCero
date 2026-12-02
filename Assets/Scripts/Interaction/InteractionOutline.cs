@@ -16,6 +16,7 @@ namespace FrecuenciaCero
         [SerializeField] private float widthWorld = .025f;
         [SerializeField, HideInInspector] private bool yellowPickupOutline;
         [SerializeField] private bool outlineMeshBoundary;
+        [SerializeField] private bool narrativeClue;
         private InteractionProbe probe;
         private MeshRenderer outline;
         private Mesh mesh;
@@ -59,7 +60,7 @@ namespace FrecuenciaCero
             float pixel = camera != null ? camera.orthographicSize * 2f / Mathf.Max(1, camera.pixelHeight) : .01f;
             widthWorld = pixel * 2f; // Geometry margin; shader draws a one-pixel edge.
             if (!Mathf.Approximately(previousClueWidth, widthWorld)) { Rebuild(); previousClueWidth = widthWorld; }
-            properties.SetColor("_OutlineColor", clueIndex >= 0 ? new Color(.92f,.77f,.24f,.9f) : new Color(.94f,.96f,.97f,.92f));
+            properties.SetColor("_OutlineColor", clueIndex >= 0 || narrativeClue ? new Color(.92f,.77f,.24f,.9f) : new Color(.94f,.96f,.97f,.92f));
             properties.SetFloat("_ScreenPixelOutline", 1f);
             var movement = leo.GetComponent<LeoMovement>();
             clueVisible = source.enabled && source.gameObject.activeInHierarchy && target != null && target.isActiveAndEnabled &&

@@ -68,6 +68,8 @@ namespace FrecuenciaCero
             if (Dead) { Aiming = false; movement.IsBlocked = true; GetComponent<Rigidbody2D>().linearVelocity = Vector2.zero; }
             return true;
         }
+        // New traversal sections can advance the existing retry point without changing inventory.
+        public void SetSafeCheckpoint(Vector2 point) { safeCheckpoint = point; forestCheckpoint = true; }
         public void Retry()
         {
             if (!Dead || retrying) return;

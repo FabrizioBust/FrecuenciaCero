@@ -12,6 +12,7 @@ namespace FrecuenciaCero
         [SerializeField] private AudioClip[] interference = new AudioClip[0];
         [SerializeField] private string objectiveKey="mountain_lookout",objectiveText="Seguir la ladera hasta el mirador";
         [SerializeField,Min(1)] private float signalRadius=10;
+        [SerializeField,Range(0,1)] private float windLevel=.16f;
         private Vector3[] fogOrigins;
         private Vector3 cameraOrigin;
         private AudioSource wind, signal;
@@ -42,7 +43,7 @@ namespace FrecuenciaCero
         private void Update()
         {
             if (GameplayPause.IsPaused || wind == null) return;
-            windGain = Mathf.MoveTowards(windGain,ending?0:.16f,Time.deltaTime*.18f);
+            windGain = Mathf.MoveTowards(windGain,ending?0:windLevel,Time.deltaTime*.18f);
             wind.volume = MenuPreferences.EffectsVolume*windGain;
             signal.volume = MenuPreferences.EffectsVolume;
             if (ending) return;
