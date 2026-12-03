@@ -70,6 +70,33 @@ namespace FrecuenciaCero
             if (beam != null) beam.enabled = on && isActiveAndEnabled;
         }
 
+        /// <summary>Returns true when the active flashlight cone hits targetCenter without solid floor obstacles.</summary>
+        public bool IsIlluminating(Vector3 targetCenter, Transform ownerRoot, Transform targetRoot,
+            float maxHalfAngle = 15f, bool checkObstacles = true)
+        {
+            if (!isActiveAndEnabled || !IsOn || beam == null || !beam.isActiveAndEnabled || beam.intensity <= 0f)
+                return false;
+            Vector2 origin = beam.transform.position;
+            Vector2 direction = (Vector2)targetCenter - origin;
+            if (direction.magnitude > beam.pointLightOuterRadius ||
+                Vector2.Angle(beam.transform.up, direction) > Mathf.Min(maxHalfAngle, beam.pointLightOuterAngle * 0.5f))
+                return false;
+            if (!checkObstacles) return true;
+
+            Collider2D ownerFeet = ownerRoot != null ? ownerRoot.GetComponent<Collider2D>() : null;
+            Vector2 floorOffset = ownerFeet != null ? (Vector2)ownerFeet.bounds.center - (Vector2)ownerRoot.position : Vector2.zero;
+            Vector2 from = (ownerRoot != null ? (Vector2)ownerRoot.position : origin) + floorOffset;
+            Vector2 to = (targetRoot != null ? (Vector2)targetRoot.position : (Vector2)targetCenter) + floorOffset;
+            foreach (var hit in Physics2D.LinecastAll(from, to))
+            {
+                if (hit.collider.isTrigger) continue;
+                if (ownerRoot != null && hit.collider.transform.IsChildOf(ownerRoot)) continue;
+                if (targetRoot != null && hit.collider.transform.IsChildOf(targetRoot)) continue;
+                return false;
+            }
+            return true;
+        }
+
         private void OnDisable()
         {
             toggleAction?.Disable();

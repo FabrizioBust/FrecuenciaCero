@@ -1,0 +1,3460 @@
+fileFormatVersion: 2
+guid: 03fe916484cea76439fc55b3043fb7b6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1972823528229792416
+    second: HeraldoAnimaciones_0
+  - first:
+      213: 7559507779149444451
+    second: HeraldoAnimaciones_1
+  - first:
+      213: -976811546125036011
+    second: HeraldoAnimaciones_2
+  - first:
+      213: -4276255300515519260
+    second: HeraldoAnimaciones_3
+  - first:
+      213: 4685194414386686251
+    second: HeraldoAnimaciones_4
+  - first:
+      213: -1149079315301617131
+    second: HeraldoAnimaciones_5
+  - first:
+      213: -1559340153982596140
+    second: HeraldoAnimaciones_6
+  - first:
+      213: 1297582451524506244
+    second: HeraldoAnimaciones_7
+  - first:
+      213: 5300980490708847301
+    second: HeraldoAnimaciones_8
+  - first:
+      213: 6129887432892084050
+    second: HeraldoAnimaciones_9
+  - first:
+      213: 8623991028877631335
+    second: HeraldoAnimaciones_10
+  - first:
+      213: -7315740654312428969
+    second: HeraldoAnimaciones_11
+  - first:
+      213: -6073960520231008745
+    second: HeraldoAnimaciones_12
+  - first:
+      213: 5208615828345548586
+    second: HeraldoAnimaciones_13
+  - first:
+      213: -5563841372838534099
+    second: HeraldoAnimaciones_14
+  - first:
+      213: -2995743705860368316
+    second: HeraldoAnimaciones_15
+  - first:
+      213: 8190271200546780653
+    second: HeraldoAnimaciones_16
+  - first:
+      213: -5411259327648180196
+    second: HeraldoAnimaciones_17
+  - first:
+      213: -3585611729168901686
+    second: HeraldoAnimaciones_18
+  - first:
+      213: -4924341681970059059
+    second: HeraldoAnimaciones_19
+  - first:
+      213: 2969708603650480775
+    second: HeraldoAnimaciones_20
+  - first:
+      213: 8743489481617723582
+    second: HeraldoAnimaciones_21
+  - first:
+      213: 2274314718960415900
+    second: HeraldoAnimaciones_22
+  - first:
+      213: -2371711583846910934
+    second: HeraldoAnimaciones_23
+  - first:
+      213: 4864731742254492998
+    second: HeraldoAnimaciones_24
+  - first:
+      213: -5193494297914290892
+    second: HeraldoAnimaciones_25
+  - first:
+      213: 4864794220734127610
+    second: HeraldoAnimaciones_26
+  - first:
+      213: -7643838703664844787
+    second: HeraldoAnimaciones_27
+  - first:
+      213: 1138894405710516900
+    second: HeraldoAnimaciones_28
+  - first:
+      213: -3755292372775162373
+    second: HeraldoAnimaciones_29
+  - first:
+      213: -2210809150482318400
+    second: HeraldoAnimaciones_30
+  - first:
+      213: 7951446660066210251
+    second: HeraldoAnimaciones_31
+  - first:
+      213: 3435032653946948063
+    second: HeraldoAnimaciones_32
+  - first:
+      213: 454201972085766372
+    second: HeraldoAnimaciones_33
+  - first:
+      213: 6275062394048645702
+    second: HeraldoAnimaciones_34
+  - first:
+      213: 8674440196490420422
+    second: HeraldoAnimaciones_35
+  - first:
+      213: 7481489768202099542
+    second: HeraldoAnimaciones_36
+  - first:
+      213: 9071491984092260838
+    second: HeraldoAnimaciones_37
+  - first:
+      213: -5831472752974248906
+    second: HeraldoAnimaciones_38
+  - first:
+      213: 8456976995094112179
+    second: HeraldoAnimaciones_39
+  - first:
+      213: 1460561179048701355
+    second: HeraldoAnimaciones_40
+  - first:
+      213: 5392603016732921343
+    second: HeraldoAnimaciones_41
+  - first:
+      213: -1773841706383424180
+    second: HeraldoAnimaciones_42
+  - first:
+      213: 8077281110456891993
+    second: HeraldoAnimaciones_43
+  - first:
+      213: 4282734173995925907
+    second: HeraldoAnimaciones_44
+  - first:
+      213: 2698437939822688351
+    second: HeraldoAnimaciones_45
+  - first:
+      213: 3394595580776382705
+    second: HeraldoAnimaciones_46
+  - first:
+      213: 8121257533164289527
+    second: HeraldoAnimaciones_47
+  - first:
+      213: 3406931615587992564
+    second: HeraldoAnimaciones_48
+  - first:
+      213: -1391751545165128219
+    second: HeraldoAnimaciones_49
+  - first:
+      213: -9078662741702419535
+    second: HeraldoAnimaciones_50
+  - first:
+      213: 5423573957629052534
+    second: HeraldoAnimaciones_51
+  - first:
+      213: 728456824934813702
+    second: HeraldoAnimaciones_52
+  - first:
+      213: 5869306967982828507
+    second: HeraldoAnimaciones_53
+  - first:
+      213: 5832504337516755093
+    second: HeraldoAnimaciones_54
+  - first:
+      213: -7592941657662713297
+    second: HeraldoAnimaciones_55
+  - first:
+      213: 4202421042037857385
+    second: HeraldoAnimaciones_56
+  - first:
+      213: -1865076386888178085
+    second: HeraldoAnimaciones_57
+  - first:
+      213: 8663968487782720487
+    second: HeraldoAnimaciones_58
+  - first:
+      213: 2166856139189933752
+    second: HeraldoAnimaciones_59
+  - first:
+      213: -6776875683721727081
+    second: HeraldoAnimaciones_60
+  - first:
+      213: -4695225575897995720
+    second: HeraldoAnimaciones_61
+  - first:
+      213: -5324008454738148435
+    second: HeraldoAnimaciones_62
+  - first:
+      213: 8522843312908325175
+    second: HeraldoAnimaciones_63
+  - first:
+      213: 514456268703931325
+    second: HeraldoAnimaciones_64
+  - first:
+      213: -6847435993220714621
+    second: HeraldoAnimaciones_65
+  - first:
+      213: 2705368991086765708
+    second: HeraldoAnimaciones_66
+  - first:
+      213: -3295578869673946868
+    second: HeraldoAnimaciones_67
+  - first:
+      213: -5140688064974752492
+    second: HeraldoAnimaciones_68
+  - first:
+      213: -9119452290533777941
+    second: HeraldoAnimaciones_69
+  - first:
+      213: -5213999313789279725
+    second: HeraldoAnimaciones_70
+  - first:
+      213: 5563562034889059369
+    second: HeraldoAnimaciones_71
+  - first:
+      213: 4866914049454666056
+    second: HeraldoAnimaciones_72
+  - first:
+      213: -5554917688631214691
+    second: HeraldoAnimaciones_73
+  - first:
+      213: -2546207342629000668
+    second: HeraldoAnimaciones_74
+  - first:
+      213: 5910723823601845733
+    second: HeraldoAnimaciones_75
+  - first:
+      213: 2784191880948789592
+    second: HeraldoAnimaciones_76
+  - first:
+      213: -4737102404543418713
+    second: HeraldoAnimaciones_77
+  - first:
+      213: -8838372377741507244
+    second: HeraldoAnimaciones_78
+  - first:
+      213: -2118056713911143885
+    second: HeraldoAnimaciones_79
+  - first:
+      213: -9024634418571626554
+    second: HeraldoAnimaciones_80
+  - first:
+      213: -3998241028203404115
+    second: HeraldoAnimaciones_81
+  - first:
+      213: 255624272595280817
+    second: HeraldoAnimaciones_82
+  - first:
+      213: -3201281442613593844
+    second: HeraldoAnimaciones_83
+  - first:
+      213: -125472935025152891
+    second: HeraldoAnimaciones_84
+  - first:
+      213: -5481637129864804999
+    second: HeraldoAnimaciones_85
+  - first:
+      213: 4141226345767143931
+    second: HeraldoAnimaciones_86
+  - first:
+      213: 8099065054952849708
+    second: HeraldoAnimaciones_87
+  - first:
+      213: 5085798343739070550
+    second: HeraldoAnimaciones_88
+  - first:
+      213: 1642583470535729085
+    second: HeraldoAnimaciones_89
+  - first:
+      213: -300055552353973877
+    second: HeraldoAnimaciones_90
+  - first:
+      213: 1356620713639523989
+    second: HeraldoAnimaciones_91
+  - first:
+      213: -4252760891952449588
+    second: HeraldoAnimaciones_92
+  - first:
+      213: 6812238497781539836
+    second: HeraldoAnimaciones_93
+  - first:
+      213: 5659367450581541764
+    second: HeraldoAnimaciones_94
+  - first:
+      213: -1926373613725409715
+    second: HeraldoAnimaciones_95
+  - first:
+      213: -7320622664568820301
+    second: HeraldoAnimaciones_96
+  - first:
+      213: -4086368738723119181
+    second: HeraldoAnimaciones_97
+  - first:
+      213: 8165194394933646350
+    second: HeraldoAnimaciones_98
+  - first:
+      213: -6320681284754826750
+    second: HeraldoAnimaciones_99
+  - first:
+      213: -464319484165206206
+    second: HeraldoAnimaciones_100
+  - first:
+      213: -7507086814208137627
+    second: HeraldoAnimaciones_101
+  - first:
+      213: 6807870123362724943
+    second: HeraldoAnimaciones_102
+  - first:
+      213: 8519276531558378144
+    second: HeraldoAnimaciones_103
+  - first:
+      213: 2288384015217887226
+    second: HeraldoAnimaciones_104
+  - first:
+      213: 5683600944072476668
+    second: HeraldoAnimaciones_105
+  - first:
+      213: 1841077256446363897
+    second: HeraldoAnimaciones_106
+  - first:
+      213: -3765732464177853444
+    second: HeraldoAnimaciones_107
+  - first:
+      213: 1250556612206735921
+    second: HeraldoAnimaciones_108
+  - first:
+      213: 6815982538025763032
+    second: HeraldoAnimaciones_109
+  - first:
+      213: -682577614473003164
+    second: HeraldoAnimaciones_110
+  - first:
+      213: 1564816752280874945
+    second: HeraldoAnimaciones_111
+  - first:
+      213: -5938910932299207324
+    second: HeraldoAnimaciones_112
+  - first:
+      213: -1416313224000904118
+    second: HeraldoAnimaciones_113
+  - first:
+      213: 506610957407758040
+    second: HeraldoAnimaciones_114
+  - first:
+      213: -958125648141882395
+    second: HeraldoAnimaciones_115
+  - first:
+      213: -9208338564210543559
+    second: HeraldoAnimaciones_116
+  - first:
+      213: -6474730047822765903
+    second: HeraldoAnimaciones_117
+  - first:
+      213: 5691023452167660369
+    second: HeraldoAnimaciones_118
+  - first:
+      213: 8288540589805629643
+    second: HeraldoAnimaciones_119
+  - first:
+      213: 7703194847882607832
+    second: HeraldoAnimaciones_120
+  - first:
+      213: -5392801657105134515
+    second: HeraldoAnimaciones_121
+  - first:
+      213: -8359019723931249064
+    second: HeraldoAnimaciones_122
+  - first:
+      213: -3993614741746667164
+    second: HeraldoAnimaciones_123
+  - first:
+      213: 7564077943667188880
+    second: HeraldoAnimaciones_124
+  - first:
+      213: 6354648149871847831
+    second: HeraldoAnimaciones_125
+  - first:
+      213: 7657404465595510797
+    second: HeraldoAnimaciones_126
+  - first:
+      213: -5287415783875547630
+    second: HeraldoAnimaciones_127
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1095
+        width: 302
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 065945b147f1f94e0800000000000000
+      internalID: -1972823528229792416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_1
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 1127
+        width: 147
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 365310de544c8e860800000000000000
+      internalID: 7559507779149444451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_2
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 1127
+        width: 205
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51697bcf21ba172f0800000000000000
+      internalID: -976811546125036011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_3
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 1355
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e424e3f570b7a4c0800000000000000
+      internalID: -4276255300515519260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_4
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 1288
+        width: 44
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b29a9252f77250140800000000000000
+      internalID: 4685194414386686251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_5
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 1125
+        width: 159
+        height: 264
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 512b2b86376ad00f0800000000000000
+      internalID: -1149079315301617131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_6
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 1258
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4db4dd5446c1c5ae0800000000000000
+      internalID: -1559340153982596140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_7
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 1258
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48216e16d50f10210800000000000000
+      internalID: 1297582451524506244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_8
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 1244
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca0af5abadd09940800000000000000
+      internalID: 5300980490708847301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1208
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25fe9a6842cb11550800000000000000
+      internalID: 6129887432892084050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_10
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 1208
+        width: 10
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76f186e16229ea770800000000000000
+      internalID: 8623991028877631335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_11
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 1178
+        width: 9
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75ae2d6a2a4497a90800000000000000
+      internalID: -7315740654312428969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_12
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 1210
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71642eb8615f4bba0800000000000000
+      internalID: -6073960520231008745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_13
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 1212
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f630cdf78b84840800000000000000
+      internalID: 5208615828345548586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_14
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 1199
+        width: 45
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d246659ffb349c2b0800000000000000
+      internalID: -5563841372838534099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_15
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 1175
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 448941eb8fafc66d0800000000000000
+      internalID: -2995743705860368316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_16
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 1179
+        width: 33
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de5f3b25340b9a170800000000000000
+      internalID: 8190271200546780653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_17
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 1151
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c18d204cf4857e4b0800000000000000
+      internalID: -5411259327648180196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_18
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 1079
+        width: 33
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac9d96431295d3ec0800000000000000
+      internalID: -3585611729168901686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 706
+        width: 191
+        height: 406
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc8668d945939abb0800000000000000
+      internalID: -4924341681970059059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_20
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 850
+        width: 99
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a1207ad36863920800000000000000
+      internalID: 2969708603650480775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_21
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 1081
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb05039cb5d175970800000000000000
+      internalID: 8743489481617723582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_22
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 924
+        width: 85
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c94f313ef2dff8f10800000000000000
+      internalID: 2274314718960415900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_23
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 829
+        width: 179
+        height: 282
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24302f51ecf51fd0800000000000000
+      internalID: -2371711583846910934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_24
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 849
+        width: 159
+        height: 264
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d65a0cebff28340800000000000000
+      internalID: 4864731742254492998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_25
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 1036
+        width: 24
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d4dcdc3700de7b0800000000000000
+      internalID: -5193494297914290892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_26
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 1046
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afd1b38a198338340800000000000000
+      internalID: 4864794220734127610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_27
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1030
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d00bca3a231abe590800000000000000
+      internalID: -7643838703664844787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_28
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 1022
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a21e098d6a2ecf00800000000000000
+      internalID: 1138894405710516900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_29
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 1014
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfda00dbb7582ebc0800000000000000
+      internalID: -3755292372775162373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_30
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 1016
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb715f7ac0a151e0800000000000000
+      internalID: -2210809150482318400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_31
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 1016
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc176b7db96395e60800000000000000
+      internalID: 7951446660066210251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_32
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 1022
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9006acfffabaf20800000000000000
+      internalID: 3435032653946948063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_33
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 988
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e834728946ad4600800000000000000
+      internalID: 454201972085766372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_34
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 970
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a8eac2000851750800000000000000
+      internalID: 6275062394048645702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_35
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 1004
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c06e29466dc16870800000000000000
+      internalID: 8674440196490420422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_36
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 990
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65bd7683e4793d760800000000000000
+      internalID: 7481489768202099542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_37
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 942
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e96f9e85e964ed70800000000000000
+      internalID: 9071491984092260838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_38
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 962
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 634c9997d62721fa0800000000000000
+      internalID: -5831472752974248906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_39
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 919
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b72c3225c73d5570800000000000000
+      internalID: 8456976995094112179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_40
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 941
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bad6ce967a4f44410800000000000000
+      internalID: 1460561179048701355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_41
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 907
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffdc01b5fdf56da40800000000000000
+      internalID: 5392603016732921343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_42
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 920
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c454e33cd5c0267e0800000000000000
+      internalID: -1773841706383424180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_43
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 931
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a71cbef54481070800000000000000
+      internalID: 8077281110456891993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_44
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 853
+        width: 112
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39104745a045f6b30800000000000000
+      internalID: 4282734173995925907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_45
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 915
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5871936207c27520800000000000000
+      internalID: 2698437939822688351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_46
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 889
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f0894402b60c1f20800000000000000
+      internalID: 3394595580776382705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_47
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 891
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fdf8b9b2b084b070800000000000000
+      internalID: 8121257533164289527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_48
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 893
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f38b21f04ad74f20800000000000000
+      internalID: 3406931615587992564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_49
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 853
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5edd4dee7518face0800000000000000
+      internalID: -1391751545165128219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_50
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 869
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bbd045565c120280800000000000000
+      internalID: -9078662741702419535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_51
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 555
+        width: 103
+        height: 267
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6760a8577c7644b40800000000000000
+      internalID: 5423573957629052534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_52
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 764
+        width: 82
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600d27c6f9ffb1a00800000000000000
+      internalID: 728456824934813702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_53
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 821
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdb67582797f37150800000000000000
+      internalID: 5869306967982828507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_54
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 825
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5987c940bc731f050800000000000000
+      internalID: 5832504337516755093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_55
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 555
+        width: 152
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f229fbe9ac370a690800000000000000
+      internalID: -7592941657662713297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_56
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 464
+        width: 284
+        height: 348
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c1b4f1caff15a30800000000000000
+      internalID: 4202421042037857385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_57
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 744
+        width: 45
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b56af8068eaed16e0800000000000000
+      internalID: -1865076386888178085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_58
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 756
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e3a77b9f699c3870800000000000000
+      internalID: 8663968487782720487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_59
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 756
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b65ac79d28321e10800000000000000
+      internalID: 2166856139189933752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_60
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 753
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 793b8c89873b3f1a0800000000000000
+      internalID: -6776875683721727081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_61
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 756
+        width: 21
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8366540173537deb0800000000000000
+      internalID: -4695225575897995720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_62
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 498
+        width: 264
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3082aa4825d16b0800000000000000
+      internalID: -5324008454738148435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_63
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 732
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 731d63e46d8374670800000000000000
+      internalID: 8522843312908325175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_64
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 700
+        width: 32
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbb129c2047b32700800000000000000
+      internalID: 514456268703931325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_65
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 698
+        width: 44
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38fead15e3509f0a0800000000000000
+      internalID: -6847435993220714621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_66
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 668
+        width: 28
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c86651483c66b8520800000000000000
+      internalID: 2705368991086765708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_67
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 711
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c011dcf8a70c342d0800000000000000
+      internalID: -3295578869673946868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_68
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 660
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415f612017b98a8b0800000000000000
+      internalID: -5140688064974752492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_69
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 603
+        width: 11
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed9c9c6572317180800000000000000
+      internalID: -9119452290533777941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_70
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 627
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 312a572cf3724a7b0800000000000000
+      internalID: -5213999313789279725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_71
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 603
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92c6967913eb53d40800000000000000
+      internalID: 5563562034889059369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_72
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 611
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8417a1eba80ca8340800000000000000
+      internalID: 4866914049454666056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_73
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 615
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d3a9c1bc7f8e2b0800000000000000
+      internalID: -5554917688631214691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_74
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 595
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a6b1a89ed0aacd0800000000000000
+      internalID: -2546207342629000668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_75
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 579
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e50a3f400c170250800000000000000
+      internalID: 5910723823601845733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_76
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 573
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 851ba72b3cf63a620800000000000000
+      internalID: 2784191880948789592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_77
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 233
+        width: 258
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ae6a88167e624eb0800000000000000
+      internalID: -4737102404543418713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_78
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 289
+        width: 130
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 455c710762bc75580800000000000000
+      internalID: -8838372377741507244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_79
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 533
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 332f13104a62b92e0800000000000000
+      internalID: -2118056713911143885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_80
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 281
+        width: 147
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c736459fce02c280800000000000000
+      internalID: -9024634418571626554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_81
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 523
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da42b8be7f46388c0800000000000000
+      internalID: -3998241028203404115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_82
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 496
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b3620cebe82c8300800000000000000
+      internalID: 255624272595280817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_83
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 474
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0977f23d73c293d0800000000000000
+      internalID: -3201281442613593844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_84
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 496
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c66e6c70b324ef0800000000000000
+      internalID: -125472935025152891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_85
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 289
+        width: 280
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97501d6c2105de3b0800000000000000
+      internalID: -5481637129864804999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_86
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 484
+        width: 13
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf980f99b67987930800000000000000
+      internalID: 4141226345767143931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_87
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 482
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c218e3db1c8a56070800000000000000
+      internalID: 8099065054952849708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_88
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 438
+        width: 54
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65856ddd5a2649640800000000000000
+      internalID: 5085798343739070550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_89
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 362
+        width: 58
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbfd533b6f0abc610800000000000000
+      internalID: 1642583470535729085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_90
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 130
+        width: 93
+        height: 269
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89ce0d901df5dbf0800000000000000
+      internalID: -300055552353973877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_91
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 345
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 596bb63f95fa3d210800000000000000
+      internalID: 1356620713639523989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_92
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 349
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc7308830882bf4c0800000000000000
+      internalID: -4252760891952449588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_93
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 345
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf3628922dee98e50800000000000000
+      internalID: 6812238497781539836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_94
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 337
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 483225136bc1a8e40800000000000000
+      internalID: 5659367450581541764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_95
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 328
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e163997652445e0800000000000000
+      internalID: -1926373613725409715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_96
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 255
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bda3bf097ce76a90800000000000000
+      internalID: -7320622664568820301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_97
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 251
+        width: 46
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bfb52b584d4a47c0800000000000000
+      internalID: -4086368738723119181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_98
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 15
+        width: 111
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e04d7088a09905170800000000000000
+      internalID: 8165194394933646350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_99
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 15
+        width: 138
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a9ab32cdd6848a0800000000000000
+      internalID: -6320681284754826750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_100
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 223
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f4a04a3e76e89f0800000000000000
+      internalID: -464319484165206206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_101
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 247
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 566ea15115871d790800000000000000
+      internalID: -7507086814208137627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_102
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 102
+        width: 88
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ca70cbec96a7e50800000000000000
+      internalID: 6807870123362724943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_103
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 233
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aaebde4edc8a3670800000000000000
+      internalID: 8519276531558378144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_104
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 231
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af78eb03329f1cf10800000000000000
+      internalID: 2288384015217887226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_105
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 202
+        width: 18
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf7c38412f430ee40800000000000000
+      internalID: 5683600944072476668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_106
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 154
+        width: 16
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f84982a202dc8910800000000000000
+      internalID: 1841077256446363897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_107
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 71
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfbc589864e6dbbc0800000000000000
+      internalID: -3765732464177853444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_108
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 69
+        width: 48
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1323912fc9eda5110800000000000000
+      internalID: 1250556612206735921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_109
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 198
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d08a46710c379e50800000000000000
+      internalID: 6815982538025763032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_110
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 88
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ff3bda64ff686f0800000000000000
+      internalID: -682577614473003164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_111
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 57
+        width: 46
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf2842ab8857b510800000000000000
+      internalID: 1564816752280874945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_112
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 189
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46d2f9709ffb49da0800000000000000
+      internalID: -5938910932299207324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_113
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 65
+        width: 49
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a44ecb070ae385ce0800000000000000
+      internalID: -1416313224000904118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_114
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 176
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d62c9b4bf7d70700800000000000000
+      internalID: 506610957407758040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_115
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 79
+        width: 69
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ebef44accd04b2f0800000000000000
+      internalID: -958125648141882395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_116
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 166
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93433bc1dd8653080800000000000000
+      internalID: -9208338564210543559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_117
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 0
+        width: 35
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b0e9fa73532526a0800000000000000
+      internalID: -6474730047822765903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_118
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 0
+        width: 75
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 153eeda6da39afe40800000000000000
+      internalID: 5691023452167660369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_119
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 15
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc075c970cfc60370800000000000000
+      internalID: 8288540589805629643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_120
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 27
+        width: 13
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dc79af96ee37ea60800000000000000
+      internalID: 7703194847882607832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_121
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 41
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c4c14177be825b0800000000000000
+      internalID: -5392801657105134515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_122
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 31
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 856189c59dbcefb80800000000000000
+      internalID: -8359019723931249064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_123
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 0
+        width: 147
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4613d6c2d84d398c0800000000000000
+      internalID: -3993614741746667164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_124
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 13
+        width: 42
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09466a540d009f860800000000000000
+      internalID: 7564077943667188880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_125
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 14
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79964bde2de303850800000000000000
+      internalID: 6354648149871847831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_126
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 0
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d007f417ac0944a60800000000000000
+      internalID: 7657404465595510797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HeraldoAnimaciones_127
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 16
+        width: 31
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21eed46cb535f96b0800000000000000
+      internalID: -5287415783875547630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HeraldoAnimaciones_0: -1972823528229792416
+      HeraldoAnimaciones_1: 7559507779149444451
+      HeraldoAnimaciones_10: 8623991028877631335
+      HeraldoAnimaciones_100: -464319484165206206
+      HeraldoAnimaciones_101: -7507086814208137627
+      HeraldoAnimaciones_102: 6807870123362724943
+      HeraldoAnimaciones_103: 8519276531558378144
+      HeraldoAnimaciones_104: 2288384015217887226
+      HeraldoAnimaciones_105: 5683600944072476668
+      HeraldoAnimaciones_106: 1841077256446363897
+      HeraldoAnimaciones_107: -3765732464177853444
+      HeraldoAnimaciones_108: 1250556612206735921
+      HeraldoAnimaciones_109: 6815982538025763032
+      HeraldoAnimaciones_11: -7315740654312428969
+      HeraldoAnimaciones_110: -682577614473003164
+      HeraldoAnimaciones_111: 1564816752280874945
+      HeraldoAnimaciones_112: -5938910932299207324
+      HeraldoAnimaciones_113: -1416313224000904118
+      HeraldoAnimaciones_114: 506610957407758040
+      HeraldoAnimaciones_115: -958125648141882395
+      HeraldoAnimaciones_116: -9208338564210543559
+      HeraldoAnimaciones_117: -6474730047822765903
+      HeraldoAnimaciones_118: 5691023452167660369
+      HeraldoAnimaciones_119: 8288540589805629643
+      HeraldoAnimaciones_12: -6073960520231008745
+      HeraldoAnimaciones_120: 7703194847882607832
+      HeraldoAnimaciones_121: -5392801657105134515
+      HeraldoAnimaciones_122: -8359019723931249064
+      HeraldoAnimaciones_123: -3993614741746667164
+      HeraldoAnimaciones_124: 7564077943667188880
+      HeraldoAnimaciones_125: 6354648149871847831
+      HeraldoAnimaciones_126: 7657404465595510797
+      HeraldoAnimaciones_127: -5287415783875547630
+      HeraldoAnimaciones_13: 5208615828345548586
+      HeraldoAnimaciones_14: -5563841372838534099
+      HeraldoAnimaciones_15: -2995743705860368316
+      HeraldoAnimaciones_16: 8190271200546780653
+      HeraldoAnimaciones_17: -5411259327648180196
+      HeraldoAnimaciones_18: -3585611729168901686
+      HeraldoAnimaciones_19: -4924341681970059059
+      HeraldoAnimaciones_2: -976811546125036011
+      HeraldoAnimaciones_20: 2969708603650480775
+      HeraldoAnimaciones_21: 8743489481617723582
+      HeraldoAnimaciones_22: 2274314718960415900
+      HeraldoAnimaciones_23: -2371711583846910934
+      HeraldoAnimaciones_24: 4864731742254492998
+      HeraldoAnimaciones_25: -5193494297914290892
+      HeraldoAnimaciones_26: 4864794220734127610
+      HeraldoAnimaciones_27: -7643838703664844787
+      HeraldoAnimaciones_28: 1138894405710516900
+      HeraldoAnimaciones_29: -3755292372775162373
+      HeraldoAnimaciones_3: -4276255300515519260
+      HeraldoAnimaciones_30: -2210809150482318400
+      HeraldoAnimaciones_31: 7951446660066210251
+      HeraldoAnimaciones_32: 3435032653946948063
+      HeraldoAnimaciones_33: 454201972085766372
+      HeraldoAnimaciones_34: 6275062394048645702
+      HeraldoAnimaciones_35: 8674440196490420422
+      HeraldoAnimaciones_36: 7481489768202099542
+      HeraldoAnimaciones_37: 9071491984092260838
+      HeraldoAnimaciones_38: -5831472752974248906
+      HeraldoAnimaciones_39: 8456976995094112179
+      HeraldoAnimaciones_4: 4685194414386686251
+      HeraldoAnimaciones_40: 1460561179048701355
+      HeraldoAnimaciones_41: 5392603016732921343
+      HeraldoAnimaciones_42: -1773841706383424180
+      HeraldoAnimaciones_43: 8077281110456891993
+      HeraldoAnimaciones_44: 4282734173995925907
+      HeraldoAnimaciones_45: 2698437939822688351
+      HeraldoAnimaciones_46: 3394595580776382705
+      HeraldoAnimaciones_47: 8121257533164289527
+      HeraldoAnimaciones_48: 3406931615587992564
+      HeraldoAnimaciones_49: -1391751545165128219
+      HeraldoAnimaciones_5: -1149079315301617131
+      HeraldoAnimaciones_50: -9078662741702419535
+      HeraldoAnimaciones_51: 5423573957629052534
+      HeraldoAnimaciones_52: 728456824934813702
+      HeraldoAnimaciones_53: 5869306967982828507
+      HeraldoAnimaciones_54: 5832504337516755093
+      HeraldoAnimaciones_55: -7592941657662713297
+      HeraldoAnimaciones_56: 4202421042037857385
+      HeraldoAnimaciones_57: -1865076386888178085
+      HeraldoAnimaciones_58: 8663968487782720487
+      HeraldoAnimaciones_59: 2166856139189933752
+      HeraldoAnimaciones_6: -1559340153982596140
+      HeraldoAnimaciones_60: -6776875683721727081
+      HeraldoAnimaciones_61: -4695225575897995720
+      HeraldoAnimaciones_62: -5324008454738148435
+      HeraldoAnimaciones_63: 8522843312908325175
+      HeraldoAnimaciones_64: 514456268703931325
+      HeraldoAnimaciones_65: -6847435993220714621
+      HeraldoAnimaciones_66: 2705368991086765708
+      HeraldoAnimaciones_67: -3295578869673946868
+      HeraldoAnimaciones_68: -5140688064974752492
+      HeraldoAnimaciones_69: -9119452290533777941
+      HeraldoAnimaciones_7: 1297582451524506244
+      HeraldoAnimaciones_70: -5213999313789279725
+      HeraldoAnimaciones_71: 5563562034889059369
+      HeraldoAnimaciones_72: 4866914049454666056
+      HeraldoAnimaciones_73: -5554917688631214691
+      HeraldoAnimaciones_74: -2546207342629000668
+      HeraldoAnimaciones_75: 5910723823601845733
+      HeraldoAnimaciones_76: 2784191880948789592
+      HeraldoAnimaciones_77: -4737102404543418713
+      HeraldoAnimaciones_78: -8838372377741507244
+      HeraldoAnimaciones_79: -2118056713911143885
+      HeraldoAnimaciones_8: 5300980490708847301
+      HeraldoAnimaciones_80: -9024634418571626554
+      HeraldoAnimaciones_81: -3998241028203404115
+      HeraldoAnimaciones_82: 255624272595280817
+      HeraldoAnimaciones_83: -3201281442613593844
+      HeraldoAnimaciones_84: -125472935025152891
+      HeraldoAnimaciones_85: -5481637129864804999
+      HeraldoAnimaciones_86: 4141226345767143931
+      HeraldoAnimaciones_87: 8099065054952849708
+      HeraldoAnimaciones_88: 5085798343739070550
+      HeraldoAnimaciones_89: 1642583470535729085
+      HeraldoAnimaciones_9: 6129887432892084050
+      HeraldoAnimaciones_90: -300055552353973877
+      HeraldoAnimaciones_91: 1356620713639523989
+      HeraldoAnimaciones_92: -4252760891952449588
+      HeraldoAnimaciones_93: 6812238497781539836
+      HeraldoAnimaciones_94: 5659367450581541764
+      HeraldoAnimaciones_95: -1926373613725409715
+      HeraldoAnimaciones_96: -7320622664568820301
+      HeraldoAnimaciones_97: -4086368738723119181
+      HeraldoAnimaciones_98: 8165194394933646350
+      HeraldoAnimaciones_99: -6320681284754826750
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

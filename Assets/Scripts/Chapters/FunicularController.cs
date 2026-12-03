@@ -15,6 +15,7 @@ namespace FrecuenciaCero
         [SerializeField] private FunicularBrakeStation[] stations = new FunicularBrakeStation[0];
         [SerializeField] private Transform[] spawnPoints = new Transform[0];
         [SerializeField] private Light2D alarmLight = null;
+        [SerializeField,Range(0,1)] private float alarmIntensityScale = .2f;
         [SerializeField] private Material silhouetteMaterial = null;
         [SerializeField] private DialogueSequence intro = null, outro = null;
         [SerializeField] private string nextScene = "", nextSpawn = "llegada_inicio";
@@ -25,6 +26,16 @@ namespace FrecuenciaCero
         private bool finishing, wasDead, noticed;
         private Text gauge;
         private Image flash;
+        // One speed model shared by the HUD and the car's visual/audio presentation.
+        public float CurrentSpeedKmh
+        {
+            get
+            {
+                var progress=LateChapters.Progress;
+                float done=progress.BrakesRepaired/(float)LateChapterProgress.BrakeCount;
+                return progress.FunicularCompleted?0:Mathf.Max(0,Mathf.Lerp(64,8,done)+Mathf.Sin(Time.time*7)*1.5f*(1-done));
+            }
+        }
 
         private IEnumerator Start()
         {
@@ -52,7 +63,7 @@ namespace FrecuenciaCero
             float done = progress.BrakesRepaired / (float)LateChapterProgress.BrakeCount;
             UpdateGauge(progress, done);
             if (alarmLight != null)
-                alarmLight.intensity = Mathf.Lerp(.15f, 1.1f, (Mathf.Sin(Time.time * 5f) + 1f) * .5f) * (1f - .85f * done);
+                alarmLight.intensity = Mathf.Lerp(.15f, 1.1f, (Mathf.Sin(Time.time * 5f) + 1f) * .5f) * (1f - .85f * done) * alarmIntensityScale;
             if (leo == null) return;
             if (wasDead && !leo.Dead) { ClearSilhouettes(); nextSpawnAt = Time.time + firstSpawnDelay; }
             wasDead = leo.Dead;
@@ -75,11 +86,16 @@ namespace FrecuenciaCero
         private void Spawn()
         {
             if (spawnPoints.Length == 0 || leo == null) return;
-            Transform point = spawnPoints[Random.Range(0, spawnPoints.Length)];
+            var safePoints = new List<Transform>();
+            foreach (var candidate in spawnPoints)
+                if (candidate != null && Vector2.Distance(candidate.position, leo.transform.position) >= 2f) safePoints.Add(candidate);
+            if (safePoints.Count == 0) return;
+            Transform point = safePoints[Random.Range(0, safePoints.Count)];
             GameObject obj = new GameObject("Silueta Trepadora", typeof(SpriteRenderer), typeof(TrepadoraSilhouette));
             obj.transform.position = new Vector3(point.position.x, point.position.y, leo.transform.position.z);
             TrepadoraSilhouette silhouette = obj.GetComponent<TrepadoraSilhouette>();
             silhouette.Configure(leo, silhouetteMaterial);
+            silhouette.Repelled += () => nextSpawnAt = Mathf.Max(nextSpawnAt, Time.time + 6f);
             silhouettes.Add(silhouette);
             if (!noticed) { noticed = true; SurvivalPlayer.Notify("Algo entra por las ventanas del vagón."); }
         }
@@ -138,7 +154,7 @@ namespace FrecuenciaCero
         private void UpdateGauge(LateChapterProgress progress, float done)
         {
             if (gauge == null) return;
-            float speed = progress.FunicularCompleted ? 0f : Mathf.Lerp(64f, 8f, done) + Mathf.Sin(Time.time * 7f) * 1.5f * (1f - done);
+            float speed = CurrentSpeedKmh;
             gauge.text = "DESCENSO  " + Mathf.Max(0, Mathf.RoundToInt(speed)) + " km/h   ·   FRENOS " + progress.BrakesRepaired + "/" + LateChapterProgress.BrakeCount;
             gauge.color = Color.Lerp(new Color(1f, .3f, .25f), new Color(.5f, 1f, .6f), done);
             if (flash != null) flash.color = new Color(.8f, .05f, .05f, progress.FunicularCompleted ? 0f : (Mathf.Sin(Time.time * 5f) + 1f) * .5f * .1f * (1f - done));

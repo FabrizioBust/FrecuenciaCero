@@ -29,13 +29,17 @@ namespace FrecuenciaCero
         private readonly ObjectiveState objectives;
         private readonly bool[] brakes = new bool[BrakeCount];
         private readonly bool[] switches = new bool[SwitchCount];
-        public LateChapterProgress(ObjectiveState objectives) { this.objectives = objectives; }
+        public TowerPreparationProgress Preparation { get; }
+        public TowerClimbProgress Climb { get; }
+        public HeraldProgress Herald { get; }
+        public LateChapterProgress(ObjectiveState objectives) { this.objectives = objectives; Preparation=new TowerPreparationProgress(objectives); Climb=new TowerClimbProgress(objectives); Herald=new HeraldProgress(); }
 
         public bool FunicularStarted { get; private set; }
         public bool FunicularIntroSeen { get; private set; }
         public bool FunicularCompleted { get; private set; }
         public int BrakesRepaired { get; private set; }
         public bool TowerStarted { get; private set; }
+        public bool AscentStarted { get; private set; }
         public int SwitchesOn { get; private set; }
         public bool SwitchesReady { get { return SwitchesOn >= SwitchCount; } }
         public bool EndingStarted { get; private set; }
@@ -58,12 +62,17 @@ namespace FrecuenciaCero
             if (BrakesRepaired >= BrakeCount)
             {
                 FunicularCompleted = true;
-                objectives.Set("funicular_arrival", "Llegar a la torre de transmisión");
+                objectives.Set("funicular_arrival", FunicularElevator.ReturnObjective);
             }
             else objectives.Set("funicular_brakes", "Reparar los frenos del funicular (" + BrakesRepaired + "/" + BrakeCount + ")");
             return true;
         }
 
+        public void StartAscent()
+        {
+            AscentStarted=true;
+            objectives.Set("n4_signal",MountainAscent.Objective);
+        }
         public void StartTower()
         {
             if (TowerStarted) return;

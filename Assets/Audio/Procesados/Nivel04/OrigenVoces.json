@@ -1,0 +1,9 @@
+{
+  "origen": "Sintesis local System.Speech / Microsoft Sabina Desktop (es-MX)",
+  "fragmentos": [
+    "Me recibes",
+    "Hay alguien ahi"
+  ],
+  "procesamiento": "Pitch 0.86, filtro telefonico, modulacion y ruido suave. Sin atribuir voces a personajes ni al Heraldo.",
+  "reproduccion": "Ocasional, limitada por avance y pausada durante dialogos; volumen de efectos."
+}

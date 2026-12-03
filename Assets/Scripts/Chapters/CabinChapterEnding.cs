@@ -73,7 +73,7 @@ namespace FrecuenciaCero
                 continueRequested = false;
                 if (SceneUtility.GetBuildIndexByScenePath(nextScene) < 0)
                 {
-                    note.text = "El capítulo III aún no está construido. En Unity: Frecuencia Cero ▸ Capítulos III y IV ▸ Construir escenas.";
+                    note.text = "No se puede cargar el capítulo III. Falta habilitar su escena en la lista de escenas del Build.";
                     continue;
                 }
                 note.text = "";

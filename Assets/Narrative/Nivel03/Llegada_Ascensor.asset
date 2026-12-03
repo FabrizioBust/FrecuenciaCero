@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FrecuenciaCero.DialogueSequence
   lines:
   - speaker: LEO
-    text: "El ascensor sube. La instalaci\xF3n est\xE1 justo encima."
+    text: El ascensor parece subir hacia la superficie.
     soundCue: 
   - speaker: LEO
-    text: Sea lo que sea lo que me espera arriba, ya no puedo volver por donde vine.
+    text: Necesito regresar al exterior.
     soundCue: 

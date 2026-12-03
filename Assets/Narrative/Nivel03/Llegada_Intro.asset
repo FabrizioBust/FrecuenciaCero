@@ -17,5 +17,5 @@ MonoBehaviour:
     text: "El t\xFAnel termina en una estaci\xF3n peque\xF1a. Hay un farol encendido... alguien lo mantiene."
     soundCue: 
   - speaker: LEO
-    text: Ese ascensor debe subir a la torre.
+    text: Ese ascensor debe llevarme de nuevo a la superficie.
     soundCue: 
