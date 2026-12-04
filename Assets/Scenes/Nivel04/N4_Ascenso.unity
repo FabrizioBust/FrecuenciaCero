@@ -605,7 +605,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: -2100
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: ae6f7cd28fa74d549a12656d215041ba, type: 2}
+  m_Sprite: {fileID: 21300000, guid: f2fb2586daafac2478ac41d43ee0b6b1, type: 2}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -2225,7 +2225,7 @@ MonoBehaviour:
   m_SelectionSources:
     rid: 8073822984862171141
   m_FalloffIntensity: 0.5
-  m_Color: {r: 0.63, g: 0.72, b: 0.85, a: 1}
+  m_Color: {r: 0.6, g: 0.7, b: 0.86, a: 1}
   m_Intensity: 0.3
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
@@ -2760,8 +2760,6 @@ MonoBehaviour:
   windows: []
   skyline:
   - {fileID: 15892136}
-  nightIntensity: 0.3
-  earlyDawnIntensity: 0.44
   director: {fileID: 591561887}
   introduction: {fileID: 0}
 --- !u!1 &1439996271
@@ -2827,6 +2825,8 @@ MonoBehaviour:
   cabinDoor: {fileID: 0}
   interference: {fileID: 8300000, guid: 664dec6130f0b4343bd39184550276cc, type: 3}
   distortedVoice: {fileID: 8300000, guid: fad461c5bdc57ce4ca3babdf0e557f62, type: 3}
+  lightExposureSeconds: 2.6
+  lightRespawnSeconds: 11
 --- !u!1 &1456880966
 GameObject:
   m_ObjectHideFlags: 0
@@ -2931,12 +2931,12 @@ GameObject:
   - component: {fileID: 1515116240}
   - component: {fileID: 1515116239}
   m_Layer: 0
-  m_Name: Baliza roja del ascenso
+  m_Name: "Anclaje de composici\xF3n \u2014 sin baliza"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1515116238
 Transform:
   m_ObjectHideFlags: 0

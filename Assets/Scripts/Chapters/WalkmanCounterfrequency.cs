@@ -47,9 +47,14 @@ namespace FrecuenciaCero
             IsEmitting=false;charge=0;
             if(!LateChapters.Progress.Herald.TryPulse(Time.time))return;
             PulsesEmitted++;source.PlayOneShot(pulse);
-            foreach(var encounter in FindObjectsByType<HeraldEncounter>())encounter.ReceiveCounterfrequency(transform.position,radius);
-            foreach(var sentinel in FindObjectsByType<TowerSignalSentinel>())sentinel.ReceiveCounterfrequency(transform.position,radius);
-            foreach(var boss in FindObjectsByType<TowerFinalBoss>())boss.ReceiveCounterfrequency(transform.position,radius);
+            var boss=FindAnyObjectByType<TowerFinalBoss>();
+            // A Deep encounter is an exclusive target domain. A Herald pulse never broadcasts boss damage.
+            if(boss!=null&&boss.EncounterActive)boss.ReceiveCounterfrequency(transform.position,radius);
+            else
+            {
+                foreach(var encounter in FindObjectsByType<HeraldEncounter>())encounter.ReceiveCounterfrequency(transform.position,radius);
+                foreach(var sentinel in FindObjectsByType<TowerSignalSentinel>())sentinel.ReceiveCounterfrequency(transform.position,radius);
+            }
             SurvivalPlayer.Notify("Pulso M-80 emitido · recarga: 6 s");
         }
         private void OnDisable(){emission?.Disable();IsEmitting=false;charge=0;source?.Stop();}

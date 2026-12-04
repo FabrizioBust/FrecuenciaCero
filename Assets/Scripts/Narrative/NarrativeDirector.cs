@@ -40,6 +40,7 @@ namespace FrecuenciaCero
             }
         }
         public bool IsLineComplete => CurrentLine != null && RevealedCharacters((CurrentLine.text ?? "").Length) >= (CurrentLine.text ?? "").Length;
+        private void Awake(){if(GetComponent<DialogueTextAudio>()==null)gameObject.AddComponent<DialogueTextAudio>();}
 
         public void SetPrompt(string prompt) { ContextPrompt = IsOpen ? null : prompt; }
 

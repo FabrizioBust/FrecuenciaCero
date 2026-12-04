@@ -34,6 +34,7 @@ namespace FrecuenciaCero
         private float elapsed, holdTime, headlightIntensity, secondaryIntensity;
         private bool transitioning, waitForSpaceRelease;
         private int voiceCue;
+        private DialogueTextAudio textAudio;
         private Vector3 truckOrigin, arrivalOrigin;
         private MaterialPropertyBlock beamProperties;
         public float Elapsed => elapsed;
@@ -43,6 +44,7 @@ namespace FrecuenciaCero
 
         private void Awake()
         {
+            textAudio=GetComponent<DialogueTextAudio>();if(textAudio==null)textAudio=gameObject.AddComponent<DialogueTextAudio>();
             truckOrigin = truck.localPosition;
             arrivalOrigin = arrival.localPosition;
             headlightIntensity = headlights.intensity;
@@ -141,6 +143,7 @@ namespace FrecuenciaCero
                 dialogueGroup.alpha = Mathf.SmoothStep(0, 1, (elapsed - 12) / .35f) *
                     (1 - Mathf.SmoothStep(0, 1, (elapsed - 22.4f) / .6f));
                 CueVoice(1, supervisorVoice);
+                textAudio.Feed("SUPERVISOR",subtitle.text.Length);
             }
             else if (elapsed >= 23 && elapsed < 28)
             {
@@ -149,6 +152,7 @@ namespace FrecuenciaCero
                 dialogueGroup.alpha = Mathf.SmoothStep(0, 1, (elapsed - 23) / .35f) *
                     (1 - Mathf.SmoothStep(0, 1, (elapsed - 27.4f) / .6f));
                 CueVoice(2, leoVoice);
+                textAudio.Feed("LEO",subtitle.text.Length);
             }
             else dialogueGroup.alpha = 0;
             if (elapsed >= 36) CueVoice(3, engineStop);
@@ -163,6 +167,7 @@ namespace FrecuenciaCero
             if (voiceCue >= cue) return;
             voiceCue = cue;
             voiceSource.Stop();
+            if(cue<=2){textAudio.ElectronicCue(true);return;}
             voiceSource.clip = clip;
             if (clip != null) voiceSource.Play();
         }

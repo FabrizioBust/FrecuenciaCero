@@ -2476,7 +2476,7 @@ MonoBehaviour:
   artwork: {fileID: 940303095}
   inspect: {fileID: 11400000, guid: 274ab30303d115c43b64bdc98d0aa0cb, type: 2}
   installed: {fileID: 11400000, guid: dbdd0fca98a5e4d4a861b3d91b64092a, type: 2}
-  exteriorSound: {fileID: 8300000, guid: fad461c5bdc57ce4ca3babdf0e557f62, type: 3}
+  exteriorSound: {fileID: 8300000, guid: 0bdfc12630665bc498f2a0866010ee3e, type: 3}
 --- !u!4 &1120978094
 Transform:
   m_ObjectHideFlags: 0
@@ -3355,8 +3355,6 @@ MonoBehaviour:
   - {fileID: 995183542}
   - {fileID: 855389885}
   skyline: []
-  nightIntensity: 0.26
-  earlyDawnIntensity: 0.44
   director: {fileID: 741898050}
   introduction: {fileID: 0}
 --- !u!1 &1478233759
@@ -3606,8 +3604,8 @@ MonoBehaviour:
   m_SelectionSources:
     rid: 8073822984862171141
   m_FalloffIntensity: 0.5
-  m_Color: {r: 0.65, g: 0.72, b: 0.88, a: 1}
-  m_Intensity: 0.28
+  m_Color: {r: 0.66, g: 0.74, b: 0.908, a: 1}
+  m_Intensity: 0.468
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
   m_ApplyToSortingLayers: 00000000i

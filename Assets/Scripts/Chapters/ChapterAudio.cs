@@ -30,10 +30,13 @@ namespace FrecuenciaCero
         public void PlayCue(string cue)
         {
             LastCue = cue; CuePlayed?.Invoke(cue); onCue.Invoke(cue);
+            if(DialogueTextAudio.IsSpokenCue(cue))
+            {var text=GetComponent<DialogueTextAudio>();if(text==null)text=gameObject.AddComponent<DialogueTextAudio>();text.ElectronicCue(true);return;}
             AudioClip clip = null;
             foreach (var recording in recordings) if (recording != null && recording.cue == cue && recording.clip != null) { clip = recording.clip; break; }
             if (clip == null) effects.TryGetValue(cue, out clip);
             if (clip == null) return;
+            if(DialogueTextAudio.IsSpeechClip(clip))return;
             RefreshVolume(); source.PlayOneShot(clip);
         }
         private void RefreshVolume() { if (source != null) source.volume = MenuPreferences.EffectsVolume * .65f; }

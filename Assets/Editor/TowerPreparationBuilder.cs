@@ -52,7 +52,6 @@ public static partial class LateChaptersBuilder
         Set(obj.GetComponent<TowerPreparationContext>(),s=>
         {
             s.FindProperty("site").intValue=(int)site;s.FindProperty("ambient").objectReferenceValue=GlobalLight();s.FindProperty("director").objectReferenceValue=director;s.FindProperty("introduction").objectReferenceValue=intro;
-            s.FindProperty("nightIntensity").floatValue=site==TowerPreparationContext.Site.Approach?.3f:.26f;s.FindProperty("earlyDawnIntensity").floatValue=.44f;
             var a=s.FindProperty("windows");a.arraySize=windows?.Length??0;for(int i=0;i<a.arraySize;i++)a.GetArrayElementAtIndex(i).objectReferenceValue=windows[i];
             a=s.FindProperty("skyline");a.arraySize=skyline?.Length??0;for(int i=0;i<a.arraySize;i++)a.GetArrayElementAtIndex(i).objectReferenceValue=skyline[i];
         });

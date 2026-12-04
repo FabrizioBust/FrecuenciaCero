@@ -22,6 +22,7 @@ namespace FrecuenciaCero
         private float startedAt, nextWind, nextSignal, windGain;
         private int lastInterference, signalBand;
         private bool ending;
+        private bool naturalOnly;
 
         private void Start()
         {
@@ -43,14 +44,14 @@ namespace FrecuenciaCero
         private void Update()
         {
             if (GameplayPause.IsPaused || wind == null) return;
-            windGain = Mathf.MoveTowards(windGain,ending?0:windLevel,Time.deltaTime*.18f);
+            windGain = Mathf.MoveTowards(windGain,ending&&!naturalOnly?0:windLevel,Time.deltaTime*.18f);
             wind.volume = MenuPreferences.EffectsVolume*windGain;
             signal.volume = MenuPreferences.EffectsVolume;
-            if (ending) return;
             if(Time.time>=nextWind)
             {
-                wind.Play(); nextWind=Time.time+windClip.length+Random.Range(6,11);
+                if(!ending||naturalOnly)wind.Play(); nextWind=Time.time+windClip.length+Random.Range(6,11);
             }
+            if (ending) return;
             bool speaking = narrative != null && narrative.IsOpen || player != null && player.Cinematic;
             if(speaking) { signal.Stop(); return; }
             if(leo==null||lookout==null||interference.Length==0||Time.time<startedAt+4) return;
@@ -86,6 +87,7 @@ namespace FrecuenciaCero
             var clip=AudioClip.Create("Viento filtrado de montaña",data.Length,1,rate,false);clip.SetData(data,0);return clip;
         }
         public void EndAmbience() { ending=true;signal?.Stop(); }
+        public void RestoreNaturalAmbience(){ending=true;naturalOnly=true;windLevel=.055f;signal?.Stop();}
         private void OnDisable() { wind?.Stop();signal?.Stop(); }
         private void OnDestroy() { if(windClip!=null) Destroy(windClip); }
     }

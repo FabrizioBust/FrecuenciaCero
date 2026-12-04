@@ -34,7 +34,7 @@ namespace FrecuenciaCero
             for(int i=0;i<voices.Length;i++)
             {
                 string key="n4_ambient_voice_"+i;
-                if(Progress<(i==0 ? .32f : .78f)||FunicularState.Seen(key)||voices[i]==null)continue;
+                if(Progress<(i==0 ? .32f : .78f)||FunicularState.Seen(key)||voices[i]==null||DialogueTextAudio.IsSpeechClip(voices[i]))continue;
                 FunicularState.MarkSeen(key);radioVoice.PlayOneShot(voices[i]);nextVoice=Time.time+18;break;
             }
         }

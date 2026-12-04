@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14245ed17c4304c4996e9a85cd59059d, type: 3}
+  m_Name: PresentacionFinal
+  m_EditorClassIdentifier: Assembly-CSharp::FrecuenciaCero.FinalePresentationData
+  finalMusic: {fileID: 8300000, guid: f8c6e6273bbf037478981563d7b82ed5, type: 3}
+  frequency: {fileID: 11400000, guid: 51329319b1c65be4f9d2a11a5e690a77, type: 2}
+  cabinet: {fileID: 21300000, guid: 4f371a799aa3ce14c9c5185e2c993d47, type: 3}
+  finalRadio: {fileID: 11400000, guid: 1e558c689cb2cbe498afa297e63f258f, type: 2}
+  epilogue:
+  - "Leo fue rescatado aquella misma ma\xF1ana.\n\nLos documentos recuperados durante su recorrido permitieron descubrir la verdadera historia de Cima del \xC1guila."
+  - "Durante la Guerra Fr\xEDa, la monta\xF1a hab\xEDa albergado una instalaci\xF3n clandestina de origen sovi\xE9tico, oculta bajo la apariencia de una infraestructura de telecomunicaciones."
+  - "En 1980, un grupo de investigadores comenz\xF3 a experimentar con sujetos humanos, frecuencias electromagn\xE9ticas y antiguos rituales.\n\nBuscaban demostrar que la conciencia pod\xEDa existir m\xE1s all\xE1 del cuerpo."
+  - 'Los experimentos tuvieron consecuencias que nadie pudo prever.
+
+
+    Las conciencias de los sujetos quedaron atrapadas en una frecuencia desconocida, incapaces de abandonar las instalaciones.'
+  - "Los investigadores abandonaron la monta\xF1a, pero la torre continu\xF3 transmitiendo.\n\nDurante d\xE9cadas, aquella se\xF1al mantuvo con vida algo que jam\xE1s debi\xF3 existir."
+  - "Las voces, las criaturas y las apariciones que Leo encontr\xF3 no eran simples alucinaciones.\n\nEran las consecuencias de un experimento que nunca hab\xEDa terminado."
+  - "La reparaci\xF3n del transmisor interrumpi\xF3 definitivamente la frecuencia an\xF3mala.\n\nLas manifestaciones cesaron y las conciencias dejaron de estar atrapadas en la se\xF1al."
+  - "Las instalaciones fueron clausuradas y el acceso a Cima del \xC1guila qued\xF3 restringido.\n\nLos documentos recuperados permitieron esclarecer parte de lo sucedido, aunque muchos de los secretos de la instalaci\xF3n permanecieron sin respuesta."
+  - "Leo nunca regres\xF3 a aquella monta\xF1a."
+  credits: "EQUIPO DE DESARROLLO\n\nBustios Rodriguez, Fabrizio Imanol\nSanchez Valdivieso, Alexander Benito\nCotrina Quiroz, Jorge Alexander\nSandoval Lopez, Rood Van\n\nM\xDASICA DEL MEN\xDA\n\nSCP-x5x (Outer Thoughts) \u2014 Kevin MacLeod\nOrigen: https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2000011\nCreative Commons Attribution 4.0 International (CC BY 4.0)\nhttps://creativecommons.org/licenses/by/4.0/\nPista original; reproducci\xF3n en bucle y ajustes de volumen.\n\nMOTOR DE DESARROLLO\nUnity"
+  endingMusicCredits: "Ave Maria\n\nJohann Sebastian Bach & Charles Gounod\n\nInterpretaci\xF3n al piano\nKassia\n\n\u2117 2020 Kassia"
+  creditsFont: {fileID: 0}
+  importedMusicSeconds: 182.136

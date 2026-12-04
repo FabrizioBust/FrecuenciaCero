@@ -32,7 +32,8 @@ namespace FrecuenciaCero
         public TowerPreparationProgress Preparation { get; }
         public TowerClimbProgress Climb { get; }
         public HeraldProgress Herald { get; }
-        public LateChapterProgress(ObjectiveState objectives) { this.objectives = objectives; Preparation=new TowerPreparationProgress(objectives); Climb=new TowerClimbProgress(objectives); Herald=new HeraldProgress(); }
+        public FinaleProgress Finale { get; }
+        public LateChapterProgress(ObjectiveState objectives) { this.objectives = objectives; Preparation=new TowerPreparationProgress(objectives); Climb=new TowerClimbProgress(objectives); Herald=new HeraldProgress(); Finale=new FinaleProgress(); }
 
         public bool FunicularStarted { get; private set; }
         public bool FunicularIntroSeen { get; private set; }

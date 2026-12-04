@@ -24,7 +24,7 @@ namespace FrecuenciaCero
         private void Start()
         {
             LateChapters.Progress.Climb.Visit(intermediate);
-            LateChapters.Progress.Preparation.AdvanceDawn(intermediate?.65f:.54f);
+            LateChapters.Progress.Preparation.AdvanceDawn(intermediate?.63f:.54f);
             cloudOrigins=new Vector3[cloudLayers.Length];for(int i=0;i<cloudLayers.Length;i++)cloudOrigins[i]=cloudLayers[i].transform.position;
             cameraOrigin=worldCamera.transform.position;
             metal=gameObject.AddComponent<AudioSource>();metal.playOnAwake=false;metal.loop=false;metal.spatialBlend=0;
@@ -38,9 +38,7 @@ namespace FrecuenciaCero
             if(GameplayPause.IsPaused)return;
             if(ambient!=null)
             {
-                float k=Mathf.InverseLerp(-10,10,leo.transform.position.y);
-                ambient.intensity=intermediate?Mathf.Lerp(.34f,.42f,k):Mathf.Lerp(.26f,.31f,k);
-                ambient.color=intermediate?Color.Lerp(new Color(.65f,.73f,.91f),new Color(.9f,.78f,.84f),k):new Color(.58f,.69f,.9f);
+                TowerDawnLighting.Advance(ambient,TowerDawnLighting.HeightPhase(climber,intermediate?.63f:.54f,intermediate?.72f:.60f));
             }
             bool acting=leo.CanAct;
             if(metal!=null)metal.volume=MenuPreferences.EffectsVolume*(intermediate?.055f:.04f);
@@ -57,7 +55,7 @@ namespace FrecuenciaCero
                 {
                     FunicularState.MarkSeen(key);appearanceUntil=Time.time+2.8f;
                     distantHerald.transform.position=new Vector3(leo.transform.position.x>0?-4.8f:4.8f,leo.transform.position.y+1.2f,0);
-                    if(distantVoice!=null&&!voice.isPlaying)voice.PlayOneShot(distantVoice);
+                    if(distantVoice!=null&&!DialogueTextAudio.IsSpeechClip(distantVoice)&&!voice.isPlaying)voice.PlayOneShot(distantVoice);
                 }
             }
             if(distantHerald!=null)

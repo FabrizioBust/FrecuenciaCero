@@ -1,0 +1,1380 @@
+fileFormatVersion: 2
+guid: 35b36211aa26a2b4c8d520009cfa1826
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7157378707084259405
+    second: TransmisorIndependiente_0
+  - first:
+      213: 3977606680585760975
+    second: TransmisorIndependiente_1
+  - first:
+      213: -6032117951911119425
+    second: TransmisorIndependiente_2
+  - first:
+      213: 6427058949576557830
+    second: TransmisorIndependiente_3
+  - first:
+      213: -5378538979692411114
+    second: TransmisorIndependiente_4
+  - first:
+      213: 6266485806672104876
+    second: TransmisorIndependiente_5
+  - first:
+      213: -5707229246946484415
+    second: TransmisorIndependiente_6
+  - first:
+      213: -6092400987615451906
+    second: TransmisorIndependiente_7
+  - first:
+      213: 2741062828717279127
+    second: TransmisorIndependiente_8
+  - first:
+      213: 3751289903230528093
+    second: TransmisorIndependiente_9
+  - first:
+      213: -8514645231175834277
+    second: TransmisorIndependiente_10
+  - first:
+      213: 2532024259202100570
+    second: TransmisorIndependiente_11
+  - first:
+      213: -6192508920688270108
+    second: TransmisorIndependiente_12
+  - first:
+      213: -8300322230027610324
+    second: TransmisorIndependiente_13
+  - first:
+      213: -1718032774276916200
+    second: TransmisorIndependiente_14
+  - first:
+      213: 6037455139844375381
+    second: TransmisorIndependiente_15
+  - first:
+      213: -1885987631052981056
+    second: TransmisorIndependiente_16
+  - first:
+      213: -5404802897055858861
+    second: TransmisorIndependiente_17
+  - first:
+      213: 2116420706631441128
+    second: TransmisorIndependiente_18
+  - first:
+      213: 707901192911977385
+    second: TransmisorIndependiente_19
+  - first:
+      213: -7502006765299831278
+    second: TransmisorIndependiente_20
+  - first:
+      213: -3929653186703819801
+    second: TransmisorIndependiente_21
+  - first:
+      213: -5213611458772766371
+    second: TransmisorIndependiente_22
+  - first:
+      213: -4493991819689812092
+    second: TransmisorIndependiente_23
+  - first:
+      213: -4161135265142447974
+    second: TransmisorIndependiente_24
+  - first:
+      213: -7877166375002192453
+    second: TransmisorIndependiente_25
+  - first:
+      213: -7965107338228011734
+    second: TransmisorIndependiente_26
+  - first:
+      213: 3833830796921339448
+    second: TransmisorIndependiente_27
+  - first:
+      213: -5711012657206610087
+    second: TransmisorIndependiente_28
+  - first:
+      213: 1299100451673687061
+    second: TransmisorIndependiente_29
+  - first:
+      213: 8347622671169659868
+    second: TransmisorIndependiente_30
+  - first:
+      213: 7259510244633918315
+    second: TransmisorIndependiente_31
+  - first:
+      213: -5421447708790411697
+    second: TransmisorIndependiente_32
+  - first:
+      213: -6911585907321841193
+    second: TransmisorIndependiente_33
+  - first:
+      213: 819615838624807857
+    second: TransmisorIndependiente_34
+  - first:
+      213: -2817104817601101808
+    second: TransmisorIndependiente_35
+  - first:
+      213: 4426207168326797430
+    second: TransmisorIndependiente_36
+  - first:
+      213: 9031563042019441740
+    second: TransmisorIndependiente_37
+  - first:
+      213: -2831233770098040149
+    second: TransmisorIndependiente_38
+  - first:
+      213: -1905604291856431243
+    second: TransmisorIndependiente_39
+  - first:
+      213: -1801973656889844134
+    second: TransmisorIndependiente_40
+  - first:
+      213: 2900859208436485097
+    second: TransmisorIndependiente_41
+  - first:
+      213: -521346398113844590
+    second: TransmisorIndependiente_42
+  - first:
+      213: 7943243852737094942
+    second: TransmisorIndependiente_43
+  - first:
+      213: 6582529998134814884
+    second: TransmisorIndependiente_44
+  - first:
+      213: -3092954913336736571
+    second: TransmisorIndependiente_45
+  - first:
+      213: 2245092632652694354
+    second: TransmisorIndependiente_46
+  - first:
+      213: -953354099072050949
+    second: TransmisorIndependiente_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.06}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TransmisorIndependiente_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1448
+        height: 1083
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bf4c41ccf1ebac90800000000000000
+      internalID: -7157378707084259405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_1
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 1081
+        width: 14
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc0f884a33c433730800000000000000
+      internalID: 3977606680585760975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_2
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1042
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb5b419aeac994ca0800000000000000
+      internalID: -6032117951911119425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_3
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 1042
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60581080010813950800000000000000
+      internalID: 6427058949576557830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_4
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 1012
+        width: 37
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61787d07b479b55b0800000000000000
+      internalID: -5378538979692411114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_5
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 1052
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cadc7b0d3a707f650800000000000000
+      internalID: 6266485806672104876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_6
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 1039
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14fd804fc39dbc0b0800000000000000
+      internalID: -5707229246946484415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_7
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 1053
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef421f7a491737ba0800000000000000
+      internalID: -6092400987615451906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_8
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 1055
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79788b4be163a0620800000000000000
+      internalID: 2741062828717279127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_9
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 1045
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5aa093ba424f0430800000000000000
+      internalID: 3751289903230528093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_10
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 1044
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b556a475647e5d980800000000000000
+      internalID: -8514645231175834277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_11
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 1044
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5da96406ae832320800000000000000
+      internalID: 2532024259202100570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_12
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 1042
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e420f922f9cf0aa0800000000000000
+      internalID: -6192508920688270108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_13
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 1019
+        width: 34
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c271de5a8e45fcc80800000000000000
+      internalID: -8300322230027610324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_14
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 1033
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81cdeb85b425828e0800000000000000
+      internalID: -1718032774276916200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_15
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 1036
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 553c7cd367959c350800000000000000
+      internalID: 6037455139844375381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_16
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 1022
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc7e40fd30a3d5e0800000000000000
+      internalID: -1885987631052981056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_17
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 1012
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35fbbf7a6684ef4b0800000000000000
+      internalID: -5404802897055858861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_18
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 1014
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea5c0e5b690f5d10800000000000000
+      internalID: 2116420706631441128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_19
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 1014
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9abf7936268f2d900800000000000000
+      internalID: 707901192911977385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_20
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 1014
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ee9b3289483e790800000000000000
+      internalID: -7502006765299831278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_21
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 1022
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb79043f311779c0800000000000000
+      internalID: -3929653186703819801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_22
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 1004
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5171fa400885a7b0800000000000000
+      internalID: -5213611458772766371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_23
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 1005
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48f90eb004222a1c0800000000000000
+      internalID: -4493991819689812092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_24
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 1007
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9065d2e58da046c0800000000000000
+      internalID: -4161135265142447974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_25
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 1008
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5c75dbaeeaea290800000000000000
+      internalID: -7877166375002192453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_26
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 994
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2def0ba311467190800000000000000
+      internalID: -7965107338228011734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_27
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 996
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ef27b1cc0843530800000000000000
+      internalID: 3833830796921339448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_28
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 994
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 957b07b1f386eb0b0800000000000000
+      internalID: -5711012657206610087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_29
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 988
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5144f855af4570210800000000000000
+      internalID: 1299100451673687061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_30
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 994
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3a0128796b8d370800000000000000
+      internalID: 8347622671169659868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_31
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 994
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6bb6beda16feb460800000000000000
+      internalID: 7259510244633918315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_32
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 987
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4e213d680623c4b0800000000000000
+      internalID: -5421447708790411697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_33
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 978
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d95c778c3d1510a0800000000000000
+      internalID: -6911585907321841193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_34
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 953
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bbf381434cdf5b00800000000000000
+      internalID: 819615838624807857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_35
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 31
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01048d31812a7e8d0800000000000000
+      internalID: -2817104817601101808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_36
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 39
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6780862f7fb0d6d30800000000000000
+      internalID: 4426207168326797430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_37
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 35
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c7d164cbe865d70800000000000000
+      internalID: 9031563042019441740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_38
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 33
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba26739f2ef65b8d0800000000000000
+      internalID: -2831233770098040149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_39
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 37
+        width: 64
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 577007d2efeed85e0800000000000000
+      internalID: -1905604291856431243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_40
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 33
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e187e918a1ef6e0800000000000000
+      internalID: -1801973656889844134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_41
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 9
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb0746a41ce14820800000000000000
+      internalID: 2900859208436485097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_42
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 17
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 292be7f863ec3c8f0800000000000000
+      internalID: -521346398113844590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_43
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 15
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1523bee2321c3e60800000000000000
+      internalID: 7943243852737094942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_44
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 15
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a8ad265828d95b50800000000000000
+      internalID: 6582529998134814884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_45
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 17
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c4c34cb4ed9315d0800000000000000
+      internalID: -3092954913336736571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_46
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 6
+        width: 52
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2534c19badb282f10800000000000000
+      internalID: 2245092632652694354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TransmisorIndependiente_47
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 0
+        width: 33
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf8d5ab7f7105c2f0800000000000000
+      internalID: -953354099072050949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TransmisorIndependiente_0: -7157378707084259405
+      TransmisorIndependiente_1: 3977606680585760975
+      TransmisorIndependiente_10: -8514645231175834277
+      TransmisorIndependiente_11: 2532024259202100570
+      TransmisorIndependiente_12: -6192508920688270108
+      TransmisorIndependiente_13: -8300322230027610324
+      TransmisorIndependiente_14: -1718032774276916200
+      TransmisorIndependiente_15: 6037455139844375381
+      TransmisorIndependiente_16: -1885987631052981056
+      TransmisorIndependiente_17: -5404802897055858861
+      TransmisorIndependiente_18: 2116420706631441128
+      TransmisorIndependiente_19: 707901192911977385
+      TransmisorIndependiente_2: -6032117951911119425
+      TransmisorIndependiente_20: -7502006765299831278
+      TransmisorIndependiente_21: -3929653186703819801
+      TransmisorIndependiente_22: -5213611458772766371
+      TransmisorIndependiente_23: -4493991819689812092
+      TransmisorIndependiente_24: -4161135265142447974
+      TransmisorIndependiente_25: -7877166375002192453
+      TransmisorIndependiente_26: -7965107338228011734
+      TransmisorIndependiente_27: 3833830796921339448
+      TransmisorIndependiente_28: -5711012657206610087
+      TransmisorIndependiente_29: 1299100451673687061
+      TransmisorIndependiente_3: 6427058949576557830
+      TransmisorIndependiente_30: 8347622671169659868
+      TransmisorIndependiente_31: 7259510244633918315
+      TransmisorIndependiente_32: -5421447708790411697
+      TransmisorIndependiente_33: -6911585907321841193
+      TransmisorIndependiente_34: 819615838624807857
+      TransmisorIndependiente_35: -2817104817601101808
+      TransmisorIndependiente_36: 4426207168326797430
+      TransmisorIndependiente_37: 9031563042019441740
+      TransmisorIndependiente_38: -2831233770098040149
+      TransmisorIndependiente_39: -1905604291856431243
+      TransmisorIndependiente_4: -5378538979692411114
+      TransmisorIndependiente_40: -1801973656889844134
+      TransmisorIndependiente_41: 2900859208436485097
+      TransmisorIndependiente_42: -521346398113844590
+      TransmisorIndependiente_43: 7943243852737094942
+      TransmisorIndependiente_44: 6582529998134814884
+      TransmisorIndependiente_45: -3092954913336736571
+      TransmisorIndependiente_46: 2245092632652694354
+      TransmisorIndependiente_47: -953354099072050949
+      TransmisorIndependiente_5: 6266485806672104876
+      TransmisorIndependiente_6: -5707229246946484415
+      TransmisorIndependiente_7: -6092400987615451906
+      TransmisorIndependiente_8: 2741062828717279127
+      TransmisorIndependiente_9: 3751289903230528093
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

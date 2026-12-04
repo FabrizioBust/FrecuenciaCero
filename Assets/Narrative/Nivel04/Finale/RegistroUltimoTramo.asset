@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4400000000000000000000000000007, type: 3}
+  m_Name: RegistroUltimoTramo
+  m_EditorClassIdentifier: Assembly-CSharp::FrecuenciaCero.DocumentDefinition
+  title: "Registro t\xE9cnico de 1980"
+  body: "La revisi\xF3n del transmisor superior es el \xFAnico procedimiento capaz de interrumpir el portador principal.\n\nLos protocolos de ensayo contienen diagramas de circuitos junto a s\xEDmbolos y secuencias de gestos que no corresponden a ning\xFAn manual de telecomunicaciones. El responsable insiste en que ambas partes del procedimiento deben mantenerse juntas.\n\nLa caja principal requiere alimentaci\xF3n, continuidad de portadora y tierra. Tras reconectar, debe estabilizarse la frecuencia de referencia y reiniciarse el transmisor."
+  illustration: {fileID: 0}

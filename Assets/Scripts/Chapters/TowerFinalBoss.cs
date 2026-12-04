@@ -29,11 +29,15 @@ namespace FrecuenciaCero
         private int patrolDir = -1;
         private float animTime, hurtUntil, attackUntil, nextAttackAt, deathProgress;
         private bool wasDead, isAttacking;
+        private float hudAlpha;
+        private bool engaged;
 
         private GUIStyle titleStyle, hintStyle;
 
         public int Health { get; private set; } = MaxHealth;
         public bool Defeated { get; private set; }
+        public bool EncounterActive => gameObject.scene.name=="N4_TorreSuperior"&&leo!=null&&climber!=null&&!Defeated&&!leo.Dead&&!leo.Cinematic&&leo.CanAct&&!climber.IsClimbing&&climber.CurrentDeck==bossDeck;
+        public bool HudVisible => engaged&&hudAlpha>.01f&&leo!=null&&!leo.Dead&&!leo.Cinematic&&!GameplayPause.IsPaused&&HudVisibility.IsVisible;
 
         public void Configure(SurvivalPlayer player, TowerClimbController towerClimber, Material material)
         {
@@ -91,6 +95,8 @@ namespace FrecuenciaCero
 
         private void ResetBoss()
         {
+            if(LateChapters.Progress.Finale.DeepDefeated)
+            {Health=0;Defeated=true;deathProgress=1;if(art!=null)art.enabled=false;if(aura!=null)aura.enabled=false;return;}
             Health = MaxHealth;
             Defeated = false;
             deathProgress = 0f;
@@ -109,12 +115,16 @@ namespace FrecuenciaCero
         private void Update()
         {
             if (GameplayPause.InputsBlocked || leo == null || climber == null || climber.DeckCount == 0) return;
+            if(gameObject.scene.name!="N4_TorreSuperior")return;
+            if(EncounterActive)engaged=true;
+            hudAlpha=Mathf.MoveTowards(hudAlpha,EncounterActive?1:0,Time.deltaTime*.8f);
 
             if (leo.Dead) { wasDead = true; return; }
             if (wasDead) { wasDead = false; ResetBoss(); return; }
 
             if (Defeated)
             {
+                UpdateAnimation(hurtFrames,4f,loop:false);
                 deathProgress = Mathf.MoveTowards(deathProgress, 1f, Time.deltaTime * 0.85f);
                 if (art != null)
                 {
@@ -201,7 +211,7 @@ namespace FrecuenciaCero
 
         public bool ReceiveCounterfrequency(Vector2 origin, float radius)
         {
-            if (Defeated || Time.time < hurtUntil) return false;
+            if (!EncounterActive || Time.time < hurtUntil) return false;
             if (Vector2.Distance(origin, transform.position) > Mathf.Max(radius, 5.2f)) return false;
 
             Health = Mathf.Max(0, Health - 1);
@@ -210,7 +220,8 @@ namespace FrecuenciaCero
             if (Health <= 0)
             {
                 Defeated = true;
-                SurvivalPlayer.Notify("¡El Centinela de la Torre ha sido derrotado!");
+                LateChapters.Progress.Finale.MarkDeepDefeated();
+                SurvivalPlayer.Notify("Deep ha sido derrotado.");
                 return true;
             }
 
@@ -229,7 +240,7 @@ namespace FrecuenciaCero
 
         private void OnGUI()
         {
-            if (Defeated || leo == null || leo.Dead || leo.Cinematic || GameplayPause.IsPaused || !HudVisibility.IsVisible)
+            if (!HudVisible)
                 return;
 
             if (titleStyle == null)
@@ -266,8 +277,8 @@ namespace FrecuenciaCero
                 DrawRect(new Rect(x - 10f, y - 4f, barW + 20f, 52f), new Color(0.03f, 0.04f, 0.05f, 0.88f));
                 DrawRect(new Rect(x - 10f, y - 4f, barW + 20f, 1.5f), new Color(0.75f, 0.2f, 0.25f, 0.9f));
 
-                GUI.color = Color.white;
-                GUI.Label(new Rect(x, y - 2f, barW, 18f), "CENTINELA DE LA TORRE", titleStyle);
+                GUI.color = new Color(1,1,1,hudAlpha);
+                GUI.Label(new Rect(x, y - 2f, barW, 18f), "Deep", titleStyle);
 
                 float segGap = 6f;
                 float segW = (barW - segGap * (MaxHealth - 1)) / MaxHealth;
@@ -280,6 +291,7 @@ namespace FrecuenciaCero
                 }
 
                 GUI.color = Color.white;
+                GUI.color=new Color(1,1,1,hudAlpha);
                 GUI.Label(new Rect(x, y + 31f, barW, 16f), $"Pulso M-80 [C] para derrotarlo ({Health}/{MaxHealth})", hintStyle);
             }
             finally
@@ -290,11 +302,16 @@ namespace FrecuenciaCero
             }
         }
 
-        private static void DrawRect(Rect area, Color color)
+        private void DrawRect(Rect area, Color color)
         {
             GUI.color = color;
+            GUI.color=new Color(color.r,color.g,color.b,color.a*hudAlpha);
             GUI.DrawTexture(area, Texture2D.whiteTexture);
             GUI.color = Color.white;
+        }
+        private void OnDestroy()
+        {
+            foreach(var frames in new[]{walkFrames,chaseFrames,attackFrames,hurtFrames})if(frames!=null)foreach(var sprite in frames)if(sprite!=null)Destroy(sprite);
         }
     }
 }

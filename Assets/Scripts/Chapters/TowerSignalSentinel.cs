@@ -53,6 +53,7 @@ namespace FrecuenciaCero
 
         private void Update()
         {
+            if(LateChapters.Progress.Finale.TransmissionRestored){gameObject.SetActive(false);return;}
             if (GameplayPause.InputsBlocked || leo == null || climber == null || climber.DeckCount < 2) return;
 
             if (leo.Dead)

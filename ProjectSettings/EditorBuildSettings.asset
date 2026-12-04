@@ -86,6 +86,15 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Nivel04/N4_TorreIntermedia.unity
     guid: 3abc051417c7c27469051cd6b5a0fa13
+  - enabled: 1
+    path: Assets/Scenes/Nivel04/N4_TorreSuperior.unity
+    guid: 91c1f67d124d8b849883bd3ea506a125
+  - enabled: 1
+    path: Assets/Scenes/Nivel04/N4_AscensoFinal.unity
+    guid: f81d8f14070251648b2e2058638e6522
+  - enabled: 1
+    path: Assets/Scenes/Nivel04/N4_ReparacionFinal.unity
+    guid: 560ab9d33b41d914895fbe7d70c40482
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

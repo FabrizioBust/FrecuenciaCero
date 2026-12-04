@@ -59,11 +59,6 @@ namespace FrecuenciaCero
                     var sentinelObj=new GameObject("Eco de la Torre",typeof(SpriteRenderer),typeof(TowerSignalSentinel));
                     sentinelObj.GetComponent<TowerSignalSentinel>().Configure(leo,climber,leoRenderer!=null?leoRenderer.sprite:null,sharedMat);
                 }
-                if(FindAnyObjectByType<TowerFinalBoss>()==null)
-                {
-                    var bossObj=new GameObject("Centinela de la Torre",typeof(SpriteRenderer),typeof(TowerFinalBoss));
-                    bossObj.GetComponent<TowerFinalBoss>().Configure(leo,climber,sharedMat);
-                }
             }
         }
         private AudioSource MakeSource(string label)
@@ -76,6 +71,8 @@ namespace FrecuenciaCero
         {
             if(GameplayPause.InputsBlocked)return;
             if(leo==null||visual==null)return;
+            if(LateChapters.Progress.Finale.TransmissionRestored)
+            {Change(Phase.Dormant);visual.Pose(HeraldVisual.Motion.Observe,0);radio.Stop();voice.Stop();return;}
             if(leo.Dead)
             {Change(Phase.Dormant);visual.Pose(HeraldVisual.Motion.Observe,0);radio.Stop();voice.Stop();nextSpawn=Time.time+8;return;}
             if(!leo.CanAct)
@@ -159,7 +156,7 @@ namespace FrecuenciaCero
                 if(FunicularState.Seen(key)||leo.transform.position.x<sightings[i].triggerX)continue;
                 if(leo.transform.position.x>sightings[i].position.x+2){FunicularState.MarkSeen(key);continue;}
                 sighting=i;FunicularState.MarkSeen(key);visual.transform.position=sightings[i].position;Change(Phase.Appearing);nextRadio=Time.time;
-                if(stage==Stage.Summit&&distortedVoice!=null)voice.PlayOneShot(distortedVoice);
+                if(stage==Stage.Summit&&interference!=null)voice.PlayOneShot(interference);
                 return;
             }
         }
@@ -173,7 +170,7 @@ namespace FrecuenciaCero
             float x=Mathf.Abs(leo.transform.position.x-left)>Mathf.Abs(leo.transform.position.x-right)?left:right;
             if(Mathf.Abs(x-leo.transform.position.x)<3.8f)return;
             visual.transform.position=new Vector2(x,bounds.y);Change(Phase.Appearing);nextAttack=Time.time+3;nextRadio=Time.time;
-            if(distortedVoice!=null)voice.PlayOneShot(distortedVoice);
+            if(interference!=null)voice.PlayOneShot(interference);
             if(stage==Stage.Training&&!FunicularState.Seen("herald_defense_tutorial"))
             {FunicularState.MarkSeen("herald_defense_tutorial");SurvivalPlayer.Notify("C — emite la contrafrecuencia del M-80. Acércate a menos de 5 m; después espera su recarga.");}
         }
