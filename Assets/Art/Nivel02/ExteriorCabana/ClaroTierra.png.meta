@@ -1,0 +1,730 @@
+fileFormatVersion: 2
+guid: 770df3fb64e9a764789cb4677e039094
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7737556440213873424
+    second: ClaroTierra_0
+  - first:
+      213: -5215245742431858440
+    second: ClaroTierra_1
+  - first:
+      213: -864854381956904103
+    second: ClaroTierra_2
+  - first:
+      213: -172965705879251344
+    second: ClaroTierra_3
+  - first:
+      213: -8680267360154814637
+    second: ClaroTierra_4
+  - first:
+      213: 6426555311942411652
+    second: ClaroTierra_5
+  - first:
+      213: 6898975979175986593
+    second: ClaroTierra_6
+  - first:
+      213: -388237451927334120
+    second: ClaroTierra_7
+  - first:
+      213: 9202727955738912362
+    second: ClaroTierra_8
+  - first:
+      213: -4616222822419917057
+    second: ClaroTierra_9
+  - first:
+      213: 3370073333382944515
+    second: ClaroTierra_10
+  - first:
+      213: -1901458979583015982
+    second: ClaroTierra_11
+  - first:
+      213: 4463373316079740800
+    second: ClaroTierra_12
+  - first:
+      213: 3490212551816120551
+    second: ClaroTierra_13
+  - first:
+      213: -7177988743632379667
+    second: ClaroTierra_14
+  - first:
+      213: 6464231267765926240
+    second: ClaroTierra_15
+  - first:
+      213: -6941390144981798916
+    second: ClaroTierra_16
+  - first:
+      213: 2631578700077767324
+    second: ClaroTierra_17
+  - first:
+      213: 6730188382892841914
+    second: ClaroTierra_18
+  - first:
+      213: 5693344262292637774
+    second: ClaroTierra_19
+  - first:
+      213: -2287724461256581918
+    second: ClaroTierra_20
+  - first:
+      213: 2965674980741495538
+    second: ClaroTierra_21
+  - first:
+      213: -1185275262606485987
+    second: ClaroTierra_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ClaroTierra_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 605
+        width: 76
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 013eb784692516b60800000000000000
+      internalID: 7737556440213873424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ClaroTierra_1
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 559
+        width: 95
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f01bf9f0a9bf97b0800000000000000
+      internalID: -5215245742431858440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ClaroTierra_2
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 632
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95bc405958b6ff3f0800000000000000
+      internalID: -864854381956904103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ClaroTierra_3
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 586
+        width: 90
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0761ebe5b90899df0800000000000000
+      internalID: -172965705879251344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ClaroTierra_4
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 541
+        width: 95
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357fd8273de798780800000000000000
+      internalID: -8680267360154814637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ClaroTierra_5
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 614
+        width: 63
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4852ab1c106bf2950800000000000000
+      internalID: 6426555311942411652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ClaroTierra_6
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 487
+        width: 95
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a5ccb8c9161ebf50800000000000000
+      internalID: 6898975979175986593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ClaroTierra_7
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 41
+        width: 560
+        height: 585
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8135e5d2814bc9af0800000000000000
+      internalID: -388237451927334120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ClaroTierra_8
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 496
+        width: 95
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a66ef5e4158a6bf70800000000000000
+      internalID: 9202727955738912362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ClaroTierra_9
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 368
+        width: 95
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff61c910dc1efefb0800000000000000
+      internalID: -4616222822419917057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ClaroTierra_10
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 377
+        width: 95
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3079e4f57d7e4ce20800000000000000
+      internalID: 3370073333382944515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ClaroTierra_11
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 250
+        width: 95
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d34af6e129ac95e0800000000000000
+      internalID: -1901458979583015982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ClaroTierra_12
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 259
+        width: 95
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 087e3ec026611fd30800000000000000
+      internalID: 4463373316079740800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ClaroTierra_13
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 132
+        width: 95
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e80c9de2d9bf6030800000000000000
+      internalID: 3490212551816120551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ClaroTierra_14
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 141
+        width: 95
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de02a0ea449a26c90800000000000000
+      internalID: -7177988743632379667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ClaroTierra_15
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 14
+        width: 95
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 069392dc61095b950800000000000000
+      internalID: 6464231267765926240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ClaroTierra_16
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 0
+        width: 95
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff66f0b07a3baf90800000000000000
+      internalID: -6941390144981798916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ClaroTierra_17
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 0
+        width: 75
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a9e9092ee358420800000000000000
+      internalID: 2631578700077767324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ClaroTierra_18
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 95
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abbd9c91dae666d50800000000000000
+      internalID: 6730188382892841914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ClaroTierra_19
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 0
+        width: 94
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4806f12172d20f40800000000000000
+      internalID: 5693344262292637774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ClaroTierra_20
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 23
+        width: 95
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec54de29be5040e0800000000000000
+      internalID: -2287724461256581918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ClaroTierra_21
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fa3c52aea1382920800000000000000
+      internalID: 2965674980741495538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ClaroTierra_22
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 0
+        width: 44
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d165843bd6e0d8fe0800000000000000
+      internalID: -1185275262606485987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ClaroTierra_0: 7737556440213873424
+      ClaroTierra_1: -5215245742431858440
+      ClaroTierra_10: 3370073333382944515
+      ClaroTierra_11: -1901458979583015982
+      ClaroTierra_12: 4463373316079740800
+      ClaroTierra_13: 3490212551816120551
+      ClaroTierra_14: -7177988743632379667
+      ClaroTierra_15: 6464231267765926240
+      ClaroTierra_16: -6941390144981798916
+      ClaroTierra_17: 2631578700077767324
+      ClaroTierra_18: 6730188382892841914
+      ClaroTierra_19: 5693344262292637774
+      ClaroTierra_2: -864854381956904103
+      ClaroTierra_20: -2287724461256581918
+      ClaroTierra_21: 2965674980741495538
+      ClaroTierra_22: -1185275262606485987
+      ClaroTierra_3: -172965705879251344
+      ClaroTierra_4: -8680267360154814637
+      ClaroTierra_5: 6426555311942411652
+      ClaroTierra_6: 6898975979175986593
+      ClaroTierra_7: -388237451927334120
+      ClaroTierra_8: 9202727955738912362
+      ClaroTierra_9: -4616222822419917057
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

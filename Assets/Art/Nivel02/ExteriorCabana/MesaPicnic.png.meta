@@ -1,0 +1,2316 @@
+fileFormatVersion: 2
+guid: 1182998d2d680df4e8d019a89b74f5be
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4808497365944825880
+    second: MesaPicnic_0
+  - first:
+      213: -8097608640735879174
+    second: MesaPicnic_1
+  - first:
+      213: 9122320330675178083
+    second: MesaPicnic_2
+  - first:
+      213: 1615915578516714353
+    second: MesaPicnic_3
+  - first:
+      213: 6730114025165623166
+    second: MesaPicnic_4
+  - first:
+      213: -992630136131269262
+    second: MesaPicnic_5
+  - first:
+      213: -3907675665837936757
+    second: MesaPicnic_6
+  - first:
+      213: 1523454171997670196
+    second: MesaPicnic_7
+  - first:
+      213: 8062111560302449650
+    second: MesaPicnic_8
+  - first:
+      213: 8082925033244594400
+    second: MesaPicnic_9
+  - first:
+      213: 4816732360487628640
+    second: MesaPicnic_10
+  - first:
+      213: 1506159074344582435
+    second: MesaPicnic_11
+  - first:
+      213: 7189680445675849224
+    second: MesaPicnic_12
+  - first:
+      213: 8774363276677935138
+    second: MesaPicnic_13
+  - first:
+      213: 2228508727641802187
+    second: MesaPicnic_14
+  - first:
+      213: -4162041569221793951
+    second: MesaPicnic_15
+  - first:
+      213: 40263048217854447
+    second: MesaPicnic_16
+  - first:
+      213: 1037243981482447244
+    second: MesaPicnic_17
+  - first:
+      213: 395185664288658671
+    second: MesaPicnic_18
+  - first:
+      213: 6696012414678762549
+    second: MesaPicnic_19
+  - first:
+      213: 7422577200729548315
+    second: MesaPicnic_20
+  - first:
+      213: 6134450575607223223
+    second: MesaPicnic_21
+  - first:
+      213: 8377931685245422946
+    second: MesaPicnic_22
+  - first:
+      213: -7915762401056780109
+    second: MesaPicnic_23
+  - first:
+      213: -8715083311133007883
+    second: MesaPicnic_24
+  - first:
+      213: 1138445611174143659
+    second: MesaPicnic_25
+  - first:
+      213: -7485005284578495172
+    second: MesaPicnic_26
+  - first:
+      213: -3362020773807014578
+    second: MesaPicnic_27
+  - first:
+      213: 2314829208453929747
+    second: MesaPicnic_28
+  - first:
+      213: -8111039354481765076
+    second: MesaPicnic_29
+  - first:
+      213: -6556738168676755133
+    second: MesaPicnic_30
+  - first:
+      213: 1484378708830158472
+    second: MesaPicnic_31
+  - first:
+      213: 2687077882746561059
+    second: MesaPicnic_32
+  - first:
+      213: 7461368461901456585
+    second: MesaPicnic_33
+  - first:
+      213: -6186987877103220201
+    second: MesaPicnic_34
+  - first:
+      213: -6512155444210594691
+    second: MesaPicnic_35
+  - first:
+      213: 4692419389384524385
+    second: MesaPicnic_36
+  - first:
+      213: 5701344279350209799
+    second: MesaPicnic_37
+  - first:
+      213: -9055041566058871795
+    second: MesaPicnic_38
+  - first:
+      213: -4133207143099609103
+    second: MesaPicnic_39
+  - first:
+      213: -4655216849540012165
+    second: MesaPicnic_40
+  - first:
+      213: -5330056204109786538
+    second: MesaPicnic_41
+  - first:
+      213: 3922209143161501810
+    second: MesaPicnic_42
+  - first:
+      213: 955158897475048723
+    second: MesaPicnic_43
+  - first:
+      213: 3142432697565259702
+    second: MesaPicnic_44
+  - first:
+      213: 6771037311062101781
+    second: MesaPicnic_45
+  - first:
+      213: -469656182902424129
+    second: MesaPicnic_46
+  - first:
+      213: -6482814982825629287
+    second: MesaPicnic_47
+  - first:
+      213: 1287857968006070690
+    second: MesaPicnic_48
+  - first:
+      213: 481924440491717754
+    second: MesaPicnic_49
+  - first:
+      213: -5212116862472380843
+    second: MesaPicnic_50
+  - first:
+      213: -8314185971886613723
+    second: MesaPicnic_51
+  - first:
+      213: -4231683069856620703
+    second: MesaPicnic_52
+  - first:
+      213: 2434617489575145369
+    second: MesaPicnic_53
+  - first:
+      213: 1647773742250481963
+    second: MesaPicnic_54
+  - first:
+      213: -2901001190035055624
+    second: MesaPicnic_55
+  - first:
+      213: -4812389897602738573
+    second: MesaPicnic_56
+  - first:
+      213: 694005241304240634
+    second: MesaPicnic_57
+  - first:
+      213: 5221967419634931553
+    second: MesaPicnic_58
+  - first:
+      213: 363829753515318260
+    second: MesaPicnic_59
+  - first:
+      213: -6065454923611933596
+    second: MesaPicnic_60
+  - first:
+      213: -2184959108657073015
+    second: MesaPicnic_61
+  - first:
+      213: -5027374149081562767
+    second: MesaPicnic_62
+  - first:
+      213: 3274648868576400068
+    second: MesaPicnic_63
+  - first:
+      213: 1816021300489069800
+    second: MesaPicnic_64
+  - first:
+      213: -7590530735816080080
+    second: MesaPicnic_65
+  - first:
+      213: -546426892108842246
+    second: MesaPicnic_66
+  - first:
+      213: -7650019014097862707
+    second: MesaPicnic_67
+  - first:
+      213: -4671996715161607403
+    second: MesaPicnic_68
+  - first:
+      213: -4991465690695340148
+    second: MesaPicnic_69
+  - first:
+      213: -2293400302351004328
+    second: MesaPicnic_70
+  - first:
+      213: 7410510722304518363
+    second: MesaPicnic_71
+  - first:
+      213: -9197678386187841766
+    second: MesaPicnic_72
+  - first:
+      213: 6900485644783743400
+    second: MesaPicnic_73
+  - first:
+      213: -294601849121667985
+    second: MesaPicnic_74
+  - first:
+      213: -264829244242536889
+    second: MesaPicnic_75
+  - first:
+      213: 1211698224530200316
+    second: MesaPicnic_76
+  - first:
+      213: -238115906025479183
+    second: MesaPicnic_77
+  - first:
+      213: 4384428776367362764
+    second: MesaPicnic_78
+  - first:
+      213: -9054383020718560980
+    second: MesaPicnic_79
+  - first:
+      213: -7410169886742100200
+    second: MesaPicnic_80
+  - first:
+      213: -2299457343579125897
+    second: MesaPicnic_81
+  - first:
+      213: -2131502176386812046
+    second: MesaPicnic_82
+  - first:
+      213: 3072689571385046039
+    second: MesaPicnic_83
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.11035156}
+  spritePixelsToUnits: 420
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MesaPicnic_0
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 975
+        width: 93
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 818fa88b0e63bb240800000000000000
+      internalID: 4808497365944825880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_1
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 983
+        width: 74
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: affddce18d38f9f80800000000000000
+      internalID: -8097608640735879174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_2
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 975
+        width: 79
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ac735320ef89e70800000000000000
+      internalID: 9122320330675178083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_3
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 919
+        width: 115
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 173328c38a2ec6610800000000000000
+      internalID: 1615915578516714353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_4
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 977
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f0fd75c0b266d50800000000000000
+      internalID: 6730114025165623166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_5
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 934
+        width: 75
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27d4c8e76287932f0800000000000000
+      internalID: -992630136131269262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_6
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 983
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8faa488fa525c9c0800000000000000
+      internalID: -3907675665837936757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_7
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 981
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b02817f75642510800000000000000
+      internalID: 1523454171997670196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_8
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 973
+        width: 53
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f3d56bcfbf52ef60800000000000000
+      internalID: 8062111560302449650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_9
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 973
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e018a81e715c2070800000000000000
+      internalID: 8082925033244594400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_10
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 978
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f6efccf8878d240800000000000000
+      internalID: 4816732360487628640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_11
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 955
+        width: 42
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d3a89b2b3f6e410800000000000000
+      internalID: 1506159074344582435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_12
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 978
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806c415d540e6c360800000000000000
+      internalID: 7189680445675849224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_13
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 977
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 220fe9c59ecc4c970800000000000000
+      internalID: 8774363276677935138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_14
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 973
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc582f171e04dee10800000000000000
+      internalID: 2228508727641802187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_15
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 945
+        width: 39
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16720268e357d36c0800000000000000
+      internalID: -4162041569221793951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_16
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 975
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe1899e670b0f8000800000000000000
+      internalID: 40263048217854447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_17
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 941
+        width: 174
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c815ca5d7e7056e00800000000000000
+      internalID: 1037243981482447244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_18
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 993
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe49044944bfb7500800000000000000
+      internalID: 395185664288658671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_19
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 993
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 534888c60d30dec50800000000000000
+      internalID: 6696012414678762549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_20
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 991
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b16e56733aa420760800000000000000
+      internalID: 7422577200729548315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_21
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 981
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b3524bfb42f12550800000000000000
+      internalID: 6134450575607223223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_22
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 993
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d0b83ca74644470800000000000000
+      internalID: 8377931685245422946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_23
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 975
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b01e962900952290800000000000000
+      internalID: -7915762401056780109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_24
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 983
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff5bfb27edcd0780800000000000000
+      internalID: -8715083311133007883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 17
+        width: 1507
+        height: 963
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba6232a60429ccf00800000000000000
+      internalID: 1138445611174143659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_26
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 957
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c35f6c6d95bef1890800000000000000
+      internalID: -7485005284578495172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_27
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 957
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4dbfb14be3b751d0800000000000000
+      internalID: -3362020773807014578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_28
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 963
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31b589d86ecef1020800000000000000
+      internalID: 2314829208453929747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_29
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 937
+        width: 34
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2596e46eaccf6f80800000000000000
+      internalID: -8111039354481765076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_30
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 961
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 349d6caef59c105a0800000000000000
+      internalID: -6556738168676755133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_31
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 945
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88e79f33292999410800000000000000
+      internalID: 1484378708830158472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_32
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 948
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 322eaecf81b6a4520800000000000000
+      internalID: 2687077882746561059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_33
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 931
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c460f5851b1c8760800000000000000
+      internalID: 7461368461901456585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_34
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 932
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a4d9b4e47632aa0800000000000000
+      internalID: -6186987877103220201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_35
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 945
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c83b9502d20a5a0800000000000000
+      internalID: -6512155444210594691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_36
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 938
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1628b69b292de1140800000000000000
+      internalID: 4692419389384524385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_37
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 933
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70defd04a6e3f1f40800000000000000
+      internalID: 5701344279350209799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_38
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 929
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d040aacdba7065280800000000000000
+      internalID: -9055041566058871795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_39
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 931
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ffc0748006e3a6c0800000000000000
+      internalID: -4133207143099609103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_40
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 927
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7721c290f8556fb0800000000000000
+      internalID: -4655216849540012165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_41
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 937
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6525b294f16d706b0800000000000000
+      internalID: -5330056204109786538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_42
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 927
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2783ee85f6c7e6630800000000000000
+      internalID: 3922209143161501810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_43
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 759
+        width: 5
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 315dd04e4f7614d00800000000000000
+      internalID: 955158897475048723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_44
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 677
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b723fc93e92c9b20800000000000000
+      internalID: 3142432697565259702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_45
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 654
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51fc5c65f8e87fd50800000000000000
+      internalID: 6771037311062101781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_46
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 634
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbdf883a0327b79f0800000000000000
+      internalID: -469656182902424129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_47
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 615
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 999291cde1a6806a0800000000000000
+      internalID: -6482814982825629287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_48
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 609
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a18820aff36fd110800000000000000
+      internalID: 1287857968006070690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_49
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 611
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a74761ca9b320b600800000000000000
+      internalID: 481924440491717754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_50
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 569
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55e928c1457daa7b0800000000000000
+      internalID: -5212116862472380843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_51
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 510
+        width: 43
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b9925b8e31e9c80800000000000000
+      internalID: -8314185971886613723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_52
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 546
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f592b1baa0645c0800000000000000
+      internalID: -4231683069856620703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_53
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 519
+        width: 9
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99f641625bf79c120800000000000000
+      internalID: 2434617489575145369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_54
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 525
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b295e010d711ed610800000000000000
+      internalID: 1647773742250481963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_55
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 429
+        width: 23
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fb99fea9c29db7d0800000000000000
+      internalID: -2901001190035055624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_56
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 467
+        width: 21
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376d5b0a2e4f63db0800000000000000
+      internalID: -4812389897602738573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_57
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 438
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af1d238071a91a900800000000000000
+      internalID: 694005241304240634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_58
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 431
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 167d00473b7287840800000000000000
+      internalID: 5221967419634931553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_59
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 368
+        width: 41
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fb9ff0bb359c0500800000000000000
+      internalID: 363829753515318260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_60
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 317
+        width: 38
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46477f412ec23dba0800000000000000
+      internalID: -6065454923611933596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_61
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 299
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984bdbf54477da1e0800000000000000
+      internalID: -2184959108657073015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_62
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 289
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 171030bf8dd2b3ab0800000000000000
+      internalID: -5027374149081562767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_63
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 239
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c291afcbc3e17d20800000000000000
+      internalID: 3274648868576400068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_64
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 191
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e4a13840cdc33910800000000000000
+      internalID: 1816021300489069800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_65
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 175
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0358ffa138409a690800000000000000
+      internalID: -7590530735816080080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_66
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 171
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afab12003a3ba68f0800000000000000
+      internalID: -546426892108842246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_67
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 145
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcf76bbfc3ca5d590800000000000000
+      internalID: -7650019014097862707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_68
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 139
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5132009adbbb92fb0800000000000000
+      internalID: -4671996715161607403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_69
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 126
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8fed857660cabab0800000000000000
+      internalID: -4991465690695340148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_70
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 95
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d489273943c20e0800000000000000
+      internalID: -2293400302351004328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_71
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 79
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd82f274d3c67d660800000000000000
+      internalID: 7410510722304518363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_72
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 63
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f4cf83d384b5080800000000000000
+      internalID: -9197678386187841766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_73
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 43
+        width: 17
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a17403322373cf50800000000000000
+      internalID: 6900485644783743400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_74
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 49
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f640ee8dd2d59ebf0800000000000000
+      internalID: -294601849121667985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_75
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 65
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 746d9ca9433235cf0800000000000000
+      internalID: -264829244242536889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_76
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 29
+        width: 35
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf618188d11d0d010800000000000000
+      internalID: 1211698224530200316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_77
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 31
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f32bf558da02bcf0800000000000000
+      internalID: -238115906025479183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_78
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 33
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc2906e0ebe98dc30800000000000000
+      internalID: 4384428776367362764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_79
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 29
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c29edb56d9e585280800000000000000
+      internalID: -9054383020718560980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_80
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 33
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 817c07fafb9c92990800000000000000
+      internalID: -7410169886742100200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_81
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 37
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7778dc3aabfa610e0800000000000000
+      internalID: -2299457343579125897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_82
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 31
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 277fd7250126b62e0800000000000000
+      internalID: -2131502176386812046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MesaPicnic_83
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 0
+        width: 97
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 714f377a2e264aa20800000000000000
+      internalID: 3072689571385046039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MesaPicnic_0: 4808497365944825880
+      MesaPicnic_1: -8097608640735879174
+      MesaPicnic_10: 4816732360487628640
+      MesaPicnic_11: 1506159074344582435
+      MesaPicnic_12: 7189680445675849224
+      MesaPicnic_13: 8774363276677935138
+      MesaPicnic_14: 2228508727641802187
+      MesaPicnic_15: -4162041569221793951
+      MesaPicnic_16: 40263048217854447
+      MesaPicnic_17: 1037243981482447244
+      MesaPicnic_18: 395185664288658671
+      MesaPicnic_19: 6696012414678762549
+      MesaPicnic_2: 9122320330675178083
+      MesaPicnic_20: 7422577200729548315
+      MesaPicnic_21: 6134450575607223223
+      MesaPicnic_22: 8377931685245422946
+      MesaPicnic_23: -7915762401056780109
+      MesaPicnic_24: -8715083311133007883
+      MesaPicnic_25: 1138445611174143659
+      MesaPicnic_26: -7485005284578495172
+      MesaPicnic_27: -3362020773807014578
+      MesaPicnic_28: 2314829208453929747
+      MesaPicnic_29: -8111039354481765076
+      MesaPicnic_3: 1615915578516714353
+      MesaPicnic_30: -6556738168676755133
+      MesaPicnic_31: 1484378708830158472
+      MesaPicnic_32: 2687077882746561059
+      MesaPicnic_33: 7461368461901456585
+      MesaPicnic_34: -6186987877103220201
+      MesaPicnic_35: -6512155444210594691
+      MesaPicnic_36: 4692419389384524385
+      MesaPicnic_37: 5701344279350209799
+      MesaPicnic_38: -9055041566058871795
+      MesaPicnic_39: -4133207143099609103
+      MesaPicnic_4: 6730114025165623166
+      MesaPicnic_40: -4655216849540012165
+      MesaPicnic_41: -5330056204109786538
+      MesaPicnic_42: 3922209143161501810
+      MesaPicnic_43: 955158897475048723
+      MesaPicnic_44: 3142432697565259702
+      MesaPicnic_45: 6771037311062101781
+      MesaPicnic_46: -469656182902424129
+      MesaPicnic_47: -6482814982825629287
+      MesaPicnic_48: 1287857968006070690
+      MesaPicnic_49: 481924440491717754
+      MesaPicnic_5: -992630136131269262
+      MesaPicnic_50: -5212116862472380843
+      MesaPicnic_51: -8314185971886613723
+      MesaPicnic_52: -4231683069856620703
+      MesaPicnic_53: 2434617489575145369
+      MesaPicnic_54: 1647773742250481963
+      MesaPicnic_55: -2901001190035055624
+      MesaPicnic_56: -4812389897602738573
+      MesaPicnic_57: 694005241304240634
+      MesaPicnic_58: 5221967419634931553
+      MesaPicnic_59: 363829753515318260
+      MesaPicnic_6: -3907675665837936757
+      MesaPicnic_60: -6065454923611933596
+      MesaPicnic_61: -2184959108657073015
+      MesaPicnic_62: -5027374149081562767
+      MesaPicnic_63: 3274648868576400068
+      MesaPicnic_64: 1816021300489069800
+      MesaPicnic_65: -7590530735816080080
+      MesaPicnic_66: -546426892108842246
+      MesaPicnic_67: -7650019014097862707
+      MesaPicnic_68: -4671996715161607403
+      MesaPicnic_69: -4991465690695340148
+      MesaPicnic_7: 1523454171997670196
+      MesaPicnic_70: -2293400302351004328
+      MesaPicnic_71: 7410510722304518363
+      MesaPicnic_72: -9197678386187841766
+      MesaPicnic_73: 6900485644783743400
+      MesaPicnic_74: -294601849121667985
+      MesaPicnic_75: -264829244242536889
+      MesaPicnic_76: 1211698224530200316
+      MesaPicnic_77: -238115906025479183
+      MesaPicnic_78: 4384428776367362764
+      MesaPicnic_79: -9054383020718560980
+      MesaPicnic_8: 8062111560302449650
+      MesaPicnic_80: -7410169886742100200
+      MesaPicnic_81: -2299457343579125897
+      MesaPicnic_82: -2131502176386812046
+      MesaPicnic_83: 3072689571385046039
+      MesaPicnic_9: 8082925033244594400
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

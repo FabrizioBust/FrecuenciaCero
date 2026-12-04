@@ -1,8 +1,9 @@
 using UnityEngine;
+using UnityEngine.Rendering.Universal;
 
 namespace FrecuenciaCero
 {
-    [ExecuteAlways, DisallowMultipleComponent]
+    [ExecuteAlways, DefaultExecutionOrder(200), DisallowMultipleComponent]
     public sealed class ForestFogController : MonoBehaviour
     {
         [Header("Aspecto general")]
@@ -30,6 +31,26 @@ namespace FrecuenciaCero
         [Header("Referencias preparadas en la escena")]
         [SerializeField] private SpriteRenderer ambient = null;
         [SerializeField] private SpriteRenderer[] bankPool = null;
+        [SerializeField, Range(.05f, .65f), Tooltip("Límite por capa. El valor original de otros escenarios es 0.18.")]
+        private float maximumLayerOpacity = .18f;
+
+        [Header("Visibilidad del bosque de la cabaña — opcional")]
+        [SerializeField] private bool cabinVisibilityProfile;
+        [SerializeField] private Transform viewer;
+        [SerializeField] private FlashlightController flashlight;
+        [SerializeField] private Light2D flashlightBeam;
+        [SerializeField] private Light2D ambientLight;
+        [SerializeField, Range(.025f, .35f)] private float ambientIntensity = .105f;
+        [SerializeField, Range(0, 1)] private float flashlightClearing = .78f;
+        [SerializeField, Min(1)] private float distantFogStart = 2.2f;
+        [SerializeField, Min(2)] private float distantFogEnd = 9f;
+        [SerializeField] private bool depthSortedBanks;
+        private MaterialPropertyBlock lightingProperties;
+        private static readonly int ViewerId = Shader.PropertyToID("_FogViewer");
+        private static readonly int BeamPositionId = Shader.PropertyToID("_FogBeamPosition");
+        private static readonly int BeamDirectionId = Shader.PropertyToID("_FogBeamDirection");
+        private static readonly int BeamSettingsId = Shader.PropertyToID("_FogBeamSettings");
+        private static readonly int DistanceId = Shader.PropertyToID("_FogDistance");
         private sealed class Bank
         {
             public Vector2 origin, direction;
@@ -120,7 +141,7 @@ namespace FrecuenciaCero
                 .28f * Mathf.Sin(driftClock * 1.8f), .18f * Mathf.Sin(driftClock * 1.3f), 0f);
             float breathing = 1f + variationIntensity * .08f * Mathf.Sin(driftClock * .7f);
             Color tint = fogColor;
-            tint.a *= Mathf.Min(.18f, opacity * ambientStrength * breathing);
+            tint.a *= Mathf.Min(maximumLayerOpacity, opacity * ambientStrength * breathing);
             ambient.color = tint;
 
             for (int i = 0; i < banks.Length; i++)
@@ -141,13 +162,44 @@ namespace FrecuenciaCero
                 renderer.transform.localRotation = Quaternion.Euler(0f, 0f, bank.angle);
                 float envelope = (float)ForestFogField.LifeFade(bank.age / bank.duration);
                 Vector3 world = renderer.transform.position;
+                if (cabinVisibilityProfile && depthSortedBanks)
+                    renderer.sortingOrder = i % 3 == 0 ? 1100 + i : Mathf.RoundToInt(-world.y * 32f) + 12;
                 float zone = useCabinTrailDensity ? CabinTrailField.FogDensity(world) : useAbandonedForestDensity ? AbandonedForestField.FogDensity(world) : useExteriorDensity ? (float)ForestFogField.ZoneDensity(world.x, world.y) :
                     Mathf.Lerp(.35f, 1f, Mathf.SmoothStep(0f, 1f, ((float)GeneratorTerrainField.PathDistance(world.x, world.y) - .4f) / 1.7f));
                 float variation = Mathf.Lerp(1f, bank.opacity, variationIntensity);
                 tint = Color.Lerp(fogColor, bankTint, .45f);
-                tint.a *= Mathf.Min(.18f, opacity * bankStrength * variation * zone * envelope);
+                tint.a *= Mathf.Min(maximumLayerOpacity, opacity * bankStrength * variation * zone * envelope);
                 renderer.color = tint;
             }
+        }
+
+        private void LateUpdate()
+        {
+            if (!cabinVisibilityProfile || viewer == null) return;
+            if (ambientLight != null && !Mathf.Approximately(ambientLight.intensity, ambientIntensity))
+                ambientLight.intensity = ambientIntensity;
+            if (lightingProperties == null) lightingProperties = new MaterialPropertyBlock();
+            bool emitting = flashlight != null && flashlight.IsOn && flashlightBeam != null &&
+                flashlightBeam.isActiveAndEnabled && flashlightBeam.intensity > .001f;
+            Vector3 origin = flashlightBeam != null ? flashlightBeam.transform.position : viewer.position;
+            Vector3 direction = flashlightBeam != null ? flashlightBeam.transform.up : Vector3.up;
+            float range = emitting ? flashlightBeam.pointLightOuterRadius : 1f;
+            float cosine = emitting ? Mathf.Cos(flashlightBeam.pointLightOuterAngle * .5f * Mathf.Deg2Rad) : .95f;
+            SetLighting(ambient, origin, direction, range, cosine, emitting);
+            if (bankPool != null)
+                foreach (var renderer in bankPool) SetLighting(renderer, origin, direction, range, cosine, emitting);
+        }
+
+        private void SetLighting(SpriteRenderer renderer, Vector3 origin, Vector3 direction, float range, float cosine, bool emitting)
+        {
+            if (renderer == null) return;
+            renderer.GetPropertyBlock(lightingProperties);
+            lightingProperties.SetVector(ViewerId, viewer.position);
+            lightingProperties.SetVector(BeamPositionId, origin);
+            lightingProperties.SetVector(BeamDirectionId, direction);
+            lightingProperties.SetVector(BeamSettingsId, new Vector4(range, cosine, emitting ? 1 : 0, flashlightClearing));
+            lightingProperties.SetVector(DistanceId, new Vector4(distantFogStart, Mathf.Max(distantFogStart + 1, distantFogEnd), .24f, 0));
+            renderer.SetPropertyBlock(lightingProperties);
         }
     }
 }
