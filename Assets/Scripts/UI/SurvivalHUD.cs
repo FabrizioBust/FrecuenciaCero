@@ -43,7 +43,7 @@ namespace FrecuenciaCero
                     GUI.DrawTexture(new Rect(16+i*28,16,24,18),heart);
                 }
                 GUI.color=Color.white;
-                GUI.Label(new Rect(16,122,232,19),$"Baterías: {RetenMission.Session.Survival.Batteries}/5   [R] recargar",style);
+                GUI.Label(new Rect(16,122,232,19),$"Baterías: {RetenMission.Session.Survival.Batteries}/{SurvivalProgress.MaximumBatteries}   [R] recargar",style);
                 GUI.Label(new Rect(16,143,232,19),$"Botellas: {RetenMission.Session.Survival.Bottles}/10   [Q] apuntar",style);
                 GUI.DrawTexture(new Rect(16,167,18,15),medkit);
                 GUI.Label(new Rect(40,164,232,19),$"Botiquines: {RetenMission.Session.Survival.Medkits}/{RetenMission.Session.Survival.MaximumMedkits}   [H] usar",style);

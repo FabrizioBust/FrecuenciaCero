@@ -15,8 +15,19 @@ namespace FrecuenciaCero
         [SerializeField] private NarrativeDirector director;
         [SerializeField] private DialogueSequence introduction;
         private float dawn;
+        private AudioSource cabinAmbience;
         private IEnumerator Start()
         {
+            if(site==Site.Cabin)
+            {
+                var clip=Resources.Load<AudioClip>("Audio/CabanaTorre");
+                if(clip!=null)
+                {
+                    cabinAmbience=gameObject.AddComponent<AudioSource>();
+                    cabinAmbience.clip=clip;cabinAmbience.loop=true;cabinAmbience.playOnAwake=false;cabinAmbience.spatialBlend=0;
+                    cabinAmbience.volume=MenuPreferences.EffectsVolume*.25f;cabinAmbience.Play();
+                }
+            }
             var progress=LateChapters.Progress.Preparation;
             if(site==Site.Summit)progress.VisitSummit();else if(site==Site.Cabin)progress.VisitCabin();else progress.RefreshObjective();
             dawn=progress.DawnPhase;
@@ -27,7 +38,12 @@ namespace FrecuenciaCero
         }
         private void Update()
         {
-            if(GameplayPause.IsPaused)return;
+            if(GameplayPause.IsPaused){if(cabinAmbience!=null&&cabinAmbience.isPlaying)cabinAmbience.Pause();return;}
+            if(cabinAmbience!=null)
+            {
+                cabinAmbience.volume=MenuPreferences.EffectsVolume*.25f;
+                if(!cabinAmbience.isPlaying)cabinAmbience.Play();
+            }
             dawn=Mathf.MoveTowards(dawn,LateChapters.Progress.Preparation.DawnPhase,Time.deltaTime*.025f);
             float early=Mathf.Clamp01(dawn/.5f);
             TowerDawnLighting.Apply(ambient,dawn);

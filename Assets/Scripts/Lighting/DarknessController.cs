@@ -18,6 +18,8 @@ namespace FrecuenciaCero
         private const float GlowRadius = 1.7f;         // radio del brillo de Leo, en unidades
         private static float factor = DefaultFactor;
         private static bool tuned;
+        private AudioSource forestWindSource;
+        private AudioClip forestWindClip;
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
         private static void Install()
@@ -30,10 +32,39 @@ namespace FrecuenciaCero
         private void OnEnable()
         {
             SceneManager.sceneLoaded += OnLoaded;
-            Apply(SceneManager.GetActiveScene());
+            var active = SceneManager.GetActiveScene();
+            Apply(active);
+            UpdateForestAmbience(active.name);
         }
-        private void OnDisable() { SceneManager.sceneLoaded -= OnLoaded; }
-        private void OnLoaded(Scene scene, LoadSceneMode mode) { Apply(scene); }
+        private void OnDisable() { SceneManager.sceneLoaded -= OnLoaded; forestWindSource?.Stop(); }
+        private void OnLoaded(Scene scene, LoadSceneMode mode)
+        {
+            Apply(scene);
+            UpdateForestAmbience(scene.name);
+        }
+
+        private void UpdateForestAmbience(string sceneName)
+        {
+            bool isForest = sceneName == "N1_BosqueAbandonado" || sceneName == "N1_ExteriorReten" ||
+                            sceneName == "N2_SenderoCabana" || sceneName == "N4_Ascenso";
+            if (!isForest)
+            {
+                if (forestWindSource != null && forestWindSource.isPlaying) forestWindSource.Stop();
+                return;
+            }
+            if (forestWindClip == null) forestWindClip = Resources.Load<AudioClip>("Audio/VientoBosqueRaro");
+            if (forestWindClip == null) return;
+            if (forestWindSource == null)
+            {
+                forestWindSource = gameObject.AddComponent<AudioSource>();
+                forestWindSource.clip = forestWindClip;
+                forestWindSource.loop = true;
+                forestWindSource.playOnAwake = false;
+                forestWindSource.spatialBlend = 0f;
+            }
+            forestWindSource.volume = MenuPreferences.EffectsVolume * 0.24f;
+            if (!forestWindSource.isPlaying) forestWindSource.Play();
+        }
 
         private static bool IsGameplay(string sceneName)
         {
@@ -75,14 +106,27 @@ namespace FrecuenciaCero
             }
         }
 
-#if UNITY_EDITOR || DEVELOPMENT_BUILD
         private void Update()
         {
+            if (forestWindSource != null)
+            {
+                if (GameplayPause.IsPaused) { if (forestWindSource.isPlaying) forestWindSource.Pause(); }
+                else
+                {
+                    forestWindSource.volume = MenuPreferences.EffectsVolume * 0.24f;
+                    var s = SceneManager.GetActiveScene().name;
+                    bool isForest = s == "N1_BosqueAbandonado" || s == "N1_ExteriorReten" || s == "N2_SenderoCabana" || s == "N4_Ascenso";
+                    if (isForest && !forestWindSource.isPlaying) forestWindSource.Play();
+                }
+            }
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
             Keyboard keyboard = Keyboard.current;
             if (keyboard == null) return;
             if (keyboard.f9Key.wasPressedThisFrame) Nudge(-.04f);
             if (keyboard.f10Key.wasPressedThisFrame) Nudge(.04f);
+#endif
         }
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
         private static void Nudge(float delta)
         {
             tuned = true;

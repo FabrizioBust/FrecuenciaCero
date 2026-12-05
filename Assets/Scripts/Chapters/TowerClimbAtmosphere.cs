@@ -18,7 +18,8 @@ namespace FrecuenciaCero
         [SerializeField] private AudioClip metalCreak, distantVoice;
         private Vector3[] cloudOrigins;
         private Vector3 cameraOrigin, cameraOffset;
-        private AudioSource metal, voice;
+        private AudioSource metal, voice, towerWind;
+        private AudioClip towerWindClip;
         private float nextCreak, appearanceUntil;
         private int lastDeck=-1;
         private void Start()
@@ -29,13 +30,26 @@ namespace FrecuenciaCero
             cameraOrigin=worldCamera.transform.position;
             metal=gameObject.AddComponent<AudioSource>();metal.playOnAwake=false;metal.loop=false;metal.spatialBlend=0;
             voice=gameObject.AddComponent<AudioSource>();voice.playOnAwake=false;voice.loop=false;voice.spatialBlend=0;
+            towerWindClip=Resources.Load<AudioClip>("Audio/VientoTorre");
+            if(towerWindClip!=null)
+            {
+                towerWind=gameObject.AddComponent<AudioSource>();towerWind.clip=towerWindClip;
+                towerWind.playOnAwake=false;towerWind.loop=true;towerWind.spatialBlend=0;
+                towerWind.volume=MenuPreferences.EffectsVolume*.16f;towerWind.Play();
+            }
             nextCreak=Time.time+8;
             if(distantHerald!=null)distantHerald.enabled=false;
         }
         private void Update()
         {
             if(worldCamera!=null){worldCamera.transform.position-=cameraOffset;cameraOffset=Vector3.zero;}
-            if(GameplayPause.IsPaused)return;
+            if(GameplayPause.IsPaused){if(towerWind!=null&&towerWind.isPlaying)towerWind.Pause();return;}
+            if(towerWind!=null)
+            {
+                float height=climber!=null&&climber.DeckCount>1?Mathf.Clamp01(climber.CurrentDeck/(float)(climber.DeckCount-1)):.5f;
+                towerWind.volume=MenuPreferences.EffectsVolume*Mathf.Lerp(intermediate?.18f:.12f,intermediate?.36f:.24f,height);
+                if(!towerWind.isPlaying)towerWind.Play();
+            }
             if(ambient!=null)
             {
                 TowerDawnLighting.Advance(ambient,TowerDawnLighting.HeightPhase(climber,intermediate?.63f:.54f,intermediate?.72f:.60f));
@@ -78,7 +92,7 @@ namespace FrecuenciaCero
         }
         private void OnDisable()
         {
-            metal?.Stop();voice?.Stop();
+            metal?.Stop();voice?.Stop();towerWind?.Stop();
             if(distantHerald!=null)distantHerald.enabled=false;
             if(worldCamera!=null)worldCamera.transform.position-=cameraOffset;cameraOffset=Vector3.zero;
         }

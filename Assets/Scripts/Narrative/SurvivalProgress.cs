@@ -5,12 +5,12 @@ namespace FrecuenciaCero
     // Owned by the existing mission session; no persistent scene objects or duplicated player.
     public sealed class SurvivalProgress
     {
-        public const int MaximumHealth = 3, MaximumBatteries = 5, MaximumBottles = 10;
+        public const int MaximumHealth = 3, MaximumBatteries = 10, MaximumBottles = 10;
         public int Health { get; private set; } = MaximumHealth;
         public int Batteries { get; private set; }
         public int Bottles { get; private set; }
         public int Medkits { get; private set; }
-        public int MaximumMedkits { get; private set; } = 3;
+        public int MaximumMedkits { get; private set; } = 6;
         private readonly HashSet<string> collected = new HashSet<string>();
         // A shared asset supplies the capacity; changing scenes never clears stock or collected IDs.
         public void ConfigureMedkitCapacity(int capacity) => MaximumMedkits = System.Math.Max(Medkits, System.Math.Max(1, capacity));
