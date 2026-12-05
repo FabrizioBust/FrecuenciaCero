@@ -70,6 +70,15 @@ namespace FrecuenciaCero
             if (beam != null) beam.enabled = on && isActiveAndEnabled;
         }
 
+        // Discovery uses the complete real cone. Enemy-specific angular/obstacle rules below remain unchanged.
+        public bool CoversInteraction(Vector3 point)
+        {
+            if (!isActiveAndEnabled || !IsOn || beam == null || !beam.isActiveAndEnabled || beam.intensity <= 0) return false;
+            Vector2 delta = point - transform.position;
+            return delta.sqrMagnitude <= beam.pointLightOuterRadius * beam.pointLightOuterRadius &&
+                Vector2.Angle(transform.up, delta) <= beam.pointLightOuterAngle * .5f;
+        }
+
         /// <summary>Returns true when the active flashlight cone hits targetCenter without solid floor obstacles.</summary>
         public bool IsIlluminating(Vector3 targetCenter, Transform ownerRoot, Transform targetRoot,
             float maxHalfAngle = 15f, bool checkObstacles = true)

@@ -21,7 +21,7 @@ namespace FrecuenciaCero
         public int LadderDirection => ladderDirection;
         public Transform LadderArtwork => ladderArtwork;
         public override string Prompt => "[E] " + destination;
-        public override bool IsAvailable(InteractionProbe player) => !busy && climber != null && !climber.IsClimbing && climber.CurrentDeck == deck && (ladderDirection==0||ladderArtwork!=null&&ladderArtwork.gameObject.activeInHierarchy) && Vector2.Distance(player.Position,InteractionPoint)<.8f;
+        public override bool IsAvailable(InteractionProbe player) => !busy && climber != null && !climber.IsClimbing && climber.CurrentDeck == deck && (ladderDirection==0||ladderArtwork!=null&&ladderArtwork.gameObject.activeInHierarchy) && player.WithinDistance(InteractionPoint,.8f);
         private IEnumerator Start()
         {
             yield return null;while(RetenTravel.IsLoading)yield return null;

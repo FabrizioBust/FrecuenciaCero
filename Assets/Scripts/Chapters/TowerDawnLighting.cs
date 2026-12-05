@@ -22,7 +22,11 @@ namespace FrecuenciaCero
         public static void Apply(Light2D light,float phase)
         {
             if(light==null)return;
-            light.intensity=Mathf.Lerp(.30f,1,Mathf.Clamp01(phase));light.color=Tint(Mathf.Clamp01(phase));
+            phase=Mathf.Clamp01(phase);
+            // Night is useful for the flashlight; the established late dawn/day levels stay unchanged.
+            light.intensity=phase<.5f?Mathf.Lerp(.09f,.34f,phase/.5f):
+                phase<.72f?Mathf.Lerp(.34f,.804f,(phase-.5f)/.22f):Mathf.Lerp(.30f,1,phase);
+            light.color=Tint(phase);
         }
         public static float HeightPhase(TowerClimbController climber,float first,float last)
         {

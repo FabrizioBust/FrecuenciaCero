@@ -18,6 +18,11 @@ namespace FrecuenciaCero
         private float healedUntil;
         private Color originalColor;
         private bool retrying;
+        [SerializeField, Tooltip("Opcional: grabación de recarga existente. Vacío si todavía no hay una.")]
+        private AudioClip reloadSound;
+        private FlashlightBattery flashlightBattery;
+        private InputAction reload;
+        private AudioSource reloadAudio;
         public bool Dead => RetenMission.Session.Survival.Health <= 0;
         public bool Cinematic { get; set; }
         public bool Aiming { get; set; }
@@ -33,8 +38,12 @@ namespace FrecuenciaCero
         {
             movement = GetComponent<LeoMovement>(); sprite = GetComponent<SpriteRenderer>();
             director = FindAnyObjectByType<NarrativeDirector>(); originalColor = sprite.color;
-            RetenMission.Session.Survival.ConfigureMedkitCapacity(SurvivalInventorySettings.MedkitCapacity);
+            flashlightBattery = GetComponentInChildren<FlashlightBattery>();
+            reload = new InputAction("ReloadFlashlight", InputActionType.Button, "<Keyboard>/r");
         }
+        private void OnEnable() => reload?.Enable();
+        private void OnDisable() => reload?.Disable();
+        private void OnDestroy() => reload?.Dispose();
         private void Update()
         {
             if (GameplayPause.InputsBlocked) return;
@@ -44,19 +53,32 @@ namespace FrecuenciaCero
                 Time.time < healedUntil ? Color.Lerp(originalColor, new Color(.65f, 1f, .75f), Mathf.Clamp01((healedUntil - Time.time) / .55f)) : originalColor;
             if (Dead) DeathFade = Mathf.MoveTowards(DeathFade, .9f, Time.unscaledDeltaTime * .8f);
             if (Dead && DeathFade > .8f && Keyboard.current != null && Keyboard.current.enterKey.wasPressedThisFrame) Retry();
-            if (CanAct && !Aiming && Keyboard.current != null && Keyboard.current.rKey.wasPressedThisFrame)
-            {
-                var battery = GetComponentInChildren<FlashlightBattery>();
-                if (battery != null && battery.Percent < 99 && RetenMission.Session.Survival.UseBattery()) battery.RestoreCharge(100);
-            }
+            if (reload.WasPressedThisFrame()) TryReload();
             if (CanAct && !Aiming && Keyboard.current != null && Keyboard.current.hKey.wasPressedThisFrame) UseMedkit();
+        }
+        public bool TryReload()
+        {
+            if (!CanAct || Aiming || flashlightBattery == null) return false;
+            if (flashlightBattery.Percent >= 100f) { Notify("La linterna ya está cargada."); return false; }
+            if (!RetenMission.Session.Survival.UseBattery()) { Notify("No tienes pilas de repuesto."); return false; }
+            flashlightBattery.RestoreCharge(100);
+            if (reloadSound != null)
+            {
+                if (reloadAudio == null)
+                {
+                    var sound = new GameObject("Recarga de linterna", typeof(AudioSource)); sound.transform.SetParent(transform, false);
+                    reloadAudio = sound.GetComponent<AudioSource>(); reloadAudio.playOnAwake = false; reloadAudio.spatialBlend = 0;
+                }
+                reloadAudio.PlayOneShot(reloadSound, MenuPreferences.EffectsVolume);
+            }
+            Notify("Linterna recargada."); return true;
         }
         public bool UseMedkit()
         {
             if (!CanAct || Aiming || movement.IsBlocked) return false;
             var inventory = RetenMission.Session.Survival;
             if (inventory.Medkits <= 0) { Notify("No tienes botiquines."); return false; }
-            if (inventory.Health >= SurvivalProgress.MaximumHealth) { Notify("Salud completa. Botiquín conservado."); return false; }
+            if (inventory.Health >= inventory.MaximumHealth) { Notify("Salud completa. Botiquín conservado."); return false; }
             if (!inventory.UseMedkit()) return false;
             healedUntil = Time.time + .55f;
             Notify("Un corazón recuperado."); return true;

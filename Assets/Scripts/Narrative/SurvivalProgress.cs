@@ -5,15 +5,26 @@ namespace FrecuenciaCero
     // Owned by the existing mission session; no persistent scene objects or duplicated player.
     public sealed class SurvivalProgress
     {
-        public const int MaximumHealth = 3, MaximumBatteries = 10, MaximumBottles = 10;
-        public int Health { get; private set; } = MaximumHealth;
+        public const int DefaultMaximumHealth = 5, DefaultMaximumBatteries = 10, DefaultInitialBatteries = 5;
+        public const int MaximumBottles = 10, DefaultMaximumMedkits = 6;
+        public int MaximumHealth { get; }
+        public int MaximumBatteries { get; }
+        public int Health { get; private set; }
         public int Batteries { get; private set; }
         public int Bottles { get; private set; }
         public int Medkits { get; private set; }
-        public int MaximumMedkits { get; private set; } = 6;
+        public int MaximumMedkits { get; }
         private readonly HashSet<string> collected = new HashSet<string>();
-        // A shared asset supplies the capacity; changing scenes never clears stock or collected IDs.
-        public void ConfigureMedkitCapacity(int capacity) => MaximumMedkits = System.Math.Max(Medkits, System.Math.Max(1, capacity));
+        // Snapshot the shared settings once per session. Scene loads and retries never grant supplies.
+        public SurvivalProgress(int maximumHealth = DefaultMaximumHealth, int maximumBatteries = DefaultMaximumBatteries,
+            int initialBatteries = DefaultInitialBatteries, int maximumMedkits = DefaultMaximumMedkits)
+        {
+            MaximumHealth = System.Math.Max(1, maximumHealth);
+            MaximumBatteries = System.Math.Max(1, maximumBatteries);
+            MaximumMedkits = System.Math.Max(1, maximumMedkits);
+            Health = MaximumHealth;
+            Batteries = System.Math.Max(0, System.Math.Min(initialBatteries, MaximumBatteries));
+        }
         public bool WasCollected(string id) => collected.Contains(id);
         public bool Collect(string id, SupplyKind kind)
         {

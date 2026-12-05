@@ -35,7 +35,8 @@ namespace FrecuenciaCero
             GUI.matrix=Matrix4x4.Scale(Vector3.one*scale);GUI.depth=-30;
             if(HudVisibility.IsVisible&&!player.Dead)
             {
-                for(int i=0;i<3;i++)
+                var inventory=RetenMission.Session.Survival;
+                for(int i=0;i<inventory.MaximumHealth;i++)
                 {
                     bool filled=i<RetenMission.Session.Survival.Health;
                     GUI.color=filled?new Color(.82f,.18f,.2f):new Color(.25f,.25f,.27f);
@@ -43,10 +44,10 @@ namespace FrecuenciaCero
                     GUI.DrawTexture(new Rect(16+i*28,16,24,18),heart);
                 }
                 GUI.color=Color.white;
-                GUI.Label(new Rect(16,122,232,19),$"Baterías: {RetenMission.Session.Survival.Batteries}/{SurvivalProgress.MaximumBatteries}   [R] recargar",style);
-                GUI.Label(new Rect(16,143,232,19),$"Botellas: {RetenMission.Session.Survival.Bottles}/10   [Q] apuntar",style);
+                GUI.Label(new Rect(16,122,232,19),$"Baterías: {inventory.Batteries}/{inventory.MaximumBatteries}   [R] recargar",style);
+                GUI.Label(new Rect(16,143,232,19),$"Botellas: {inventory.Bottles}/{SurvivalProgress.MaximumBottles}   [Q] apuntar",style);
                 GUI.DrawTexture(new Rect(16,167,18,15),medkit);
-                GUI.Label(new Rect(40,164,232,19),$"Botiquines: {RetenMission.Session.Survival.Medkits}/{RetenMission.Session.Survival.MaximumMedkits}   [H] usar",style);
+                GUI.Label(new Rect(40,164,232,19),$"Botiquines: {inventory.Medkits}/{inventory.MaximumMedkits}   [H] usar",style);
                 if(RetenMission.Session.NoiseHudUnlocked && (director==null||!director.IsOpen))
                 {
                     float x=width-184,y=height-53;

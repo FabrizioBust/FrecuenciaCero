@@ -19,7 +19,7 @@ namespace FrecuenciaCero
         public bool EntryLampFailureStarted { get; private set; }
         public bool GeneratorRepaired { get; private set; }
         public bool GeneratorAnomalyCompleted { get; private set; }
-        public SurvivalProgress Survival { get; } = new SurvivalProgress();
+        public SurvivalProgress Survival { get; }
         public ChapterProgress Chapters { get; } = new ChapterProgress();
         public bool ForestAvailable => GeneratorRepaired && GeneratorAnomalyCompleted;
         public bool EncounterStarted { get; private set; }
@@ -30,7 +30,11 @@ namespace FrecuenciaCero
         public bool HasFuse { get { return FuseCollected && !GeneratorRepaired; } }
         public bool GeneratorAnomalyReady { get { return GeneratorRepaired && !GeneratorAnomalyCompleted; } }
         public ObjectiveState Objectives { get; private set; }
-        public MissionProgress() { Objectives = new ObjectiveState("investigate", "Investigar el retén"); }
+        public MissionProgress()
+        {
+            Survival = SurvivalInventorySettings.CreateProgress();
+            Objectives = new ObjectiveState("investigate", "Investigar el retén");
+        }
         public int ObjectiveRevision { get { return Objectives.Revision; } }
         // Legacy documents remain optional; their old event is not part of this mission.
         public bool AnomalyReady { get { return false; } }

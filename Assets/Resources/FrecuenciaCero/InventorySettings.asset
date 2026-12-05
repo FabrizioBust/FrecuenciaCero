@@ -12,4 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 03bbef36a80d36b40ab656db512efe09, type: 3}
   m_Name: InventorySettings
   m_EditorClassIdentifier: Assembly-CSharp::FrecuenciaCero.SurvivalInventorySettings
+  maximumHealth: 5
+  maximumBatteries: 10
+  initialBatteries: 5
   maximumMedkits: 6

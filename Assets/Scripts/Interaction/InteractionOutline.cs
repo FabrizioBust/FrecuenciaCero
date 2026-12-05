@@ -3,7 +3,7 @@ using UnityEngine.Rendering;
 
 namespace FrecuenciaCero
 {
-    // Visual only: uses the same reach/availability rules as the existing interaction controller.
+    // Visual discovery queries target state separately from the unchanged E interaction range.
     [DefaultExecutionOrder(300), DisallowMultipleComponent]
     public sealed class InteractionOutline : MonoBehaviour
     {
@@ -17,12 +17,20 @@ namespace FrecuenciaCero
         [SerializeField, HideInInspector] private bool yellowPickupOutline;
         [SerializeField] private bool outlineMeshBoundary;
         [SerializeField] private bool narrativeClue;
+        [Header("Detección visual — no amplía el alcance de E")]
+        [SerializeField, Range(.6f, .9f)] private float closeDiscoveryDistance = .8f;
+        [SerializeField, Min(.9f)] private float daylightDiscoveryDistance = 2.5f;
+        [SerializeField, Min(.02f)] private float visibilityInterval = .08f;
+        [SerializeField, Min(.05f)] private float fadeSeconds = .18f;
+        private FlashlightController flashlight;
+        private LeoMovement movement;
+        private float nextVisibilityCheck, visibilityAmount;
+        private bool wantsVisible, clearSight;
         private InteractionProbe probe;
         private MeshRenderer outline;
         private Mesh mesh;
         private Sprite lastSprite;
         private MaterialPropertyBlock properties;
-        private PlayerInteraction controller;
         private int clueIndex = -1;
         private float previousClueWidth;
         private Canvas clueCanvas;
@@ -41,8 +49,9 @@ namespace FrecuenciaCero
             // Legacy pickups used yellow; only explicitly registered narrative clues keep it.
             if(yellowPickupOutline) yellowPickupOutline = false;
             if (leo == null || outlineMaterial == null || (artwork == null && meshArtwork == null)) { enabled = false; return; }
-            probe = new InteractionProbe(leo);
-            controller = director != null ? director.GetComponent<PlayerInteraction>() : null;
+            probe = new InteractionProbe(leo, true);
+            flashlight = leo.GetComponentInChildren<FlashlightController>();
+            movement = leo.GetComponent<LeoMovement>();
             var obj = new GameObject("Contorno de silueta",typeof(MeshFilter),typeof(MeshRenderer));
             obj.transform.SetParent(artwork != null ? artwork.transform : meshArtwork.transform,false);
             outline = obj.GetComponent<MeshRenderer>();outline.sharedMaterial = outlineMaterial;
@@ -60,13 +69,28 @@ namespace FrecuenciaCero
             float pixel = camera != null ? camera.orthographicSize * 2f / Mathf.Max(1, camera.pixelHeight) : .01f;
             widthWorld = pixel * 2f; // Geometry margin; shader draws a one-pixel edge.
             if (!Mathf.Approximately(previousClueWidth, widthWorld)) { Rebuild(); previousClueWidth = widthWorld; }
-            properties.SetColor("_OutlineColor", clueIndex >= 0 || narrativeClue ? new Color(.92f,.77f,.24f,.9f) : new Color(.94f,.96f,.97f,.92f));
-            properties.SetFloat("_ScreenPixelOutline", 1f);
-            var movement = leo.GetComponent<LeoMovement>();
-            clueVisible = source.enabled && source.gameObject.activeInHierarchy && target != null && target.isActiveAndEnabled &&
+            bool available = source.enabled && source.gameObject.activeInHierarchy && target != null && target.isActiveAndEnabled &&
                 (clueIndex < 0 || !CabinClues.Found(clueIndex)) && !RetenTravel.IsLoading && !GameplayPause.InputsBlocked &&
-                director != null && !director.IsOpen && movement != null && movement.enabled && !movement.IsBlocked &&
-                (controller == null || controller.FocusTarget == target) && target.IsAvailable(probe);
+                director != null && !director.IsOpen && movement != null && movement.enabled && !movement.IsBlocked;
+            if (available && Time.unscaledTime >= nextVisibilityCheck)
+            {
+                nextVisibilityCheck = Time.unscaledTime + visibilityInterval;
+                float distance = Vector2.Distance(probe.Position, target.InteractionPoint);
+                bool near = distance <= closeDiscoveryDistance;
+                bool daylight = distance <= daylightDiscoveryDistance && DarknessController.LightLevelAt(target.InteractionPoint) >= .35f;
+                bool lit = flashlight != null && (flashlight.CoversInteraction(source.bounds.center) ||
+                    flashlight.CoversInteraction((Vector3)target.InteractionPoint + Vector3.up * .35f));
+                wantsVisible = (near || daylight || lit) && target.IsAvailable(probe);
+                clearSight = (wantsVisible || visibilityAmount > .005f) && probe.HasLineOfSight(target.InteractionPoint, target.transform, source.transform);
+            }
+            // Walls, collection, modal screens and scene changes hide immediately; aim changes fade.
+            if (!available || !clearSight) visibilityAmount = 0;
+            else visibilityAmount = Mathf.MoveTowards(visibilityAmount, wantsVisible ? 1 : 0, Time.unscaledDeltaTime / fadeSeconds);
+            var tint = clueIndex >= 0 || narrativeClue ? new Color(.92f,.77f,.24f,.9f) : new Color(.94f,.96f,.97f,.92f);
+            tint.a *= visibilityAmount;
+            properties.SetColor("_OutlineColor", tint);
+            properties.SetFloat("_ScreenPixelOutline", 1f);
+            clueVisible = visibilityAmount > .005f;
             outline.enabled = false;
             DrawClueAfterPixelUpscale(camera);
         }
@@ -153,7 +177,7 @@ namespace FrecuenciaCero
             clueMaterial.SetFloat("_ScreenPixelOutline", 1);
             clueRenderer.SetMaterial(clueMaterial, 0); clueRenderer.SetMesh(clueMesh);
         }
-        private void OnDisable(){if(outline != null)outline.enabled=false;if(clueCanvas!=null)clueCanvas.enabled=false;clueVisible=false;}
+        private void OnDisable(){if(outline != null)outline.enabled=false;if(clueCanvas!=null)clueCanvas.enabled=false;clueVisible=false;visibilityAmount=0;wantsVisible=false;clearSight=false;}
         private void OnDestroy(){if(mesh != null)Destroy(mesh);if(clueMesh!=null)Destroy(clueMesh);if(clueMaterial!=null)Destroy(clueMaterial);}
     }
 }

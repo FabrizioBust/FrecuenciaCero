@@ -16,6 +16,7 @@ namespace FrecuenciaCero
         [SerializeField] private Transform[] spawnPoints = new Transform[0];
         [SerializeField] private Light2D alarmLight = null;
         [SerializeField,Range(0,1)] private float alarmIntensityScale = .2f;
+        [SerializeField,Range(0,.1f)] private float alarmOverlayOpacity = .025f;
         [SerializeField] private Material silhouetteMaterial = null;
         [SerializeField] private DialogueSequence intro = null, outro = null;
         [SerializeField] private string nextScene = "", nextSpawn = "llegada_inicio";
@@ -157,7 +158,7 @@ namespace FrecuenciaCero
             float speed = CurrentSpeedKmh;
             gauge.text = "DESCENSO  " + Mathf.Max(0, Mathf.RoundToInt(speed)) + " km/h   ·   FRENOS " + progress.BrakesRepaired + "/" + LateChapterProgress.BrakeCount;
             gauge.color = Color.Lerp(new Color(1f, .3f, .25f), new Color(.5f, 1f, .6f), done);
-            if (flash != null) flash.color = new Color(.8f, .05f, .05f, progress.FunicularCompleted ? 0f : (Mathf.Sin(Time.time * 5f) + 1f) * .5f * .1f * (1f - done));
+            if (flash != null) flash.color = new Color(.8f, .05f, .05f, progress.FunicularCompleted ? 0f : (Mathf.Sin(Time.time * 5f) + 1f) * .5f * alarmOverlayOpacity * (1f - done));
         }
     }
 }
