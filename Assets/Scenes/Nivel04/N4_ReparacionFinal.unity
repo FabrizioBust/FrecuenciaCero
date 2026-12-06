@@ -558,6 +558,10 @@ MonoBehaviour:
   yellowPickupOutline: 0
   outlineMeshBoundary: 1
   narrativeClue: 0
+  closeDiscoveryDistance: 0.8
+  daylightDiscoveryDistance: 2.5
+  visibilityInterval: 0.08
+  fadeSeconds: 0.18
 --- !u!23 &540126712
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -671,6 +675,10 @@ MonoBehaviour:
   yellowPickupOutline: 0
   outlineMeshBoundary: 0
   narrativeClue: 0
+  closeDiscoveryDistance: 0.8
+  daylightDiscoveryDistance: 2.5
+  visibilityInterval: 0.08
+  fadeSeconds: 0.18
 --- !u!23 &568136304
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -1421,6 +1429,10 @@ MonoBehaviour:
   yellowPickupOutline: 0
   outlineMeshBoundary: 0
   narrativeClue: 0
+  closeDiscoveryDistance: 0.8
+  daylightDiscoveryDistance: 2.5
+  visibilityInterval: 0.08
+  fadeSeconds: 0.18
 --- !u!212 &1235758129
 SpriteRenderer:
   serializedVersion: 3
@@ -2033,6 +2045,7 @@ GameObject:
   - component: {fileID: 1734327810}
   - component: {fileID: 1734327809}
   - component: {fileID: 1734327822}
+  - component: {fileID: 1734327823}
   m_Layer: 0
   m_Name: Leo
   m_TagString: Untagged
@@ -2078,14 +2091,18 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1734327807}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 51665bb3ade14874c9b2181ba722968f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FrecuenciaCero.LeoFootstepAudio
   sounds: {fileID: 11400000, guid: addebb703f3297040a46053038124316, type: 2}
-  surfaceMap: {fileID: 0}
+  surfaceMap: {fileID: 1734327823}
   gain: 0.72
+  ladderStepDistance: 0.65
+  ladderGain: 0.65
+  referenceClimbSpeed: 1.6
+  naturalGroundDeck: -1
 --- !u!82 &1734327811
 AudioSource:
   m_ObjectHideFlags: 0
@@ -2098,7 +2115,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0
@@ -2225,6 +2242,7 @@ MonoBehaviour:
   invulnerability: 1
   safeCheckpoint: {x: 6.098214, y: -3.111607}
   forestCheckpoint: 1
+  reloadSound: {fileID: 0}
 --- !u!114 &1734327815
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2448,6 +2466,20 @@ MonoBehaviour:
     minX: 0.4
     maxX: 6.8
   climbSpeed: 1.6
+--- !u!114 &1734327823
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1734327807}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9fb338ca258baf4aa68d65a5c1463cd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FrecuenciaCero.FootstepSurfaceMap
+  terrain: 6
+  serviceTrail: []
 --- !u!1 &1757950656
 GameObject:
   m_ObjectHideFlags: 0
@@ -2497,10 +2529,10 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.0015625
-    y: 0.0034722222
-    width: 0.996875
-    height: 0.9930556
+    x: 0
+    y: 0.0037037036
+    width: 1
+    height: 0.9925926
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 34

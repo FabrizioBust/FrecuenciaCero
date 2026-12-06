@@ -5,11 +5,12 @@ namespace FrecuenciaCero
     [DisallowMultipleComponent]
     public sealed class FootstepSurfaceMap : MonoBehaviour
     {
-        public enum Terrain { ExteriorReten, AbandonedForest, Generator, CabinTrail, RetenInterior, CabinInterior }
+        public enum Terrain { ExteriorReten, AbandonedForest, Generator, CabinTrail, RetenInterior, CabinInterior, Metal }
         [SerializeField] private Terrain terrain;
         [SerializeField] private Vector2[] serviceTrail;
         public FootstepSurface At(Vector2 feet)
         {
+            if(terrain==Terrain.Metal)return FootstepSurface.Metal;
             if(terrain==Terrain.RetenInterior)return FootstepSurface.RetenWood;
             if(terrain==Terrain.CabinInterior)return FootstepSurface.CabinWood;
             float distance;

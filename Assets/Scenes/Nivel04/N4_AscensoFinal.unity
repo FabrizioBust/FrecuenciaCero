@@ -175,6 +175,10 @@ MonoBehaviour:
   yellowPickupOutline: 0
   outlineMeshBoundary: 0
   narrativeClue: 0
+  closeDiscoveryDistance: 0.8
+  daylightDiscoveryDistance: 2.5
+  visibilityInterval: 0.08
+  fadeSeconds: 0.18
 --- !u!23 &88947220
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -396,6 +400,10 @@ MonoBehaviour:
   yellowPickupOutline: 0
   outlineMeshBoundary: 0
   narrativeClue: 1
+  closeDiscoveryDistance: 0.8
+  daylightDiscoveryDistance: 2.5
+  visibilityInterval: 0.08
+  fadeSeconds: 0.18
 --- !u!212 &208043035
 SpriteRenderer:
   serializedVersion: 3
@@ -1316,6 +1324,7 @@ GameObject:
   - component: {fileID: 1020515668}
   - component: {fileID: 1020515667}
   - component: {fileID: 1020515666}
+  - component: {fileID: 1020515680}
   m_Layer: 0
   m_Name: Leo
   m_TagString: Untagged
@@ -1393,14 +1402,18 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1020515664}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 51665bb3ade14874c9b2181ba722968f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FrecuenciaCero.LeoFootstepAudio
   sounds: {fileID: 11400000, guid: addebb703f3297040a46053038124316, type: 2}
-  surfaceMap: {fileID: 0}
+  surfaceMap: {fileID: 1020515680}
   gain: 0.72
+  ladderStepDistance: 0.65
+  ladderGain: 0.65
+  referenceClimbSpeed: 1.6
+  naturalGroundDeck: -1
 --- !u!82 &1020515669
 AudioSource:
   m_ObjectHideFlags: 0
@@ -1413,7 +1426,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
   Loop: 0
@@ -1540,6 +1553,7 @@ MonoBehaviour:
   invulnerability: 1
   safeCheckpoint: {x: -1.125, y: -8.9375}
   forestCheckpoint: 1
+  reloadSound: {fileID: 0}
 --- !u!114 &1020515673
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1746,6 +1760,20 @@ Transform:
   - {fileID: 450112292}
   m_Father: {fileID: 1996114890}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1020515680
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1020515664}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9fb338ca258baf4aa68d65a5c1463cd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FrecuenciaCero.FootstepSurfaceMap
+  terrain: 6
+  serviceTrail: []
 --- !u!1 &1220113702
 GameObject:
   m_ObjectHideFlags: 0
@@ -1850,6 +1878,10 @@ MonoBehaviour:
   yellowPickupOutline: 0
   outlineMeshBoundary: 0
   narrativeClue: 0
+  closeDiscoveryDistance: 0.8
+  daylightDiscoveryDistance: 2.5
+  visibilityInterval: 0.08
+  fadeSeconds: 0.18
 --- !u!23 &1231820574
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -1963,6 +1995,10 @@ MonoBehaviour:
   yellowPickupOutline: 0
   outlineMeshBoundary: 0
   narrativeClue: 0
+  closeDiscoveryDistance: 0.8
+  daylightDiscoveryDistance: 2.5
+  visibilityInterval: 0.08
+  fadeSeconds: 0.18
 --- !u!23 &1380004909
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -2447,6 +2483,10 @@ MonoBehaviour:
   yellowPickupOutline: 0
   outlineMeshBoundary: 0
   narrativeClue: 0
+  closeDiscoveryDistance: 0.8
+  daylightDiscoveryDistance: 2.5
+  visibilityInterval: 0.08
+  fadeSeconds: 0.18
 --- !u!23 &1553274521
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -2560,6 +2600,10 @@ MonoBehaviour:
   yellowPickupOutline: 0
   outlineMeshBoundary: 0
   narrativeClue: 0
+  closeDiscoveryDistance: 0.8
+  daylightDiscoveryDistance: 2.5
+  visibilityInterval: 0.08
+  fadeSeconds: 0.18
 --- !u!23 &1569941450
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -2826,6 +2870,10 @@ MonoBehaviour:
   yellowPickupOutline: 0
   outlineMeshBoundary: 0
   narrativeClue: 0
+  closeDiscoveryDistance: 0.8
+  daylightDiscoveryDistance: 2.5
+  visibilityInterval: 0.08
+  fadeSeconds: 0.18
 --- !u!23 &1863830885
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -3117,10 +3165,10 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 1
-    height: 1
+    x: 0.00052083336
+    y: 0.0009259259
+    width: 0.9989584
+    height: 0.99814814
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 34
@@ -3321,6 +3369,10 @@ MonoBehaviour:
   yellowPickupOutline: 0
   outlineMeshBoundary: 0
   narrativeClue: 0
+  closeDiscoveryDistance: 0.8
+  daylightDiscoveryDistance: 2.5
+  visibilityInterval: 0.08
+  fadeSeconds: 0.18
 --- !u!23 &2079210427
 MeshRenderer:
   m_ObjectHideFlags: 0

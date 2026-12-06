@@ -37,6 +37,14 @@ namespace FrecuenciaCero
         private float musicGain;
         private Font elegant;
         private RectTransform upperBar,lowerBar,leftBar,rightBar;
+        private RenderTexture cinemaTexture,previousCameraTarget;
+        private GameObject cinemaScreen;
+        private RawImage cinemaView;
+        private PixelPerfectCamera cinemaPixelCamera;
+        private bool previousPixelEnabled;
+        private Rect previousCameraRect;
+        private float previousCameraAspect;
+        private int cinemaPixelScale;
         public Step CurrentStep { get; private set; }
         public int MusicStarts { get; private set; }
         public AudioSource EndingMusic=>music;
@@ -74,10 +82,11 @@ namespace FrecuenciaCero
             BuildOverlay();CurrentStep=Step.Cinematic;StartMusicOnce();
             var follow=worldCamera.GetComponent<SmoothCameraFollow>();if(follow!=null)follow.enabled=false;
             var bounds=worldCamera.GetComponent<ForestCameraBounds>();if(bounds!=null)bounds.enabled=false;
-            var pixel=worldCamera.GetComponent<PixelPerfectCamera>();if(pixel!=null)pixel.enabled=false;
+            Rect originalRect=worldCamera.rect;
+            BeginPixelCinema();
             Vector3 cameraStart=worldCamera.transform.position;float size=worldCamera.orthographicSize;
             float aspect=Screen.width/(float)Screen.height;Rect viewport=aspect<=2?new Rect(0,(1-aspect/2)/2,1,aspect/2):new Rect((1-2/aspect)/2,0,2/aspect,1);
-            Vector3 wide=new Vector3(cinemaCameraPosition.x,-.35f,-10);Rect originalRect=worldCamera.rect;
+            Vector3 wide=new Vector3(cinemaCameraPosition.x,-.35f,-10);
             // One continuous pullback, then a held unified composition and a slow upward finish.
             for(float t=0;t<6;t+=Time.deltaTime)
             {
@@ -138,9 +147,58 @@ namespace FrecuenciaCero
         }
         private void CinemaRect(Rect rect)
         {
-            worldCamera.rect=rect;
+            if(cinemaView==null)worldCamera.rect=rect;
+            else UpdatePixelCinemaRect(rect);
             SetBar(upperBar,new Vector2(0,rect.yMax),Vector2.one);SetBar(lowerBar,Vector2.zero,new Vector2(1,rect.yMin));
             SetBar(leftBar,Vector2.zero,new Vector2(rect.xMin,1));SetBar(rightBar,new Vector2(rect.xMax,0),Vector2.one);
+        }
+        private void BeginPixelCinema()
+        {
+            previousCameraRect=worldCamera.rect;previousCameraTarget=worldCamera.targetTexture;previousCameraAspect=worldCamera.aspect;
+            cinemaPixelCamera=worldCamera.GetComponent<PixelPerfectCamera>();
+            previousPixelEnabled=cinemaPixelCamera!=null&&cinemaPixelCamera.enabled;
+            // Keep the gameplay camera's actual integer upscale, not the display resolution.
+            cinemaPixelScale=previousPixelEnabled?Mathf.Max(1,cinemaPixelCamera.pixelRatio):1;
+            // Pixel Perfect rewrites orthographicSize before rendering; the continuous zoom
+            // therefore needs its own equally low-resolution target, with the same Point upscale.
+            if(cinemaPixelCamera!=null)cinemaPixelCamera.enabled=false;
+            cinemaScreen=new GameObject("Desenlace - mundo pixel art",typeof(RectTransform),typeof(Canvas));
+            cinemaScreen.transform.SetParent(transform,false);
+            var canvas=cinemaScreen.GetComponent<Canvas>();canvas.renderMode=RenderMode.ScreenSpaceOverlay;canvas.sortingOrder=short.MinValue;
+            // URP needs a screen-target camera to present overlay UI when the world camera
+            // renders offscreen. It draws no world geometry and has no AudioListener.
+            var output=new GameObject("Presentacion del desenlace",typeof(Camera),typeof(UniversalAdditionalCameraData));output.transform.SetParent(cinemaScreen.transform,false);
+            var presentation=output.GetComponent<Camera>();presentation.cullingMask=0;presentation.clearFlags=CameraClearFlags.SolidColor;presentation.backgroundColor=Color.black;
+            presentation.depth=worldCamera.depth+1;presentation.targetDisplay=worldCamera.targetDisplay;presentation.allowHDR=false;presentation.allowMSAA=false;
+            var image=new GameObject("Imagen del mundo",typeof(RectTransform),typeof(RawImage));image.transform.SetParent(cinemaScreen.transform,false);
+            cinemaView=image.GetComponent<RawImage>();cinemaView.raycastTarget=false;
+            UpdatePixelCinemaRect(previousCameraRect);
+        }
+        private void UpdatePixelCinemaRect(Rect rect)
+        {
+            // Letterboxing removes pixel rows rather than rendering additional detail.
+            // Even dimensions mirror URP's UpscaleRenderTexture sizing during gameplay.
+            int width=Mathf.Max(2,Mathf.FloorToInt(Screen.width*rect.width/cinemaPixelScale)/2*2);
+            int height=Mathf.Max(2,Mathf.FloorToInt(Screen.height*rect.height/cinemaPixelScale)/2*2);
+            if(cinemaTexture==null||cinemaTexture.width!=width||cinemaTexture.height!=height)
+            {
+                var old=cinemaTexture;
+                cinemaTexture=new RenderTexture(width,height,24){name="Desenlace pixel art",filterMode=FilterMode.Point,antiAliasing=1,useMipMap=false,autoGenerateMips=false};
+                cinemaTexture.Create();worldCamera.targetTexture=cinemaTexture;cinemaView.texture=cinemaTexture;
+                if(old!=null){old.Release();Destroy(old);}
+            }
+            var view=cinemaView.rectTransform;view.anchorMin=rect.min;view.anchorMax=rect.max;view.offsetMin=view.offsetMax=Vector2.zero;
+            worldCamera.rect=new Rect(0,0,1,1);
+            // Preserve the original cinematic composition independently of rounded RT dimensions.
+            worldCamera.aspect=Screen.width*rect.width/(Screen.height*rect.height);
+        }
+        private void ReleasePixelCinema()
+        {
+            if(cinemaScreen==null)return;
+            if(worldCamera!=null){worldCamera.targetTexture=previousCameraTarget;worldCamera.rect=previousCameraRect;worldCamera.aspect=previousCameraAspect;}
+            if(cinemaPixelCamera!=null)cinemaPixelCamera.enabled=previousPixelEnabled;
+            Destroy(cinemaScreen);cinemaScreen=null;cinemaView=null;
+            if(cinemaTexture!=null){cinemaTexture.Release();Destroy(cinemaTexture);cinemaTexture=null;}
         }
         private static void SetBar(RectTransform bar,Vector2 min,Vector2 max){bar.anchorMin=min;bar.anchorMax=max;bar.offsetMin=bar.offsetMax=Vector2.zero;}
         private IEnumerator ShowPage(string text,float hold,int fontSize)
@@ -166,7 +224,7 @@ namespace FrecuenciaCero
             float initial=musicGain;for(float t=0;t<.8f;t+=Time.unscaledDeltaTime){float k=Mathf.SmoothStep(0,1,t/.8f);musicGain=initial*(1-k);if(textGroup!=null)textGroup.alpha=1-k;if(skipFade!=null)skipFade.alpha=1-k;yield return null;}music.Stop();music.volume=0;
             Release();RetenMission.ResetSession();RetenTravel.Reset();HudVisibility.ResetSession();Time.timeScale=1;SceneManager.LoadScene("Assets/Scenes/MainMenu.unity");
         }
-        private void Release(){hud?.Dispose();hud=null;if(floorClamp!=null)floorClamp.enabled=oldFloorClamp;if(leo!=null){leo.Cinematic=oldCinematic;leo.GetComponent<LeoMovement>().enabled=oldMovement;leo.GetComponent<LeoMovement>().IsBlocked=false;}}
+        private void Release(){ReleasePixelCinema();hud?.Dispose();hud=null;if(floorClamp!=null)floorClamp.enabled=oldFloorClamp;if(leo!=null){leo.Cinematic=oldCinematic;leo.GetComponent<LeoMovement>().enabled=oldMovement;leo.GetComponent<LeoMovement>().IsBlocked=false;}}
         private void OnDestroy(){if(music!=null)music.Stop();if(running)Release();if(data!=null&&data.creditsFont==null&&elegant!=null)Destroy(elegant);}
     }
 }

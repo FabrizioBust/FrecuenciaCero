@@ -20,6 +20,7 @@ namespace FrecuenciaCero
         private System.IDisposable hud;
         public int LadderDirection => ladderDirection;
         public Transform LadderArtwork => ladderArtwork;
+        public bool IsTraversingLadder { get; private set; }
         public override string Prompt => "[E] " + destination;
         public override bool IsAvailable(InteractionProbe player) => !busy && climber != null && !climber.IsClimbing && climber.CurrentDeck == deck && (ladderDirection==0||ladderArtwork!=null&&ladderArtwork.gameObject.activeInHierarchy) && player.WithinDistance(InteractionPoint,.8f);
         private IEnumerator Start()
@@ -49,16 +50,18 @@ namespace FrecuenciaCero
                 // The same directional sprite animation follows real Rigidbody2D velocity.
                 // Suspend only the floor clamp while Leo visibly enters the scene-connecting ladder.
                 if(climber!=null)climber.enabled=false;
+                IsTraversingLadder=true;
                 var body=leo.GetComponent<Rigidbody2D>();
                 for(float t=0;t<.65f;t+=Time.fixedDeltaTime)
                 {body.linearVelocity=new Vector2((InteractionPoint.x-body.position.x)*8,ladderDirection*1.05f);yield return new WaitForFixedUpdate();}
                 body.linearVelocity=Vector2.zero;
+                IsTraversingLadder=false;
             }
             yield return FunicularTravel.Fade(leo,scenePath,spawnId);Release();
         }
         private void Release()
         {
-            hud?.Dispose();hud=null;busy=false;
+            IsTraversingLadder=false;hud?.Dispose();hud=null;busy=false;
             if(leo!=null){if(ladderDirection!=0){leo.GetComponent<Rigidbody2D>().position=departure;if(climber!=null)climber.enabled=oldClimberEnabled;}leo.Cinematic=oldCinematic;leo.GetComponent<LeoMovement>().enabled=oldMovement;leo.GetComponent<LeoMovement>().IsBlocked=false;}
         }
         private void OnDisable(){if(busy)Release();}

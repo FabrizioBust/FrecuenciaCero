@@ -39,6 +39,24 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 7d8d133f341f9e8419abfee517152c18, type: 3}
   - {fileID: 8300000, guid: 0487229222dab964fa787cf522c4f1fe, type: 3}
   - {fileID: 8300000, guid: 9b2724c6e14886443b2b9884f58e1c79, type: 3}
+  metal:
+  - {fileID: 8300000, guid: baa090561fc97a547b22fb13259f2006, type: 3}
+  - {fileID: 8300000, guid: 3d57289d588b87d42a27a2697e846fbb, type: 3}
+  - {fileID: 8300000, guid: 40c34a869f8f7ce4e8a4200ebf700fad, type: 3}
+  - {fileID: 8300000, guid: 347bb917d7bef454897091ef9341b91a, type: 3}
+  - {fileID: 8300000, guid: 09f1a21a78b12ff49b6623adbfa071fb, type: 3}
+  - {fileID: 8300000, guid: 822489537ee580d48968e601f0471473, type: 3}
+  - {fileID: 8300000, guid: 3cb383bb5849c8745ac0f8c01c510ada, type: 3}
+  - {fileID: 8300000, guid: 69b52d0ed891cf348a78f5804e2a5c1f, type: 3}
+  metalLadder:
+  - {fileID: 8300000, guid: 6484c85b9d629b64cb46bbdf0ede13c1, type: 3}
+  - {fileID: 8300000, guid: d54ee1612874b244f9865cb47a18d59a, type: 3}
+  - {fileID: 8300000, guid: 664d8dcacec00fe47a5b99dbffb5b186, type: 3}
+  - {fileID: 8300000, guid: 1a9d8a65a607943428d812922e542c71, type: 3}
+  - {fileID: 8300000, guid: cc947d45b16a7ac4b812d858044db217, type: 3}
+  - {fileID: 8300000, guid: 5adcd489d913a9d48859aa5b444ea8d0, type: 3}
+  - {fileID: 8300000, guid: 8e674b507f74f1040b13416e7350c93e, type: 3}
+  - {fileID: 8300000, guid: 64c4701ab1d7163469743c93cbb67feb, type: 3}
   motorRunning: {fileID: 8300000, guid: a6cff27fb8b94a54a8fb18bb475f72b4, type: 3}
   motorStopping: {fileID: 8300000, guid: 9c691b35eaa79574ebf21fd8840f3a14, type: 3}
   truckDoor: {fileID: 8300000, guid: d9372f98e5c410c4e81b8d05a25c88aa, type: 3}
